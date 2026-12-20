@@ -47,6 +47,7 @@ namespace Mark8Comic.Runtime.Widgets
         public int Beat => beat;
         public bool HasNext => page?.panels != null && beat + 1 < page.panels.Count;
         public string Dialogue => dialogue.text;
+        public string CurrentScene => scene;
 
         public void Build()
         {

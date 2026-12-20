@@ -26,11 +26,23 @@ namespace Mark8Comic.Editor
             var path = assetPath.Replace('\\', '/').ToLowerInvariant();
             return path.StartsWith("assets/resources/pages/") || path.StartsWith("assets/resources/ui/")
                 || path.StartsWith("assets/resources/workshop/") || path.StartsWith("assets/resources/storyactors/")
-                || path.StartsWith("assets/resources/storysets/") || path.StartsWith("assets/resources/storyprops/");
+                || path.StartsWith("assets/resources/storysets/") || path.StartsWith("assets/resources/storyprops/")
+                || path.StartsWith("assets/resources/storytiles/");
         }
 
         private void OnPreprocessTexture()
         {
+            if (assetPath.Replace('\\', '/').StartsWith("Assets/Resources/StoryMaps/"))
+            {
+                var atlas = (TextureImporter)assetImporter;
+                atlas.textureType = TextureImporterType.Default;
+                atlas.filterMode = FilterMode.Point;
+                atlas.wrapMode = TextureWrapMode.Clamp;
+                atlas.mipmapEnabled = false;
+                atlas.textureCompression = TextureImporterCompression.Uncompressed;
+                atlas.npotScale = TextureImporterNPOTScale.None;
+                return;
+            }
             if (!IsManaged(assetPath)) return;
             var importer = (TextureImporter)assetImporter;
 
@@ -58,7 +70,8 @@ namespace Mark8Comic.Editor
         {
             AssetDatabase.Refresh();
             foreach (var dir in new[] { "Assets/Resources/Pages", "Assets/Resources/UI", "Assets/Resources/Workshop",
-                         "Assets/Resources/StoryActors", "Assets/Resources/StorySets", "Assets/Resources/StoryProps" })
+                         "Assets/Resources/StoryActors", "Assets/Resources/StorySets", "Assets/Resources/StoryProps",
+                         "Assets/Resources/StoryTiles", "Assets/Resources/StoryMaps" })
             {
                 if (!AssetDatabase.IsValidFolder(dir)) continue;
                 foreach (var guid in AssetDatabase.FindAssets("t:Texture2D", new[] { dir }))

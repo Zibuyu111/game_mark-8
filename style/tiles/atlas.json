@@ -1,0 +1,154 @@
+{
+  "materials": [
+    {
+      "id": "walnut_floor",
+      "source": "club_room",
+      "x": 0,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "id": "blue_lab_tiles",
+      "source": "campus_lab",
+      "x": 64,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "id": "dusk_paving",
+      "source": "newsstand_dusk",
+      "x": 128,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "id": "dusk_road",
+      "source": "newsstand_dusk",
+      "x": 192,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "id": "old_shop_wall",
+      "source": "surplus_shop",
+      "x": 0,
+      "y": 64,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "id": "bedroom_wall",
+      "source": "bedroom_night",
+      "x": 64,
+      "y": 64,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "id": "shop_floor",
+      "source": "surplus_shop",
+      "x": 128,
+      "y": 64,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "id": "market_paving",
+      "source": "parts_market",
+      "x": 192,
+      "y": 64,
+      "w": 64,
+      "h": 64
+    }
+  ],
+  "props": [
+    {
+      "id": "magazine",
+      "x": 0,
+      "y": 0,
+      "w": 77,
+      "h": 103
+    },
+    {
+      "id": "booklet",
+      "x": 192,
+      "y": 0,
+      "w": 79,
+      "h": 103
+    },
+    {
+      "id": "envelope",
+      "x": 384,
+      "y": 0,
+      "w": 101,
+      "h": 72
+    },
+    {
+      "id": "radio_old",
+      "x": 576,
+      "y": 0,
+      "w": 95,
+      "h": 105
+    },
+    {
+      "id": "teletype",
+      "x": 0,
+      "y": 160,
+      "w": 77,
+      "h": 77
+    },
+    {
+      "id": "reel_drive",
+      "x": 192,
+      "y": 160,
+      "w": 96,
+      "h": 146
+    },
+    {
+      "id": "parts_box",
+      "x": 384,
+      "y": 160,
+      "w": 99,
+      "h": 71
+    },
+    {
+      "id": "chip1101",
+      "x": 576,
+      "y": 160,
+      "w": 93,
+      "h": 60
+    },
+    {
+      "id": "chip8008",
+      "x": 0,
+      "y": 320,
+      "w": 103,
+      "h": 60
+    },
+    {
+      "id": "pcb",
+      "x": 192,
+      "y": 320,
+      "w": 124,
+      "h": 67
+    },
+    {
+      "id": "multimeter",
+      "x": 384,
+      "y": 320,
+      "w": 59,
+      "h": 99
+    },
+    {
+      "id": "front_panel",
+      "x": 576,
+      "y": 320,
+      "w": 181,
+      "h": 55
+    }
+  ]
+}

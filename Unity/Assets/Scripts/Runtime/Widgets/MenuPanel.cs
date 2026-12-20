@@ -18,6 +18,7 @@ namespace Mark8Comic.Runtime.Widgets
         public event Action QuitRequested;
         /// <summary>玩家点了“自由编写”（通关后才有）。</summary>
         public event Action FreeModeRequested;
+        public event Action MapRequested;
 
         private readonly List<RectTransform> items = new List<RectTransform>();
         private RectTransform freeItem;
@@ -38,7 +39,7 @@ namespace Mark8Comic.Runtime.Widgets
 
             var panel = UiKit.Anchored(transform, "Panel",
                 new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
-                new Vector2(440f, 700f), Vector2.zero);
+                new Vector2(440f, 860f), Vector2.zero);
             UiKit.Background(panel, UiKit.PanelColor, "ui_panel");
 
             UiKit.Label(panel, "Title", "菜单", 32, TextAnchor.MiddleCenter,
@@ -48,6 +49,7 @@ namespace Mark8Comic.Runtime.Widgets
             AddItem(panel, "继续", "menu_resume", () => { if (Resumed != null) Resumed(); });
             AddItem(panel, "章节", "menu_chapters", () => { if (ChapterSelectRequested != null) ChapterSelectRequested(); });
             AddItem(panel, "知识卡集", "menu_collection", () => { if (CollectionRequested != null) CollectionRequested(); });
+            AddItem(panel, "地图", "menu_map", () => { if (MapRequested != null) MapRequested(); });
             freeItem = AddItem(panel, "自由编写", "menu_free_mode", () => { if (FreeModeRequested != null) FreeModeRequested(); });
             AddItem(panel, "重新开始", "menu_restart", () => { if (RestartRequested != null) RestartRequested(); });
             AddItem(panel, "退出", "menu_quit", () => { if (QuitRequested != null) QuitRequested(); });

@@ -43,6 +43,7 @@ namespace Mark8Comic.Runtime
         private CodePanel codePanel;
         private AssemblyBench assemblyBench;
         private StoryActivity storyActivity;
+        private MapExplorer mapExplorer;
         private bool reviewing;
         private NavBar navBar;
         private InputController input;
@@ -71,10 +72,11 @@ namespace Mark8Comic.Runtime
             codePanel = CreateWidget<CodePanel>(canvas.transform, 4);
             assemblyBench = CreateWidget<AssemblyBench>(canvas.transform, 5);
             storyActivity = CreateWidget<StoryActivity>(canvas.transform, 6);
-            chapterSelect = CreateWidget<ChapterSelect>(canvas.transform, 7);
-            collection = CreateWidget<KnowledgeCollection>(canvas.transform, 8);
-            menuPanel = CreateWidget<MenuPanel>(canvas.transform, 9);
-            titlePanel = CreateWidget<TitlePanel>(canvas.transform, 10);
+            mapExplorer = CreateWidget<MapExplorer>(canvas.transform, 7);
+            chapterSelect = CreateWidget<ChapterSelect>(canvas.transform, 8);
+            collection = CreateWidget<KnowledgeCollection>(canvas.transform, 9);
+            menuPanel = CreateWidget<MenuPanel>(canvas.transform, 10);
+            titlePanel = CreateWidget<TitlePanel>(canvas.transform, 11);
 
             WireWidgets();
 
@@ -133,8 +135,11 @@ namespace Mark8Comic.Runtime
             Manager.AssemblyRequested += assemblyBench.Show;
             storyActivity.Completed += Manager.ChooseOption;
             storyActivity.MenuRequested += ToggleMenu;
+            mapExplorer.Closed += CloseMap;
+            mapExplorer.ActivityAvailable = CanUseMapActivity;
+            mapExplorer.OpenActivity = UseMapActivity;
             codePanel.KeyboardActive = () => !menuOpen && !chapterSelect.gameObject.activeSelf
-                && !collection.gameObject.activeSelf && !cardPopup.gameObject.activeSelf;
+                && !collection.gameObject.activeSelf && !cardPopup.gameObject.activeSelf && !mapExplorer.IsVisible;
             choicePanel.KeyboardActive = codePanel.KeyboardActive;
             navBar.PreviousRequested += () => Previous();
             navBar.NextRequested += () => Advance();
@@ -144,6 +149,7 @@ namespace Mark8Comic.Runtime
                 cardPopup.Hide();
                 choicePanel.Hide();
                 storyActivity.Hide();
+                mapExplorer.Hide();
                 Stage.Show(page, !titleOpen && !reviewing);
                 reviewing = false;
             };
@@ -209,6 +215,7 @@ namespace Mark8Comic.Runtime
             menuPanel.Resumed += CloseMenu;
             menuPanel.ChapterSelectRequested += OpenChapterSelect;
             menuPanel.CollectionRequested += OpenCollection;
+            menuPanel.MapRequested += OpenMap;
             menuPanel.RestartRequested += StartNewGame;
             menuPanel.QuitRequested += () => Application.Quit();
 
@@ -216,7 +223,8 @@ namespace Mark8Comic.Runtime
 
             input = gameObject.AddComponent<InputController>();
             input.gate = () => !titleOpen && !menuOpen && !chapterSelect.gameObject.activeSelf
-                && !collection.gameObject.activeSelf && !assemblyBench.IsVisible && !codePanel.IsVisible && !storyActivity.IsVisible;
+                && !collection.gameObject.activeSelf && !assemblyBench.IsVisible && !codePanel.IsVisible
+                && !storyActivity.IsVisible && !mapExplorer.IsVisible;
             input.PreviousRequested += () => Previous();
             input.NextRequested += () => Advance();
             input.AdvanceRequested += () => Advance();
@@ -312,6 +320,7 @@ namespace Mark8Comic.Runtime
         public bool Advance()
         {
             if (titleOpen || menuOpen || cardPopup.gameObject.activeSelf || assemblyBench.IsVisible || storyActivity.IsVisible
+                || mapExplorer.IsVisible
                 || codePanel.IsVisible || chapterSelect.gameObject.activeSelf || collection.gameObject.activeSelf
                 || Manager.Ended) return false;
             return (!Manager.HasPendingChoice && Stage.Advance()) || Manager.TryAdvance();
@@ -341,6 +350,11 @@ namespace Mark8Comic.Runtime
         public void ToggleMenu()
         {
             if (titleOpen) return;
+            if (mapExplorer.IsVisible)
+            {
+                CloseMap();
+                return;
+            }
             if (menuOpen)
             {
                 CloseMenu();
@@ -399,6 +413,36 @@ namespace Mark8Comic.Runtime
             collection.Show();
         }
 
+        public void OpenMap()
+        {
+            if (titleOpen) return;
+            menuPanel.Hide();
+            menuOpen = false;
+            mapExplorer.Show(Stage.CurrentScene);
+        }
+
+        private void CloseMap()
+        {
+            mapExplorer.Hide();
+        }
+
+        private bool CanUseMapActivity(string activity)
+        {
+            if (activity == "assembly") return Manager.AssemblyPending && !Stage.HasNext;
+            if (activity == "n01a" || activity == "n01b") return Manager.CurrentPendingNodeId == "n01";
+            return Manager.CurrentPendingNodeId == activity;
+        }
+
+        private bool UseMapActivity(string activity)
+        {
+            if (!CanUseMapActivity(activity)) return false;
+            CloseMap();
+            if (activity == "assembly") return Manager.TryAdvance();
+            if (activity == "n01a" || activity == "n01b") Manager.ChooseOption(activity);
+            else storyActivity.TryShow(activity);
+            return true;
+        }
+
         public void CloseAllPanels()
         {
             closingAll = true;
@@ -415,6 +459,7 @@ namespace Mark8Comic.Runtime
                 codePanel.Hide();
                 assemblyBench.Hide();
                 storyActivity.Hide();
+                mapExplorer.Hide();
                 endingPanel.Hide();
             }
             finally
@@ -430,7 +475,8 @@ namespace Mark8Comic.Runtime
                 return titleOpen || menuOpen || chapterSelect.gameObject.activeSelf
                     || collection.gameObject.activeSelf || cardPopup.gameObject.activeSelf
                     || endingPanel.gameObject.activeSelf || titlePanel.gameObject.activeSelf
-                    || codePanel.gameObject.activeSelf || assemblyBench.IsVisible || storyActivity.IsVisible;
+                    || codePanel.gameObject.activeSelf || assemblyBench.IsVisible || storyActivity.IsVisible
+                    || mapExplorer.IsVisible;
             }
         }
     }
