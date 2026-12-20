@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using Mark8Comic.Runtime.Ui;
 using UnityEngine;
 using UnityEngine.UI;
@@ -56,6 +55,7 @@ namespace Mark8Comic.Runtime.Widgets
             {
                 case "n07": build = BuildSerial; break;
                 case "n06": build = BuildMeter; break;
+                case "n03": build = BuildMemory; break;
                 default: return false;
             }
             if (IsVisible && nodeId == id) return true;

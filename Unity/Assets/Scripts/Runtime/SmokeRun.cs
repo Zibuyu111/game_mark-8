@@ -302,6 +302,18 @@ namespace Mark8Comic.Runtime
                     yield return new ShotRequest("17-meter");
                     next.onClick.Invoke();
                 }
+                else if (nodeId == "n03")
+                {
+                    yield return null;
+                    var controls = ActivityControls(app, out var next);
+                    ClickControl(controls, "Chip0");
+                    ClickControl(controls, "Chip0");
+                    Require(controls.Find("Count").GetComponent<Text>().text == "1 / 8", "已点过的芯片被重复计数");
+                    for (int chip = 1; chip < 8; chip++) ClickControl(controls, "Chip" + chip);
+                    Require(next.interactable, "内存板的 8 片芯片检查完成后无法继续");
+                    yield return new ShotRequest("13-memory");
+                    next.onClick.Invoke();
+                }
                 else manager.ChooseOption(option.id);
                 yield return Settle(app);
                 if (cardArrived && !cardShotTaken)
