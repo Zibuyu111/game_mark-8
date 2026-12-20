@@ -333,6 +333,20 @@ namespace Mark8Comic.Runtime
                     yield return new ShotRequest("14-market");
                     next.onClick.Invoke();
                 }
+                else if (nodeId == "n08")
+                {
+                    yield return null;
+                    var controls = ActivityControls(app, out var next);
+                    ClickControl(controls, "Bit3");
+                    ClickControl(controls, "Latch");
+                    Require(!next.interactable, "错误字节也被装入 A");
+                    ClickControl(controls, "Bit6");
+                    ClickControl(controls, "Latch");
+                    Require(next.interactable && controls.Find("Byte").GetComponent<Text>().text.StartsWith("01001000"),
+                        "前面板无法为 H 装入字节 48H");
+                    yield return new ShotRequest("18-switches");
+                    next.onClick.Invoke();
+                }
                 else manager.ChooseOption(option.id);
                 yield return Settle(app);
                 if (cardArrived && !cardShotTaken)
