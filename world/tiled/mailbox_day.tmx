@@ -29,45 +29,42 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="75" y="143">
-      <polygon points="0,0 24,-24 87,-4 128,0 158,-21 181,-17 221,7 250,-21 276,0 256,26 179,72 139,53" />
-    </object>
-    <object id="2" type="walk" x="94" y="145">
-      <polyline points="0,0 45,7 120,34 158,51 222,20 240,0" />
-    </object>
-    <object id="3" type="walk" x="214" y="179">
-      <polyline points="0,0 15,-32 34,-40" />
-    </object>
-  </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="94" y="145">
-      <point />
-    </object>
-    <object id="21" name="回到报摊" type="door" x="94" y="145">
-      <point />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="邮筒投信口" type="inspect" x="229" y="38" width="81" height="81">
       <properties>
-        <property name="target" value="newsstand_dusk" />
-      </properties>
-    </object>
-    <object id="22" name="邮筒投信口" type="inspect" x="248" y="139">
-      <point />
-      <properties>
-        <property name="note" value="投信口下方写着收信时间。寄出的订单还要等几天才有回音。" />
+        <property name="note" value="投信口下方写着收信时间。信寄出去，还得等上几天。" />
         <property name="prop" value="envelope" />
       </properties>
     </object>
-    <object id="23" name="去旧货店" type="door" x="334" y="145">
+    <object id="2" name="街边长椅" type="inspect" x="311" y="97" width="39" height="63">
+      <properties>
+        <property name="note" value="坐在这里，正好能看见邮差从街角转过来。" />
+      </properties>
+    </object>
+    <object id="3" name="路灯" type="inspect" x="118" y="3" width="33" height="111">
+      <properties>
+        <property name="note" value="灯还亮着。沿着这排路灯往回走，就是卖杂志的报摊。" />
+      </properties>
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Exits" color="#67c4bd">
+    <object id="50" name="回到报摊" type="door" x="20" y="244">
+      <properties>
+        <property name="target" value="newsstand_dusk" />
+      </properties>
       <point />
+    </object>
+    <object id="51" name="去旧货店" type="door" x="165" y="244">
       <properties>
         <property name="target" value="surplus_shop" />
       </properties>
-    </object>
-    <object id="24" name="去车库旧货摊" type="door" x="252" y="196">
       <point />
+    </object>
+    <object id="52" name="去车库旧货摊" type="door" x="310" y="244">
       <properties>
         <property name="target" value="yard_sale" />
       </properties>
+      <point />
     </object>
   </objectgroup>
 </map>

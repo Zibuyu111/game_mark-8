@@ -29,40 +29,45 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="10" y="186">
-      <polygon points="0,0 84,-5 111,-28 141,-53 182,-60 202,-45 182,-25 172,-4 218,20 286,21 316,1 328,-33 355,-30 355,4 312,44 0,45" />
-    </object>
-    <object id="2" type="walk" x="27" y="202">
-      <polyline points="0,0 66,2 122,-21 149,-48 165,-56" />
-    </object>
-    <object id="3" type="walk" x="149" y="181">
-      <polyline points="0,0 61,26 96,40 153,40 194,11 202,-14" />
-    </object>
-  </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="27" y="202">
-      <point />
-    </object>
-    <object id="21" name="回旧货店" type="door" x="27" y="202">
-      <point />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="比较 8008 的标签" type="inspect" x="137" y="45" width="184" height="92">
       <properties>
-        <property name="target" value="surplus_shop" />
-      </properties>
-    </object>
-    <object id="22" name="比较 8008 的标签" type="inspect" x="192" y="146">
-      <point />
-      <properties>
-        <property name="note" value="两颗都是 Intel 8008。原厂标价 120 美元，处理品店约 50 美元。" />
+        <property name="note" value="摊主把几批货摆在一起。看准外壳上的型号，再比较不同来源的报价。" />
         <property name="prop" value="chip8008" />
         <property name="activity" value="n05" />
       </properties>
     </object>
-    <object id="23" name="去车库旧货摊" type="door" x="343" y="192">
+    <object id="2" name="散装零件" type="inspect" x="232" y="151" width="75" height="62">
+      <properties>
+        <property name="note" value="箱子里是按袋卖的散件。没有标号的芯片很难辨认。" />
+        <property name="prop" value="parts_box" />
+      </properties>
+    </object>
+    <object id="3" name="维修工具" type="inspect" x="377" y="179" width="79" height="36">
+      <properties>
+        <property name="note" value="尖嘴钳可以把引脚折到插座的间距，弯折时要留心封装。" />
+        <property name="prop" value="pliers" />
+      </properties>
+    </object>
+    <object id="4" name="参考书" type="inspect" x="98" y="80" width="38" height="42">
+      <properties>
+        <property name="note" value="翻开手册，封装图旁边标着引脚的顺序。" />
+        <property name="prop" value="booklet" />
+      </properties>
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Exits" color="#67c4bd">
+    <object id="50" name="回旧货店" type="door" x="20" y="244">
+      <properties>
+        <property name="target" value="surplus_shop" />
+      </properties>
       <point />
+    </object>
+    <object id="51" name="去车库旧货摊" type="door" x="165" y="244">
       <properties>
         <property name="target" value="yard_sale" />
       </properties>
+      <point />
     </object>
   </objectgroup>
 </map>

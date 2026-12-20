@@ -29,39 +29,36 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="12" y="166">
-      <polygon points="0,0 84,-11 106,-36 133,-31 136,-1 185,14 282,3 316,-10 331,11 308,38 288,65 1,65" />
-    </object>
-    <object id="2" type="walk" x="30" y="204">
-      <polyline points="0,0 82,-16 132,-3 238,13 288,-18" />
-    </object>
-    <object id="3" type="walk" x="112" y="188">
-      <polyline points="0,0 13,-28 21,-56" />
-    </object>
-  </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="30" y="204">
-      <point />
-    </object>
-    <object id="21" name="出门去报摊" type="door" x="30" y="204">
-      <point />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="桌上的信封" type="inspect" x="147" y="71" width="66" height="33">
       <properties>
-        <property name="target" value="newsstand_dusk" />
-      </properties>
-    </object>
-    <object id="22" name="桌上的信封" type="inspect" x="133" y="132">
-      <point />
-      <properties>
-        <property name="note" value="把剪下的邮购单和五美元装进信封，收件地址写在封面。" />
+        <property name="note" value="把剪下的邮购单和五美元装进信封，收件地址就印在广告末尾。" />
         <property name="prop" value="envelope" />
       </properties>
     </object>
-    <object id="23" name="去卧室" type="door" x="318" y="186">
+    <object id="2" name="冰箱上的清单" type="inspect" x="169" y="6" width="28" height="32">
+      <properties>
+        <property name="note" value="购物清单的最后另起了一行，写着信封和邮票。" />
+      </properties>
+    </object>
+    <object id="3" name="咖啡杯" type="inspect" x="232" y="68" width="39" height="36">
+      <properties>
+        <property name="note" value="杯底还压着一小截剪下来的广告。纸边染上了一圈咖啡渍。" />
+      </properties>
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Exits" color="#67c4bd">
+    <object id="50" name="出门去报摊" type="door" x="20" y="244">
+      <properties>
+        <property name="target" value="newsstand_dusk" />
+      </properties>
       <point />
+    </object>
+    <object id="51" name="去卧室" type="door" x="165" y="244">
       <properties>
         <property name="target" value="bedroom_night" />
       </properties>
+      <point />
     </object>
   </objectgroup>
 </map>

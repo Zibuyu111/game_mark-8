@@ -287,8 +287,8 @@ namespace Mark8Comic.Runtime
                 {
                     var explorer = app.GetComponentInChildren<MapExplorer>();
                     Require(explorer != null && explorer.IsVisible, "剧情没有进入地图：" + nodeId);
-                    WalkTo(explorer, nodeId);
-                    explorer.Interact();
+                    yield return null;
+                    ClickSpot(app, explorer, nodeId);
                     Require(!explorer.IsVisible, "地图物件没有打开实操：" + nodeId);
                 }
                 if (nodeId == "n07")
@@ -368,16 +368,16 @@ namespace Mark8Comic.Runtime
                 {
                     var explorer = app.GetComponentInChildren<MapExplorer>();
                     Require(explorer != null && explorer.LocationId == "club_room", "俱乐部地图没有打开");
-                    explorer.Interact();
-                    Require(!explorer.InDialogue, "从远处触发了对话");
-                    WalkTo(explorer, "n01a");
-                    explorer.Interact();
-                    Require(explorer.InDialogue, "杂志架没有反应");
-                    WalkTo(explorer, "n01b");
-                    explorer.Interact();
-                    Require(explorer.InDialogue, "靠近雷后无法对话");
-                    yield return new ShotRequest("12-club");
-                    explorer.Interact();
+                    var room = explorer.transform.Find("MapWindow");
+                    ClickSpot(app, explorer, "n01a");
+                    Require(explorer.InDialogue && room.Find("Dialogue/Prop").GetComponent<Image>().sprite != null, "杂志特写没有打开");
+                    yield return new ShotRequest("12-magazine");
+                    ClickControl(room, "Dialogue/Back");
+                    Require(manager.CurrentPendingNodeId == "n01", "收起杂志误选分支");
+                    ClickSpot(app, explorer, "n01b");
+                    Require(explorer.InDialogue && room.Find("Dialogue/Cast/ray").gameObject.activeInHierarchy, "雷没有进场");
+                    yield return new ShotRequest("12-club", 1.05f);
+                    ClickControl(room, "Dialogue/Confirm");
                     Require(manager.CurrentPageId == "p04", "雷的对话没有通向剧情");
                     yield return new ShotRequest("19-ray", 1.05f);
                 }
@@ -426,26 +426,45 @@ namespace Mark8Comic.Runtime
             var map = app.GetComponentInChildren<MapExplorer>();
             Require(map != null && map.IsVisible, "地图探索没有打开");
             var view = map.transform.Find("MapWindow");
-            var player = view.Find("Scene/Actors/Player/Sprite").GetComponent<Image>();
-            Require(player.sprite != null && player.sprite.rect.size == new Vector2(36,48), "全身行走精灵没有加载");
+            Require(view.Find("Scene/Actors") == null, "调查场景不应出现行走角色");
             map.Show("newsstand_dusk");
             yield return null;
-            WalkTo(map, "今日杂志");
-            map.Interact();
-            Require(map.InDialogue, "玩家无法在报摊查看杂志");
-            yield return new ShotRequest("21-street-map");
-            WalkTo(map, "去无线电俱乐部");
-            map.Interact();
-            Require(map.LocationId == "club_room", "无法从室外走进俱乐部");
-            WalkTo(map, "无线电台");
-            map.Interact();
-            var radio = view.Find("Scene/Device 无线电台").GetComponent<Image>();
-            Require(radio.enabled, "无线电台指示灯没有亮");
-            map.Interact();
-            map.Interact();
-            Require(!radio.enabled, "无线电台无法关闭");
-            map.Interact();
+            ClickSpot(app, map, "报社老板");
+            Require(map.InDialogue, "报摊无法交谈");
+            yield return new ShotRequest("21-street-map", 1.05f);
+            app.ToggleMenu();
+            Require(map.IsVisible && !map.InDialogue, "返回没有收起特写");
+            ClickControl(view, "Travel/club_room");
+            yield return null;
+            Require(map.LocationId == "club_room", "无法进入俱乐部");
+            ClickSpot(app, map, "无线电台");
+            var radio = view.Find("Scene/Objects/Device 无线电台").GetComponent<Image>();
+            Require(radio.enabled, "电台指示灯没有亮");
+            ClickSpot(app, map, "无线电台");
+            Require(!radio.enabled, "电台无法关闭");
+            ClickControl(view, "Hints");
             yield return new ShotRequest("22-club-map");
+            ClickSpot(app, map, "出门到街角");
+            Require(map.LocationId == "newsstand_dusk", "无法点击门返回街角");
+            int spotCount = 0;
+            var rooms = (JArray)JObject.Parse(Resources.Load<TextAsset>("StoryMaps/maps").text)["maps"];
+            foreach (var scene in rooms)
+            {
+                map.Show((string)scene["id"]);
+                yield return null;
+                ClickControl(view, "Hints");
+                yield return null;
+                foreach (var point in scene["points"])
+                {
+                    if (point["w"] == null) continue;
+                    var target = (string)point["label"];
+                    var hit = HitSpot(app, map, target);
+                    Require(hit.Find("Hint").GetComponent<CanvasGroup>().alpha > 0, "主动提示未显示：" + target);
+                    CheckHit(app, (RectTransform)hit.Find("Hint/Plate"), hit);
+                    spotCount++;
+                }
+                yield return new ShotRequest("scene-" + map.LocationId);
+            }
             map.transform.Find("MapWindow/Close").GetComponent<Button>().onClick.Invoke();
             Require(!map.IsVisible && !app.MenuOpen && manager.Ended, "返回地图后改变了剧情进度");
             app.OpenChapterSelect();
@@ -454,50 +473,45 @@ namespace Mark8Comic.Runtime
             Require(!app.AnyPanelOpen, "关闭全部面板之后还有面板开着");
 
             summary("pages=" + pageIds.Count + " nodes=" + nodes + " cards=" + manager.GetUnlockedCards().Count
-                + " entrance=1 sounds=" + sounds.Count + " workshop=1 typed=1 freeMode=1");
+                + " hotspots=" + spotCount + " entrance=1 sounds=" + sounds.Count + " workshop=1 typed=1 freeMode=1");
         }
 
-        private static void WalkTo(MapExplorer map, string target)
+        private static RectTransform HitSpot(ComicApp app, MapExplorer map, string label)
         {
-            Vector2? spot = map.Locate(target);
-            Require(spot.HasValue, "地图没有目标：" + target);
-            Vector2Int entry = Vector2Int.FloorToInt(map.Position / 4);
-            var queue = new Queue<Vector2Int>();
-            var previous = new Dictionary<Vector2Int, Vector2Int> { { entry, entry } };
-            queue.Enqueue(entry);
-            Vector2Int best = entry;
-            Vector2 Feet(Vector2Int cell) => new Vector2(cell.x * 4 + 2, cell.y * 4 + 2);
-            var offsets = new[] { Vector2Int.left, Vector2Int.right, Vector2Int.up, Vector2Int.down };
-            while (queue.Count > 0)
-            {
-                var current = queue.Dequeue();
-                if ((Feet(current) - spot.Value).sqrMagnitude < (Feet(best) - spot.Value).sqrMagnitude) best = current;
-                foreach (var offset in offsets)
-                {
-                    var next = current + offset;
-                    if (previous.ContainsKey(next) || !map.CanStand(Feet(next))) continue;
-                    previous.Add(next,current);
-                    queue.Enqueue(next);
-                }
-            }
-            var path = new Stack<Vector2Int>();
-            for (var current = best; current != entry; current = previous[current]) path.Push(current);
-            if (path.Count == 0 && map.InDialogue) map.Interact();
-            else
-            {
-                Move(Feet(entry));
-                while (path.Count > 0) Move(Feet(path.Pop()));
-            }
-            var nearest = map.Nearby();
-            Require(nearest != null && (nearest.label == target || nearest.activity == target),
-                "键盘移动没有走到目标：" + target);
+            Canvas.ForceUpdateCanvases();
+            var rect = map.transform.Find("MapWindow/Scene/Objects/" + label) as RectTransform;
+            Require(rect != null && rect.gameObject.activeInHierarchy, "没有交互区：" + label);
+            CheckHit(app, rect, rect);
+            return rect;
+        }
 
-            void Move(Vector2 destination)
+        private static void CheckHit(ComicApp app, RectTransform rect, RectTransform owner)
+        {
+            Canvas.ForceUpdateCanvases();
+            var pointer = new PointerEventData(EventSystem.current)
             {
-                Vector2 delta = destination - map.Position;
-                if (delta.sqrMagnitude < .01f) return;
-                map.Walk(delta.normalized, delta.magnitude / 92);
-            }
+                position = RectTransformUtility.WorldToScreenPoint(app.UiCamera, rect.TransformPoint(rect.rect.center))
+            };
+            var hits = new List<RaycastResult>();
+            EventSystem.current.RaycastAll(pointer, hits);
+            Require(hits.Count > 0 && ExecuteEvents.GetEventHandler<IPointerClickHandler>(hits[0].gameObject)
+                == owner.gameObject, "交互被遮挡：" + owner.name + " / " + rect.name +
+                "，实际命中 " + (hits.Count == 0 ? "空白" : hits[0].gameObject.name));
+        }
+
+        private static void ClickSpot(ComicApp app, MapExplorer map, string key)
+        {
+            var rooms = JObject.Parse(Resources.Load<TextAsset>("StoryMaps/maps").text)["maps"];
+            var scene = rooms.First(r => (string)r["id"] == map.LocationId);
+            string label = (string)scene["points"].First(p => (string)p["label"] == key || (string)p["activity"] == key)["label"];
+            var hit = HitSpot(app, map, label);
+            var pointer = new PointerEventData(EventSystem.current) { button = PointerEventData.InputButton.Left };
+            ExecuteEvents.Execute(hit.gameObject, pointer, ExecuteEvents.pointerEnterHandler);
+            Require(hit.Find("Hint").GetComponent<CanvasGroup>().alpha > 0, "悬停未显示名称：" + label);
+            var plate = (RectTransform)hit.Find("Hint/Plate");
+            CheckHit(app, plate, hit);
+            ExecuteEvents.ExecuteHierarchy(plate.gameObject, pointer, ExecuteEvents.pointerClickHandler);
+            ExecuteEvents.Execute(hit.gameObject, pointer, ExecuteEvents.pointerExitHandler);
         }
 
         private static Transform ActivityControls(ComicApp app, out Button next)

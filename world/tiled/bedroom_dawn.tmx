@@ -29,30 +29,32 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="15" y="173">
-      <polygon points="0,0 49,-19 78,-6 110,11 159,24 196,7 227,-6 265,-9 294,-21 311,2 305,28 250,58 -2,58" />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="电传机与打印纸" type="inspect" x="238" y="9" width="79" height="77">
+      <properties>
+        <property name="note" value="卷纸还留着最后一次测试的输出。" />
+        <property name="prop" value="typed_sheet" />
+      </properties>
     </object>
-    <object id="2" type="walk" x="32" y="199">
-      <polyline points="0,0 65,-13 135,17 200,23 274,1 277,-25" />
+    <object id="2" name="前面板" type="inspect" x="365" y="143" width="72" height="57">
+      <properties>
+        <property name="note" value="一排数据灯下方，拨杆还停在上一次输入的位置。" />
+        <property name="prop" value="front_panel" />
+      </properties>
+    </object>
+    <object id="3" name="床边的书" type="inspect" x="182" y="157" width="50" height="44">
+      <properties>
+        <property name="note" value="杂志封面已经翻旧了。书页里夹着最早那张手写清单。" />
+        <property name="prop" value="magazine" />
+      </properties>
     </object>
   </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="32" y="199">
-      <point />
-    </object>
-    <object id="21" name="回到书桌" type="door" x="32" y="199">
-      <point />
+  <objectgroup id="5" name="Exits" color="#67c4bd">
+    <object id="50" name="回到书桌" type="door" x="20" y="244">
       <properties>
         <property name="target" value="desk_wall" />
       </properties>
-    </object>
-    <object id="22" name="电传机与打印纸" type="inspect" x="309" y="174">
       <point />
-      <properties>
-        <property name="note" value="电传的卷纸留着最后一次测试输出。" />
-        <property name="prop" value="typed_sheet" />
-      </properties>
     </object>
   </objectgroup>
 </map>

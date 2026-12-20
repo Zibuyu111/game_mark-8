@@ -49,7 +49,7 @@ namespace Mark8Comic.Runtime.Widgets
             AddItem(panel, "继续", "menu_resume", () => { if (Resumed != null) Resumed(); });
             AddItem(panel, "章节", "menu_chapters", () => { if (ChapterSelectRequested != null) ChapterSelectRequested(); });
             AddItem(panel, "知识卡集", "menu_collection", () => { if (CollectionRequested != null) CollectionRequested(); });
-            AddItem(panel, "地图", "menu_map", () => { if (MapRequested != null) MapRequested(); });
+            AddItem(panel, "场景探索", "menu_map", () => { if (MapRequested != null) MapRequested(); });
             freeItem = AddItem(panel, "自由编写", "menu_free_mode", () => { if (FreeModeRequested != null) FreeModeRequested(); });
             AddItem(panel, "重新开始", "menu_restart", () => { if (RestartRequested != null) RestartRequested(); });
             AddItem(panel, "退出", "menu_quit", () => { if (QuitRequested != null) QuitRequested(); });

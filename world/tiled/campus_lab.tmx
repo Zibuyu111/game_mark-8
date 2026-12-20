@@ -29,56 +29,43 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="17" y="215">
-      <polygon points="0,0 74,-11 103,-31 128,-64 129,-100 156,-111 173,-99 169,-70 173,-52 163,-29 199,-11 259,-18 296,-15 306,15 -1,16" />
-    </object>
-    <object id="2" type="walk" x="40" y="218">
-      <polyline points="0,0 72,6 106,-28 129,-62" />
-    </object>
-    <object id="3" type="walk" x="146" y="190">
-      <polyline points="0,0 64,27 131,29 144,15" />
-    </object>
-    <object id="4" type="walk" x="169" y="156">
-      <polyline points="0,0 -5,-18 -1,-39" />
-    </object>
-  </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="40" y="218">
-      <point />
-    </object>
-    <object id="21" name="离开机房" type="door" x="40" y="218">
-      <point />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="找黛娜聊聊" type="talk" x="191" y="75" width="102" height="72">
       <properties>
-        <property name="target" value="yard_sale" />
-      </properties>
-    </object>
-    <object id="22" name="磁带归档" type="talk" x="165" y="129">
-      <point />
-      <properties>
-        <property name="note" value="待归档的磁带在柜旁。别弄混编号，电传机还等着你搬走。" />
-        <property name="prop" value="reel_drive" />
+        <property name="note" value="待归档的磁带在柜旁。别弄混编号，那台退役电传机还等着你搬走呢。" />
         <property name="actor" value="dana" />
-        <property name="actorX" value="182" type="int" />
-        <property name="actorY" value="105" type="int" />
         <property name="speaker" value="黛娜" />
       </properties>
     </object>
-    <object id="23" name="旧电传机" type="inspect" x="290" y="205">
-      <point />
+    <object id="2" name="旧电传机" type="inspect" x="22" y="91" width="81" height="72">
       <properties>
-        <property name="note" value="这台退役电传可以搬回家。装好 Mark-8 后，从 3:0 串行输出连到它的输入。" />
+        <property name="note" value="装好 Mark-8 后，从 3 号输出端口的第 0 位接到电传机输入。" />
         <property name="prop" value="teletype" />
         <property name="activity" value="assembly" />
       </properties>
     </object>
-    <object id="60" name="磁带机" type="switch" x="163" y="145">
-      <point />
+    <object id="3" name="磁带机" type="switch" x="344" y="102" width="134" height="111">
       <properties>
+        <property name="note" value="读带灯亮了，卷盘带着磁带转起来。" />
         <property name="effect" value="tape" />
-        <property name="note" value="按下播放键，磁带卷盘开始转动。" />
-        <property name="offNote" value="按下停止键，卷盘停住了。" />
+        <property name="fx" value="357" type="int" />
+        <property name="fy" value="204" type="int" />
+        <property name="offNote" value="卷盘停下，读带灯也灭了。" />
       </properties>
+    </object>
+    <object id="4" name="磁带档案柜" type="inspect" x="59" y="45" width="112" height="44">
+      <properties>
+        <property name="note" value="每卷磁带都有一个编号，目录上写着它在柜里的位置。" />
+        <property name="prop" value="reel_drive" />
+      </properties>
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Exits" color="#67c4bd">
+    <object id="50" name="离开机房" type="door" x="20" y="244">
+      <properties>
+        <property name="target" value="yard_sale" />
+      </properties>
+      <point />
     </object>
   </objectgroup>
 </map>

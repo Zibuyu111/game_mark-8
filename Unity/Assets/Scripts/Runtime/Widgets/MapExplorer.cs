@@ -13,85 +13,84 @@ namespace Mark8Comic.Runtime.Widgets
         [Serializable] private sealed class Room
         {
             public string id, title;
-            public string[] walk;
-            public int spawnX, spawnY;
             public Stop[] points;
         }
-        [Serializable] internal sealed class Stop
+        [Serializable] private sealed class Stop
         {
-            public int x, y, actorX, actorY;
-            public string kind, label, note, prop, target, activity, actor, speaker, effect, offNote, followup, confirm;
-            public Vector2 Spot => new Vector2(x, y);
-        }
-        private sealed class Person
-        {
-            public RectTransform rect;
-            public Image image;
-            public Sprite[,] frames;
-            public float foot;
+            public int x, y, w, h, fx, fy;
+            public string kind, label, note, prop, target, activity, actor, speaker, effect, offNote, confirm;
         }
 
-        private const int Width = 504, Height = 232, Tile = 64;
-        private const float MapWidth = 1680, Zoom = MapWidth / Width, Speed = 92f;
-        private const float MapHeight = Height * Zoom, WindowHeight = 846;
-        private const float Reach = 23f;
+        private const float Width = 1920, Height = 1080, Zoom = Width / 504, ArtHeight = 232 * Zoom;
         private static readonly Vector2 TopLeft = Vector2.up;
         private static readonly Color Ink = new Color32(25, 27, 36, 255);
-        private static readonly Color Gold = new Color32(239, 185, 112, 255);
-        private static readonly Color Paper = new Color32(243, 228, 194, 255);
+        private static readonly Color Gold = new Color32(241, 191, 116, 255);
+        private static readonly Color Paper = new Color32(248, 235, 202, 255);
+        private static readonly Color Sage = new Color32(154, 222, 200, 255);
 
-        private readonly List<RawImage> tiles = new List<RawImage>();
-        private readonly List<Person> npcs = new List<Person>();
-        private readonly Dictionary<string, Sprite[,]> sprites = new Dictionary<string, Sprite[,]>();
-        private readonly Dictionary<Stop, Graphic> effects = new Dictionary<Stop, Graphic>();
+        private readonly RawImage[] layers = new RawImage[3];
+        private readonly Dictionary<Stop, CanvasGroup> tags = new Dictionary<Stop, CanvasGroup>();
+        private readonly Dictionary<Stop, Image> effects = new Dictionary<Stop, Image>();
         private readonly HashSet<Stop> switchedOn = new HashSet<Stop>();
-        private readonly List<Person> depth = new List<Person>();
+        private readonly Dictionary<string, StoryStage.Actor> cast = new Dictionary<string, StoryStage.Actor>();
+        private readonly HashSet<string> introduced = new HashSet<string>();
         private Catalog catalog;
         private Room room;
-        private RectTransform window, stage, actors, prompt, dialogue;
-        private Text title, promptText, speaker, message;
-        private Image portrait;
-        private Button action;
-        private Stop viewed;
-        private Person player;
-        private Vector2 position;
-        private int direction;
-        private float stride;
+        private RectTransform window, stage, objects, routes, dialogue, actors;
+        private Text title, status, speaker, message;
+        private Image prop;
+        private Button hints, action;
+        private Stop viewed, hovered;
+        private bool showAll;
+        private float elapsed, statusTime;
         public bool IsVisible => gameObject.activeSelf;
         public string LocationId => room?.id;
         public event Action Closed;
+        public event Action<string, string> ConversationContinued;
         public Func<string, bool> ActivityAvailable { get; set; }
         public Func<string, bool> OpenActivity { get; set; }
-        internal Vector2 Position => position;
         internal bool InDialogue => viewed != null;
 
         public void Build(Transform parent)
         {
             UiKit.Background(UiKit.Stretch(parent, "Backdrop"), Ink);
             window = UiKit.Anchored(parent, "MapWindow", Vector2.one / 2, Vector2.one / 2,
-                new Vector2(MapWidth, WindowHeight), Vector2.zero);
-            title = Label(window, "Title", "", 19, 8, 650, 57, 31, Paper);
-            Key(window, "Close", "返回剧情", 1418, 9, 230, 51, () => Closed?.Invoke());
-            stage = Place(window, "Scene", 0, 67, MapWidth, MapHeight);
+                new Vector2(Width, Height), Vector2.zero);
+            Bar(window, 38, 24, 6, 36, Gold);
+            title = Label(window, "Title", "", 63, 0, 640, 82, 35, Paper);
+            hints = Key(window, "Hints", "显示提示", 1490, 12, 178, 57, ToggleHints);
+            Key(window, "Close", "返回剧情", 1690, 12, 191, 57, () => Closed?.Invoke());
+            stage = Place(window, "Scene", 0, 82, Width, ArtHeight);
             stage.gameObject.AddComponent<RectMask2D>();
-            AddTiles(0);
-            AddTiles(1);
-            actors = UiKit.Stretch(stage, "Actors");
-            player = BuildPerson("player", "Player");
-            AddTiles(2);
+            for (int i = 0; i < layers.Length; i++)
+            {
+                var image = UiKit.Stretch(stage, "Plane" + i).gameObject.AddComponent<RawImage>();
+                image.raycastTarget = false;
+                image.uvRect = new Rect(0, 1 - (i * 256 + 232) / 768f, 504 / 512f, 232 / 768f);
+                layers[i] = image;
+            }
+            routes = Place(window, "Travel", 35, 986, 1080, 72);
+            status = Label(window, "Status", "", 1090, 976, 785, 88, 25, Sage, TextAnchor.MiddleRight);
+            Bar(window, 0, 82 + ArtHeight, Width, 3, Gold);
 
-            prompt = Place(stage, "Nearby", 0, 0, 280, 43);
-            UiKit.Background(prompt, new Color32(33, 32, 42, 245), "ui_panel").raycastTarget = false;
-            promptText = Label(prompt, "Action", "", 4, 0, 272, 43, 22, Gold, TextAnchor.MiddleCenter);
-
-            dialogue = Place(window, "Dialogue", 36, WindowHeight - 198, MapWidth - 72, 172);
-            UiKit.Background(dialogue, new Color32(31, 30, 39, 254), "ui_panel");
-            portrait = Place(dialogue, "Portrait", 17, 15, 148, 143).gameObject.AddComponent<Image>();
-            portrait.preserveAspect = true;
-            portrait.raycastTarget = false;
-            speaker = Label(dialogue, "Speaker", "", 184, 18, 1020, 34, 26, Gold);
-            message = Label(dialogue, "Text", "", 184, 55, 1040, 96, 27, Paper, TextAnchor.UpperLeft);
-            action = Key(dialogue, "Confirm", "继续", 1300, 90, 275, 55, Confirm);
+            dialogue = UiKit.Stretch(window, "Dialogue");
+            UiKit.Background(dialogue, new Color32(14, 16, 28, 146));
+            var dismiss = dialogue.gameObject.AddComponent<Button>();
+            dismiss.transition = Selectable.Transition.None;
+            dismiss.navigation = new Navigation { mode = Navigation.Mode.None };
+            dismiss.onClick.AddListener(CloseDialogue);
+            actors = Place(dialogue, "Cast", 0, 0, Width, 880);
+            actors.gameObject.AddComponent<RectMask2D>();
+            prop = Place(dialogue, "Prop", 640, 176, 640, 570).gameObject.AddComponent<Image>();
+            prop.preserveAspect = true;
+            prop.raycastTarget = false;
+            var caption = Place(dialogue, "Caption", 0, 880, Width, 200);
+            UiKit.Background(caption, Ink);
+            Bar(caption, 0, 0, Width, 3, Gold);
+            speaker = Label(caption, "Speaker", "", 85, 24, 1200, 42, 30, Gold);
+            message = Label(caption, "Text", "", 85, 82, 1280, 100, 29, Paper, TextAnchor.UpperLeft);
+            Key(dialogue, "Back", "收起", 1412, 948, 168, 67, CloseDialogue);
+            action = Key(dialogue, "Confirm", "", 1602, 948, 248, 67, Confirm, true);
             Hide();
         }
 
@@ -103,9 +102,9 @@ namespace Mark8Comic.Runtime.Widgets
                 if (asset != null) catalog = JsonUtility.FromJson<Catalog>(asset.text);
             }
             if (catalog?.maps == null || catalog.maps.Length == 0) return false;
-            var start = FindRoom(sceneId) ?? catalog.maps[0];
             gameObject.SetActive(true);
-            LoadRoom(start, null);
+            showAll = false;
+            LoadRoom(FindRoom(sceneId) ?? catalog.maps[0]);
             FitWindow();
             return true;
         }
@@ -118,50 +117,57 @@ namespace Mark8Comic.Runtime.Widgets
 
         public void ResetWorld() => switchedOn.Clear();
 
+        public void Back()
+        {
+            if (InDialogue) CloseDialogue();
+            else if (showAll) ToggleHints();
+            else Closed?.Invoke();
+        }
+
         private Room FindRoom(string id) => Array.Find(catalog.maps, item => item.id == id);
 
-        private void LoadRoom(Room next, string from)
+        private void LoadRoom(Room next)
         {
-            room = next;
             CloseDialogue();
+            room = next;
             title.text = room.title;
-            var entry = Array.Find(room.points, point => point.target == from && !string.IsNullOrEmpty(from));
-            position = entry?.Spot ?? new Vector2(room.spawnX * 4 + 2, room.spawnY * 4 + 2);
-            if (!CanStand(position)) position = new Vector2(room.spawnX * 4 + 2, room.spawnY * 4 + 2);
-            direction = 0;
-            stride = 0;
             var atlas = Resources.Load<Texture2D>("StoryMaps/" + room.id);
-            foreach (var tile in tiles) tile.texture = atlas;
-
-            foreach (var npc in npcs) Remove(npc.rect.gameObject);
-            npcs.Clear();
-            foreach (var effect in effects.Values) Remove(effect.gameObject);
+            foreach (var layer in layers) layer.texture = atlas;
+            if (objects != null) Remove(objects.gameObject);
+            foreach (Transform old in routes) Remove(old.gameObject);
+            tags.Clear();
             effects.Clear();
+            introduced.Clear();
+            hovered = null;
+            objects = UiKit.Stretch(stage, "Objects");
+            float left = 0;
             foreach (var point in room.points)
             {
-                if (!string.IsNullOrEmpty(point.actor))
+                if (point.kind == "door")
                 {
-                    var npc = BuildPerson(point.actor, point.speaker);
-                    DrawPerson(npc, new Vector2(point.actorX, point.actorY), 0, 0);
-                    npcs.Add(npc);
+                    string label = FindRoom(point.target).title;
+                    float width = 83 + 27 * label.Length;
+                    Key(routes, point.target, "→  " + label, left, 3, width, 64, () => Activate(point));
+                    left += width + 16;
                 }
                 if (point.kind == "switch") AddEffect(point);
+                if (point.w != 0) AddSpot(point);
             }
-            DrawPerson(player, position, direction, 0);
-            RefreshDepth();
-            RefreshPrompt();
+            statusTime = 0;
+            RefreshHints();
+            RefreshStatus();
         }
 
         private void AddEffect(Stop point)
         {
-            var size = point.effect == "lamp" ? new Vector2(158, 113) : new Vector2(34, 19);
-            var marker = Place(stage, "Device " + point.label, point.x * Zoom - size.x / 2,
-                point.y * Zoom - size.y - 34, size.x, size.y).gameObject.AddComponent<Image>();
-            marker.sprite = Resources.Load<Sprite>("StoryTiles/" + (point.effect == "lamp" ? "lamp_glow" : "device_glow"));
-            marker.raycastTarget = false;
-            marker.enabled = switchedOn.Contains(point);
-            marker.transform.SetSiblingIndex(actors.GetSiblingIndex());
-            effects.Add(point, marker);
+            bool lamp = point.effect == "lamp";
+            var size = lamp ? new Vector2(420, 280) : new Vector2(48, 26);
+            var image = Place(objects, "Device " + point.label, point.fx * Zoom - size.x / 2,
+                point.fy * Zoom - size.y / 2, size.x, size.y).gameObject.AddComponent<Image>();
+            image.sprite = Resources.Load<Sprite>("StoryTiles/" + (lamp ? "lamp_glow" : "device_glow"));
+            image.raycastTarget = false;
+            image.enabled = switchedOn.Contains(point);
+            effects.Add(point, image);
         }
 
         private static void Remove(GameObject item)
@@ -170,212 +176,184 @@ namespace Mark8Comic.Runtime.Widgets
             Destroy(item);
         }
 
-        private void AddTiles(int layer)
+        private void AddSpot(Stop point)
         {
-            const float atlasWidth = 512, atlasHeight = 768;
-            for (int y = 0; y < Height; y += Tile)
-            for (int x = 0; x < Width; x += Tile)
+            float width = point.w * Zoom, height = point.h * Zoom;
+            var rect = Place(objects, point.label, point.x * Zoom, point.y * Zoom, width, height);
+            var target = UiKit.Background(rect, Color.clear);
+            var button = rect.gameObject.AddComponent<Button>();
+            button.transition = Selectable.Transition.None;
+            button.navigation = new Navigation { mode = Navigation.Mode.None };
+            button.targetGraphic = target;
+            button.onClick.AddListener(() =>
             {
-                int w = Mathf.Min(Tile, Width - x), h = Mathf.Min(Tile, Height - y);
-                var rect = Place(stage, "Tile", x * Zoom, y * Zoom, w * Zoom, h * Zoom);
-                var image = rect.gameObject.AddComponent<RawImage>();
-                image.raycastTarget = false;
-                image.uvRect = new Rect(x / atlasWidth, 1 - (layer * 256 + y + h) / atlasHeight,
-                    w / atlasWidth, h / atlasHeight);
-                tiles.Add(image);
+                UiKit.ReportClick("scene_" + point.kind);
+                Activate(point);
+            });
+            var trigger = rect.gameObject.AddComponent<EventTrigger>();
+            var enter = new EventTrigger.Entry { eventID = EventTriggerType.PointerEnter };
+            var exit = new EventTrigger.Entry { eventID = EventTriggerType.PointerExit };
+            enter.callback.AddListener(_ => { hovered = point; RefreshHints(); });
+            exit.callback.AddListener(_ => { if (hovered == point) hovered = null; RefreshHints(); });
+            trigger.triggers.Add(enter);
+            trigger.triggers.Add(exit);
+
+            var tag = UiKit.Stretch(rect, "Hint");
+            var accent = point.kind == "talk" || point.kind == "door" ? Sage : Gold;
+            float length = 40 + 26 * point.label.Length;
+            float left = Mathf.Clamp((width - length) / 2, 6 - point.x * Zoom, Width - length - 6 - point.x * Zoom);
+            float top = LabelOffset(point, point.x * Zoom + left, length);
+            var plate = Place(tag, "Plate", left, top, length, 51);
+            UiKit.Background(plate, new Color32(22, 24, 32, 246));
+            Bar(plate, 0, 0, 5, 51, accent);
+            Label(plate, "Label", point.label, 4, 0, length - 5, 50, 25, Paper, TextAnchor.MiddleCenter);
+            for (int i = 0; i < 4; i++)
+            {
+                bool right = i % 2 != 0, low = i > 1;
+                Bar(tag, right ? width - 21 : 0, low ? height - 5 : 0, 21, 5, accent);
+                Bar(tag, right ? width - 5 : 0, low ? height - 21 : 0, 5, 21, accent);
+            }
+            tags.Add(point, tag.gameObject.AddComponent<CanvasGroup>());
+        }
+
+        private float LabelOffset(Stop owner, float x, float width)
+        {
+            foreach (float offset in new[] { -50f, owner.h * Zoom - 1 })
+            {
+                var label = new Rect(x, owner.y * Zoom + offset, width, 51);
+                if (label.y < 1 || label.yMax > ArtHeight - 1) continue;
+                bool blocked = Array.Exists(room.points, p => p != owner && p.w > 0 &&
+                    label.Overlaps(new Rect(p.x * Zoom, p.y * Zoom, p.w * Zoom, p.h * Zoom)));
+                if (!blocked) return offset;
+            }
+            return 8;
+        }
+
+        private void ToggleHints()
+        {
+            showAll = !showAll;
+            RefreshHints();
+        }
+
+        private void RefreshHints()
+        {
+            foreach (var item in tags)
+            {
+                bool visible = !InDialogue && (showAll || hovered == item.Key);
+                item.Value.blocksRaycasts = visible;
+                item.Value.alpha = visible ? 1 : 0;
+            }
+            hints.GetComponentInChildren<Text>().text = showAll ? "隐藏提示" : "显示提示";
+        }
+
+        private void RefreshStatus()
+        {
+            var step = Array.Find(room.points, Available);
+            switch (step?.activity)
+            {
+                case "n01a":
+                case "n01b": status.text = "翻翻架上的杂志，或到长桌边找雷聊聊。"; break;
+                case "n03": status.text = "看看零件柜里装着多少片 1101。"; break;
+                case "n05": status.text = "摊上有几种芯片，先核对型号和报价。"; break;
+                case "n06": status.text = "给 8008 插座通电前，先把芯片取下。"; break;
+                case "n07": status.text = "把串行输出接到电传机。"; break;
+                case "n08": status.text = "试着用前面板输入字母 H。"; break;
+                case "assembly": status.text = "零件备齐，可以开始装机了。"; break;
+                default: status.text = ""; break;
             }
         }
 
-        private Person BuildPerson(string id, string label)
+        private bool Available(Stop point) => !string.IsNullOrEmpty(point.activity)
+            && ActivityAvailable?.Invoke(point.activity) == true;
+
+        private void Activate(Stop point)
         {
-            const int pixelWidth = 36, pixelHeight = 48;
-            if (!sprites.TryGetValue(id, out var frames))
+            if (InDialogue || !IsVisible) return;
+            if (point.kind == "door")
             {
-                var sheet = Resources.Load<Texture2D>("MapActors/" + id);
-                frames = new Sprite[4, 4];
-                if (sheet != null)
-                {
-                    sheet.filterMode = FilterMode.Point;
-                    for (int facing = 0; facing < 4; facing++)
-                    for (int column = 0; column < 4; column++)
-                        frames[facing, column] = Sprite.Create(sheet,
-                            new Rect(column * pixelWidth, (3-facing) * pixelHeight, pixelWidth, pixelHeight),
-                            new Vector2(.5f, 0), 1, 0, SpriteMeshType.FullRect);
-                }
-                sprites.Add(id, frames);
+                LoadRoom(FindRoom(point.target));
+                return;
             }
-            var rect = UiKit.Anchored(actors, label, TopLeft, new Vector2(.5f, 0),
-                new Vector2(pixelWidth * Zoom, pixelHeight * Zoom), Vector2.zero);
-            var shadow = Place(rect, "Shadow", 13 * Zoom, 44 * Zoom, 13 * Zoom, 5 * Zoom).gameObject.AddComponent<Image>();
-            shadow.sprite = Resources.Load<Sprite>("StoryTiles/foot_marker");
-            shadow.raycastTarget = false;
-            shadow.color = new Color(.14f, .11f, .15f, .68f);
-            var image = UiKit.Stretch(rect, "Sprite").gameObject.AddComponent<Image>();
-            image.raycastTarget = false;
-            image.sprite = frames[0,0];
-            image.enabled = image.sprite != null;
-            return new Person { rect = rect, frames = frames, image = image };
+            if (point.kind == "switch")
+            {
+                bool on = switchedOn.Add(point);
+                if (!on) switchedOn.Remove(point);
+                effects[point].enabled = on;
+                status.text = on ? point.note : point.offNote;
+                statusTime = 4f;
+                return;
+            }
+            bool ready = Available(point);
+            if (ready && string.IsNullOrEmpty(point.confirm) && OpenActivity?.Invoke(point.activity) == true) return;
+            viewed = point;
+            hovered = null;
+            speaker.text = string.IsNullOrEmpty(point.speaker) ? point.label : point.speaker;
+            message.text = point.note;
+            prop.sprite = string.IsNullOrEmpty(point.prop) ? null : Resources.Load<Sprite>("StoryProps/" + point.prop);
+            prop.enabled = prop.sprite != null;
+            action.gameObject.SetActive(ready);
+            if (ready) action.GetComponentInChildren<Text>().text = point.confirm;
+            dialogue.gameObject.SetActive(true);
+            if (!string.IsNullOrEmpty(point.actor))
+            {
+                elapsed = 0;
+                ShowActor("player");
+                ShowActor(point.actor);
+            }
+            RefreshHints();
         }
 
-        private static void DrawPerson(Person person, Vector2 feet, int facing, int frame)
+        private void ShowActor(string id)
         {
-            person.foot = feet.y;
-            person.rect.anchoredPosition = new Vector2(Mathf.Round(feet.x) * Zoom, -Mathf.Round(feet.y) * Zoom);
-            person.image.sprite = person.frames[facing, frame];
-        }
-
-        private void RefreshDepth()
-        {
-            depth.Clear();
-            depth.Add(player);
-            depth.AddRange(npcs);
-            depth.Sort((a,b) => a.foot.CompareTo(b.foot));
-            foreach (var person in depth) person.rect.SetAsLastSibling();
+            if (!cast.TryGetValue(id, out var actor))
+            {
+                actor = StoryStage.CreateActor(actors, id, id == "player" ? -1 : 1, id == "dana");
+                if (actor == null) return;
+                cast.Add(id, actor);
+            }
+            actor.entering = introduced.Add(id);
+            actor.pivot.gameObject.SetActive(true);
+            StoryStage.Pose(actor, actors, 555, elapsed);
         }
 
         private void Update()
         {
-            if (room == null) return;
-            if (Input.GetKeyDown(KeyCode.E)) Interact();
-            if (!IsVisible) return;
-            int x = (Held(KeyCode.D, KeyCode.RightArrow) ? 1 : 0) - (Held(KeyCode.A, KeyCode.LeftArrow) ? 1 : 0);
-            int y = (Held(KeyCode.S, KeyCode.DownArrow) ? 1 : 0) - (Held(KeyCode.W, KeyCode.UpArrow) ? 1 : 0);
-            Walk(new Vector2(x,y), Time.unscaledDeltaTime);
-        }
-
-        private static bool Held(KeyCode a, KeyCode b) => Input.GetKey(a) || Input.GetKey(b);
-
-        internal void Walk(Vector2 input, float dt)
-        {
-            if (input.sqrMagnitude < .01f)
-            {
-                stride = 0;
-                DrawPerson(player, position, direction, 0);
-                RefreshPrompt();
-                return;
-            }
-            if (viewed != null) CloseDialogue();
-            direction = Mathf.Abs(input.x) >= Mathf.Abs(input.y) ? (input.x < 0 ? 1 : 2) : (input.y < 0 ? 3 : 0);
-            Vector2 delta = Vector2.ClampMagnitude(input,1) * Speed * Mathf.Clamp(dt,0,.05f);
-            int count = Mathf.Max(1, Mathf.CeilToInt(delta.magnitude / 2));
-            Vector2 step = delta / count;
-            Vector2 start = position;
-            for (int i = 0; i < count; i++)
-            {
-                var horizontal = position + new Vector2(step.x,0);
-                if (CanStand(horizontal)) position = horizontal;
-                var vertical = position + new Vector2(0,step.y);
-                if (CanStand(vertical)) position = vertical;
-            }
-            float distance = Vector2.Distance(start,position);
-            stride = distance > .001f ? stride + distance : 0;
-            int frame = (int)(stride / 7) % 4;
-            DrawPerson(player, position, direction, frame);
-            RefreshDepth();
-            RefreshPrompt();
-        }
-
-        internal bool CanStand(Vector2 feet)
-        {
-            int x = Mathf.FloorToInt(feet.x / 4), y = Mathf.FloorToInt(feet.y / 4);
-            return y >= 0 && y < room.walk.Length && x >= 0 &&
-                x < room.walk[y].Length && room.walk[y][x] == '1';
-        }
-
-        internal Stop Nearby()
-        {
-            Stop closest = null;
-            float distance = Reach * Reach;
-            foreach (var point in room.points)
-            {
-                float current = (position-point.Spot).sqrMagnitude;
-                if (current >= distance) continue;
-                closest = point;
-                distance = current;
-            }
-            return closest;
-        }
-
-        internal Vector2? Locate(string label)
-        {
-            Stop stop = Array.Find(room.points, point => point.label == label || point.activity == label);
-            return stop?.Spot;
-        }
-
-        private void RefreshPrompt()
-        {
-            Stop nearby = viewed == null ? Nearby() : null;
-            prompt.gameObject.SetActive(nearby != null);
-            if (nearby == null) return;
-            float x = Mathf.Clamp(position.x * Zoom - 140, 0, MapWidth - 280);
-            float y = Mathf.Max(0, (position.y - 62) * Zoom);
-            prompt.anchoredPosition = new Vector2(x, -y);
-            promptText.text = "E   " + nearby.label;
-        }
-
-        internal void Interact()
-        {
-            if (viewed != null)
-            {
-                Confirm();
-                return;
-            }
-            var nearby = Nearby();
-            if (nearby == null) return;
-            if (nearby.kind == "door")
-            {
-                var next = FindRoom(nearby.target);
-                if (next != null) LoadRoom(next, room.id);
-                return;
-            }
-            string text = nearby.note;
-            if (nearby.kind == "switch")
-            {
-                if (!switchedOn.Add(nearby))
-                {
-                    switchedOn.Remove(nearby);
-                    text = nearby.offNote;
-                }
-                effects[nearby].enabled = switchedOn.Contains(nearby);
-            }
-            else if (string.IsNullOrEmpty(nearby.confirm) && !string.IsNullOrEmpty(nearby.activity)
-                && ActivityAvailable?.Invoke(nearby.activity) == true && OpenActivity?.Invoke(nearby.activity) == true) return;
-
-            viewed = nearby;
-            speaker.text = string.IsNullOrEmpty(nearby.speaker) ? nearby.label : nearby.speaker;
-            if (!string.IsNullOrEmpty(nearby.followup) && ActivityAvailable?.Invoke(nearby.activity) == true)
-                text += "\n" + nearby.followup;
-            message.text = text;
-            portrait.sprite = !string.IsNullOrEmpty(nearby.actor) ? Resources.Load<Sprite>("StoryActors/" + nearby.actor + "/0")
-                : !string.IsNullOrEmpty(nearby.prop) ? Resources.Load<Sprite>("StoryProps/" + nearby.prop) : null;
-            portrait.enabled = portrait.sprite != null;
-            action.GetComponentInChildren<Text>().text = !string.IsNullOrEmpty(nearby.confirm)
-                && ActivityAvailable?.Invoke(nearby.activity) == true ? nearby.confirm : "收起";
-            dialogue.gameObject.SetActive(true);
-            RefreshPrompt();
+            if (statusTime > 0 && (statusTime -= Time.unscaledDeltaTime) <= 0) RefreshStatus();
+            if (Input.GetKeyDown(KeyCode.H) && !InDialogue) ToggleHints();
+            if (Input.GetMouseButtonDown(1)) Back();
+            if (!InDialogue || elapsed >= 1f) return;
+            elapsed += Time.unscaledDeltaTime;
+            foreach (var actor in cast.Values)
+                if (actor.pivot.gameObject.activeSelf) StoryStage.Pose(actor, actors, 555, elapsed);
         }
 
         private void Confirm()
         {
-            Stop stop = viewed;
-            CloseDialogue();
-            if (!string.IsNullOrEmpty(stop?.activity) && ActivityAvailable?.Invoke(stop.activity) == true)
-                OpenActivity?.Invoke(stop.activity);
+            if (viewed == null || !Available(viewed)) return;
+            if (!string.IsNullOrEmpty(viewed.actor)) ConversationContinued?.Invoke(room.id, viewed.actor);
+            OpenActivity?.Invoke(viewed.activity);
         }
 
         private void CloseDialogue()
         {
             viewed = null;
-            if (dialogue != null) dialogue.gameObject.SetActive(false);
+            foreach (var actor in cast.Values) actor.pivot.gameObject.SetActive(false);
+            dialogue.gameObject.SetActive(false);
+            RefreshHints();
             if (EventSystem.current != null && IsVisible) EventSystem.current.SetSelectedGameObject(null);
         }
 
+        private static void Bar(Transform parent, float x, float y, float width, float height, Color color)
+        {
+            UiKit.Background(Place(parent, "Rule", x, y, width, height), color).raycastTarget = false;
+        }
+
         private static Button Key(Transform parent, string name, string label, float x, float y,
-            float width, float height, Action handler)
+            float width, float height, Action handler, bool primary = false)
         {
             var button = UiKit.Button(parent, name, label, "map_" + name, handler, TopLeft, TopLeft,
                 new Vector2(width, height), new Vector2(x, -y), 24);
-            UiKit.InstrumentKey(button, false);
+            UiKit.InstrumentKey(button, primary);
             button.navigation = new Navigation { mode = Navigation.Mode.None };
             return button;
         }
@@ -400,7 +378,7 @@ namespace Mark8Comic.Runtime.Widgets
         {
             if (window == null) return;
             var area = (RectTransform)transform;
-            float scale = Mathf.Clamp(Mathf.Min(area.rect.width / MapWidth,area.rect.height / WindowHeight),.05f,1);
+            float scale = Mathf.Clamp(Mathf.Min(area.rect.width / Width,area.rect.height / Height),.05f,1);
             window.localScale = Vector3.one * scale;
         }
     }

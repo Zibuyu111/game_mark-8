@@ -29,45 +29,50 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="10" y="184">
-      <polygon points="0,0 101,-3 133,-31 130,-52 149,-67 163,-48 161,-26 184,-3 224,-3 253,6 304,-8 327,-35 350,-18 339,7 271,44 1,47" />
-    </object>
-    <object id="2" type="walk" x="33" y="211">
-      <polyline points="0,0 92,4 146,-22 186,-22 221,-6 278,-20 312,-45" />
-    </object>
-    <object id="3" type="walk" x="179" y="189">
-      <polyline points="0,0 -16,-43 -29,-56" />
-    </object>
-  </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="33" y="211">
-      <point />
-    </object>
-    <object id="21" name="回街角邮筒" type="door" x="33" y="211">
-      <point />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="旧收音机" type="inspect" x="39" y="56" width="61" height="50">
       <properties>
-        <property name="target" value="mailbox_day" />
-      </properties>
-    </object>
-    <object id="22" name="旧收音机" type="inspect" x="150" y="133">
-      <point />
-      <properties>
-        <property name="note" value="收音机天线还能伸缩，木壳边角已经有些磨损。" />
+        <property name="note" value="天线还能伸缩，木壳边角已经磨白了。" />
         <property name="prop" value="radio_old" />
       </properties>
     </object>
-    <object id="23" name="去大学机房" type="door" x="345" y="166">
+    <object id="2" name="旧杂志" type="inspect" x="102" y="78" width="49" height="44">
+      <properties>
+        <property name="note" value="一大摞旧杂志里还夹着自制收音机的电路图。" />
+        <property name="prop" value="magazine" />
+      </properties>
+    </object>
+    <object id="3" name="工具摊" type="inspect" x="364" y="172" width="87" height="34">
+      <properties>
+        <property name="note" value="这把钳子的刃口还很平，剪元件脚正合适。" />
+        <property name="prop" value="pliers" />
+      </properties>
+    </object>
+    <object id="4" name="清仓纸箱" type="inspect" x="220" y="49" width="69" height="50">
+      <properties>
+        <property name="note" value="写着清仓的箱里混着电阻和几只没有标签的插座。" />
+        <property name="prop" value="parts_box" />
+      </properties>
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Exits" color="#67c4bd">
+    <object id="50" name="回街角邮筒" type="door" x="20" y="244">
+      <properties>
+        <property name="target" value="mailbox_day" />
+      </properties>
       <point />
+    </object>
+    <object id="51" name="去大学机房" type="door" x="165" y="244">
       <properties>
         <property name="target" value="campus_lab" />
       </properties>
-    </object>
-    <object id="24" name="去零件市场" type="door" x="254" y="205">
       <point />
+    </object>
+    <object id="52" name="去零件市场" type="door" x="310" y="244">
       <properties>
         <property name="target" value="parts_market" />
       </properties>
+      <point />
     </object>
   </objectgroup>
 </map>

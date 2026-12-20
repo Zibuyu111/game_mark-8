@@ -29,54 +29,45 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="11" y="169">
-      <polygon points="0,0 35,-22 67,-15 91,8 158,32 208,26 236,0 284,6 293,31 330,19 360,37 365,62 0,62" />
-    </object>
-    <object id="2" type="walk" x="23" y="193">
-      <polyline points="0,0 61,6 151,29 218,21 250,-10" />
-    </object>
-    <object id="3" type="walk" x="84" y="199">
-      <polyline points="0,0 -22,-38" />
-    </object>
-    <object id="4" type="walk" x="241" y="214">
-      <polyline points="0,0 86,8 110,-7" />
-    </object>
-  </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="23" y="193">
-      <point />
-    </object>
-    <object id="21" name="出店去邮筒" type="door" x="23" y="193">
-      <point />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="1101 零件柜" type="inspect" x="85" y="65" width="113" height="89">
       <properties>
-        <property name="target" value="mailbox_day" />
-      </properties>
-    </object>
-    <object id="22" name="1101 零件柜" type="inspect" x="62" y="161">
-      <point />
-      <properties>
-        <property name="note" value="这一排共 8 片 1101。每片提供一位，八位才能拼成一个字节。" />
+        <property name="note" value="每片 1101 存 256 位。要凑出一个字节的宽度，可以看看板上并排装了几片。" />
         <property name="prop" value="chip1101" />
         <property name="activity" value="n03" />
       </properties>
     </object>
-    <object id="23" name="柜台上的芯片" type="talk" x="273" y="183">
-      <point />
+    <object id="2" name="柜台上的芯片" type="inspect" x="211" y="83" width="106" height="57">
       <properties>
-        <property name="note" value="你在找 8008？先核对芯片上的型号，别只看卖家开价。" />
+        <property name="note" value="先看外壳上印的型号。1101 是内存，8008 才是处理器。" />
         <property name="prop" value="chip8008" />
-        <property name="actor" value="sal" />
-        <property name="actorX" value="287" type="int" />
-        <property name="actorY" value="162" type="int" />
-        <property name="speaker" value="报社老板" />
       </properties>
     </object>
-    <object id="24" name="去零件市场" type="door" x="351" y="207">
+    <object id="3" name="零件盒" type="inspect" x="330" y="17" width="109" height="65">
+      <properties>
+        <property name="note" value="抽屉的标签早已磨花。拿零件时，核对盒里的字比看盒盖更可靠。" />
+        <property name="prop" value="parts_bin" />
+      </properties>
+    </object>
+    <object id="4" name="旧仪表" type="inspect" x="392" y="115" width="82" height="85">
+      <properties>
+        <property name="note" value="二手仪表便宜。先把表笔短接，确认表针能回到零位。" />
+        <property name="prop" value="multimeter" />
+      </properties>
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Exits" color="#67c4bd">
+    <object id="50" name="出店去邮筒" type="door" x="20" y="244">
+      <properties>
+        <property name="target" value="mailbox_day" />
+      </properties>
       <point />
+    </object>
+    <object id="51" name="去零件市场" type="door" x="165" y="244">
       <properties>
         <property name="target" value="parts_market" />
       </properties>
+      <point />
     </object>
   </objectgroup>
 </map>

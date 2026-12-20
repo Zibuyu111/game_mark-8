@@ -53,7 +53,7 @@ namespace Mark8Comic.Tests.PlayMode
                 waited += Time.unscaledDeltaTime;
                 Assert.Less(waited, 150f, "自检走得太久，卡在 " + step);
                 // 编辑器里不截图（截图测试另有专门的）；截图请求在这里只当等一帧
-                if (!(walk.Current is SmokeRun.ShotRequest)) yield return walk.Current;
+                yield return walk.Current is SmokeRun.ShotRequest ? null : walk.Current;
             }
             StringAssert.StartsWith("pages=30 nodes=9 cards=9 ", summary);
             Debug.Log(SmokeRun.Ok + " " + summary);

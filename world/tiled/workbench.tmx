@@ -29,56 +29,55 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="108" y="200">
-      <polygon points="0,0 23,-20 45,-26 65,-9 101,-4 118,-23 118,-41 144,-44 157,-28 146,-10 165,-6 196,-25 218,-8 201,24 181,31 1,31" />
-    </object>
-    <object id="2" type="walk" x="126" y="204">
-      <polyline points="0,0 31,2 88,13 150,12 180,-10" />
-    </object>
-    <object id="3" type="walk" x="214" y="217">
-      <polyline points="0,0 27,-32 28,-46" />
-    </object>
-  </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="126" y="204">
-      <point />
-    </object>
-    <object id="21" name="回到卧室" type="door" x="126" y="204">
-      <point />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="检修主板" type="inspect" x="198" y="89" width="84" height="49">
       <properties>
-        <property name="target" value="bedroom_night" />
-      </properties>
-    </object>
-    <object id="22" name="检修主板" type="inspect" x="242" y="171">
-      <point />
-      <properties>
-        <property name="note" value="1 脚的对地电压应是 −9 V。在其他引脚读到相同值时，检查焊桥。" />
+        <property name="note" value="先留空 CPU 插座。确认 1 脚的对地电压，再查相邻的引脚。" />
         <property name="prop" value="multimeter" />
         <property name="activity" value="n06" />
       </properties>
     </object>
-    <object id="23" name="装机和接线" type="inspect" x="306" y="194">
-      <point />
+    <object id="2" name="装机和接线" type="inspect" x="236" y="32" width="84" height="55">
       <properties>
-        <property name="note" value="装好 CPU、内存和前面板，再连接电传机。装机台里有分步手册。" />
+        <property name="note" value="装好 CPU、内存和前面板，再接电传机。装机台里有分步手册。" />
         <property name="prop" value="pcb" />
         <property name="activity" value="assembly" />
       </properties>
     </object>
-    <object id="24" name="到书桌前" type="door" x="276" y="216">
+    <object id="3" name="台灯" type="switch" x="144" y="3" width="60" height="76">
+      <properties>
+        <property name="note" value="台灯亮了，工作台上的焊点清晰可见。" />
+        <property name="effect" value="lamp" />
+        <property name="fx" value="179" type="int" />
+        <property name="fy" value="65" type="int" />
+        <property name="offNote" value="关掉台灯，仪表的荧光还亮着。" />
+      </properties>
+    </object>
+    <object id="4" name="制作说明" type="inspect" x="17" y="107" width="74" height="43">
+      <properties>
+        <property name="note" value="手册把机箱里的每块板都画了出来，可以对照插座方向。" />
+        <property name="prop" value="booklet" />
+      </properties>
+    </object>
+    <object id="5" name="电传机键盘" type="inspect" x="321" y="164" width="67" height="58">
+      <properties>
+        <property name="note" value="敲下按键，电传机会把字符逐位送出去。" />
+        <property name="prop" value="teletype" />
+      </properties>
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Exits" color="#67c4bd">
+    <object id="50" name="回到卧室" type="door" x="20" y="244">
+      <properties>
+        <property name="target" value="bedroom_night" />
+      </properties>
       <point />
+    </object>
+    <object id="51" name="到书桌前" type="door" x="165" y="244">
       <properties>
         <property name="target" value="desk_wall" />
       </properties>
-    </object>
-    <object id="60" name="台灯" type="switch" x="163" y="198">
       <point />
-      <properties>
-        <property name="effect" value="lamp" />
-        <property name="note" value="台灯亮了，工作台上的焊点清楚多了。" />
-        <property name="offNote" value="台灯熄灭了。" />
-      </properties>
     </object>
   </objectgroup>
 </map>

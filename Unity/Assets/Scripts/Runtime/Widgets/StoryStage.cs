@@ -16,7 +16,7 @@ namespace Mark8Comic.Runtime.Widgets
             { "player", "你" }, { "sal", "报社老板" }, { "ray", "雷" }, { "dana", "黛娜" },
         };
 
-        private sealed class Actor
+        internal sealed class Actor
         {
             public RectTransform pivot;
             public Image image;
@@ -92,18 +92,32 @@ namespace Mark8Comic.Runtime.Widgets
 
         private void AddActor(string id, float side, bool faceLeft = false)
         {
+            var actor = CreateActor(view, id, side, faceLeft);
+            if (actor != null) actors.Add(id, actor);
+        }
+
+        internal static Actor CreateActor(RectTransform view, string id, float side, bool faceLeft = false)
+        {
             var frames = new Sprite[8];
             for (int i = 0; i < frames.Length; i++)
                 frames[i] = Resources.Load<Sprite>($"StoryActors/{id}/{i}");
-            if (frames[0] == null) return;
+            if (frames[0] == null) return null;
             var root = UiKit.Anchored(view, id, Vector2.zero, new Vector2(.5f, 0),
                 Vector2.zero, Vector2.zero);
             var image = root.gameObject.AddComponent<Image>();
             image.sprite = frames[0];
             image.raycastTarget = false;
             if (faceLeft) root.localScale = new Vector3(-1, 1, 1);
-            actors.Add(id, new Actor { image = image, pivot = root, frames = frames, side = side });
             root.gameObject.SetActive(false);
+            return new Actor { image = image, pivot = root, frames = frames, side = side };
+        }
+
+        // Carry an in-person conversation across the transition back to the same room.
+        internal void RememberConversation(string room, string speaker)
+        {
+            if (Location(scene) != Location(room)) return;
+            foreach (var pair in actors)
+                if (pair.Key == "player" || pair.Key == speaker) pair.Value.onStage = true;
         }
 
         public void Show(PageData next, bool playEntrance)
@@ -268,16 +282,21 @@ namespace Mark8Comic.Runtime.Widgets
             foreach (var actor in actors.Values)
             {
                 if (!actor.image.gameObject.activeSelf) continue;
-                float width = Mathf.Round(height * 148f / 126f);
-                float t = actor.entering ? Mathf.Clamp01((elapsed - (actor.side > 0 ? .08f : 0)) / EntryTime) : 1;
-                float end = actor.side < 0 ? .17f : .83f;
-                float from = actor.side < 0 ? -width / 2f : view.rect.width + width / 2f;
-                actor.pivot.sizeDelta = new Vector2(width, Mathf.Round(height));
-                actor.pivot.anchoredPosition = new Vector2(Mathf.Round(Mathf.Lerp(from, end * view.rect.width,
-                    Mathf.SmoothStep(0, 1, t))), 0);
-                int frame = t < 1f ? Mathf.FloorToInt(t * 10) % actor.frames.Length : 0;
-                actor.image.sprite = actor.frames[frame] ?? actor.frames[0];
+                Pose(actor, view, height, elapsed);
             }
+        }
+
+        internal static void Pose(Actor actor, RectTransform view, float height, float elapsed)
+        {
+            float width = Mathf.Round(height * 148f / 126f);
+            float t = actor.entering ? Mathf.Clamp01((elapsed - (actor.side > 0 ? .08f : 0)) / EntryTime) : 1;
+            float end = actor.side < 0 ? .17f : .83f;
+            float from = actor.side < 0 ? -width / 2f : view.rect.width + width / 2f;
+            actor.pivot.sizeDelta = new Vector2(width, Mathf.Round(height));
+            actor.pivot.anchoredPosition = new Vector2(Mathf.Round(Mathf.Lerp(from, end * view.rect.width,
+                Mathf.SmoothStep(0, 1, t))), 0);
+            int frame = t < 1f ? Mathf.FloorToInt(t * 10) % actor.frames.Length : 0;
+            actor.image.sprite = actor.frames[frame] ?? actor.frames[0];
         }
 
         private static string Location(string id)

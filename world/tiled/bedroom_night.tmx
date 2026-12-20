@@ -29,58 +29,48 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="12" y="191">
-      <polygon points="0,0 33,-25 59,-40 89,-14 157,10 207,-2 230,-35 261,-37 278,-13 296,-45 314,-26 309,0 280,33 240,40 4,40" />
-    </object>
-    <object id="2" type="walk" x="30" y="203">
-      <polyline points="0,0 64,-7 134,14 209,20 275,-13 285,-39" />
-    </object>
-    <object id="3" type="walk" x="94" y="196">
-      <polyline points="0,0 -28,-30" />
-    </object>
-    <object id="4" type="walk" x="239" y="223">
-      <polyline points="0,0 28,-32 28,-47" />
-    </object>
-  </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="30" y="203">
-      <point />
-    </object>
-    <object id="21" name="回厨房" type="door" x="30" y="203">
-      <point />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="床边资料包" type="inspect" x="184" y="152" width="49" height="48">
       <properties>
-        <property name="target" value="kitchen_day" />
-      </properties>
-    </object>
-    <object id="22" name="床边资料包" type="inspect" x="66" y="166">
-      <point />
-      <properties>
-        <property name="note" value="说明书只有图纸、制作说明和实验。零件清单还得逐样核对。" />
+        <property name="note" value="说明书里只有图纸、制作说明和实验。零件清单还得逐样核对。" />
         <property name="prop" value="booklet" />
       </properties>
     </object>
-    <object id="23" name="走到工作台" type="door" x="315" y="164">
-      <point />
+    <object id="2" name="检查空插座" type="inspect" x="251" y="56" width="81" height="45">
       <properties>
-        <property name="target" value="workbench" />
-      </properties>
-    </object>
-    <object id="24" name="检查空插座" type="inspect" x="267" y="176">
-      <point />
-      <properties>
-        <property name="note" value="保持 8008 插座为空，按检修记录检查引脚对地电压。" />
+        <property name="note" value="先让 8008 插座空着，再用表笔逐脚量对地电压。" />
         <property name="prop" value="multimeter" />
         <property name="activity" value="n06" />
       </properties>
     </object>
-    <object id="60" name="床头灯" type="switch" x="102" y="179">
-      <point />
+    <object id="3" name="台灯" type="switch" x="200" y="1" width="42" height="49">
       <properties>
+        <property name="note" value="灯光落在说明书上，密密麻麻的引脚编号终于看清了。" />
         <property name="effect" value="lamp" />
-        <property name="note" value="床头灯照亮了资料包。" />
-        <property name="offNote" value="床头灯熄灭了。" />
+        <property name="fx" value="226" type="int" />
+        <property name="fy" value="42" type="int" />
+        <property name="offNote" value="关掉台灯，窗外的夜光映在桌面上。" />
       </properties>
+    </object>
+    <object id="4" name="电传机" type="inspect" x="361" y="127" width="73" height="72">
+      <properties>
+        <property name="note" value="纸卷和键盘都在，等主机接好就能试着打字了。" />
+        <property name="prop" value="teletype" />
+      </properties>
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Exits" color="#67c4bd">
+    <object id="50" name="回厨房" type="door" x="20" y="244">
+      <properties>
+        <property name="target" value="kitchen_day" />
+      </properties>
+      <point />
+    </object>
+    <object id="51" name="走到工作台" type="door" x="165" y="244">
+      <properties>
+        <property name="target" value="workbench" />
+      </properties>
+      <point />
     </object>
   </objectgroup>
 </map>

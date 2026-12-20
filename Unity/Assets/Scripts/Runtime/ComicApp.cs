@@ -136,6 +136,7 @@ namespace Mark8Comic.Runtime
             storyActivity.Completed += Manager.ChooseOption;
             storyActivity.MenuRequested += ToggleMenu;
             mapExplorer.Closed += CloseMap;
+            mapExplorer.ConversationContinued += Stage.RememberConversation;
             mapExplorer.ActivityAvailable = CanUseMapActivity;
             mapExplorer.OpenActivity = UseMapActivity;
             codePanel.KeyboardActive = () => !menuOpen && !chapterSelect.gameObject.activeSelf
@@ -355,7 +356,7 @@ namespace Mark8Comic.Runtime
             if (titleOpen) return;
             if (mapExplorer.IsVisible)
             {
-                CloseMap();
+                mapExplorer.Back();
                 return;
             }
             if (menuOpen)

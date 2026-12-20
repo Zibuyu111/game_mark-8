@@ -29,61 +29,43 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="8" y="125">
-      <polygon points="0,0 31,-2 36,29 61,65 123,79 170,90 302,87 327,58 319,33 345,18 373,31 363,68 340,106 0,106" />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="杂志架" type="inspect" x="44" y="95" width="95" height="98">
+      <properties>
+        <property name="note" value="旧期刊里夹着邮购广告。五美元寄到这个地址，就能收到 Mark-8 的图纸和制作说明。" />
+        <property name="prop" value="magazine" />
+        <property name="activity" value="n01a" />
+        <property name="confirm" value="回家填订单" />
+      </properties>
     </object>
-    <object id="2" type="walk" x="22" y="214">
-      <polyline points="0,0 66,-1 123,5 293,8 336,-23 317,-54" />
+    <object id="2" name="找雷聊聊" type="talk" x="166" y="124" width="143" height="42">
+      <properties>
+        <property name="note" value="看到桌上这张图了吗？杂志只登了大概，整套图纸得邮购。要一起算算还缺哪些零件吗？" />
+        <property name="actor" value="ray" />
+        <property name="speaker" value="雷" />
+        <property name="activity" value="n01b" />
+        <property name="confirm" value="请教雷" />
+      </properties>
     </object>
-    <object id="3" type="walk" x="22" y="214">
-      <polyline points="0,0 0,-59 7,-91 3,-110" />
+    <object id="3" name="无线电台" type="switch" x="151" y="66" width="93" height="55">
+      <properties>
+        <property name="note" value="台灯下的指示灯亮了，扬声器里传来断断续续的呼号。" />
+        <property name="effect" value="radio" />
+        <property name="fx" value="163" type="int" />
+        <property name="fy" value="86" type="int" />
+        <property name="offNote" value="关掉电台，屋里只剩下电扇声。" />
+      </properties>
     </object>
-    <object id="4" type="walk" x="29" y="123">
-      <polyline points="0,0 2,18" />
+    <object id="4" name="示波器" type="inspect" x="376" y="55" width="119" height="82">
+      <properties>
+        <property name="note" value="荧光屏上缓慢移动的是电压波形。等机器装好，还可以用它检查时钟信号。" />
+      </properties>
     </object>
-  </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="22" y="214">
-      <point />
-    </object>
-    <object id="21" name="出门到街角" type="door" x="26" y="116">
-      <point />
+    <object id="5" name="出门到街角" type="door" x="10" y="4" width="58" height="79">
       <properties>
         <property name="target" value="newsstand_dusk" />
       </properties>
     </object>
-    <object id="22" name="杂志架" type="inspect" x="35" y="165">
-      <point />
-      <properties>
-        <property name="note" value="旧期刊夹着一页邮购广告。纸上还留着上次抄地址的铅笔印。" />
-        <property name="prop" value="magazine" />
-        <property name="activity" value="n01a" />
-        <property name="followup" value="邮购地址抄好了。" />
-        <property name="confirm" value="去寄订单" />
-      </properties>
-    </object>
-    <object id="23" name="和雷说话" type="talk" x="341" y="169">
-      <point />
-      <properties>
-        <property name="note" value="图纸和空板有了。内存和 CPU 得咱们自己跑一趟。" />
-        <property name="prop" value="booklet" />
-        <property name="activity" value="n01b" />
-        <property name="actor" value="ray" />
-        <property name="actorX" value="352" type="int" />
-        <property name="actorY" value="139" type="int" />
-        <property name="speaker" value="雷" />
-        <property name="followup" value="要一起看看图纸吗？" />
-        <property name="confirm" value="请教雷" />
-      </properties>
-    </object>
-    <object id="60" name="无线电台" type="switch" x="332" y="184">
-      <point />
-      <properties>
-        <property name="effect" value="radio" />
-        <property name="note" value="收音机调到台站，指示灯亮起。" />
-        <property name="offNote" value="关掉无线电，房间安静下来。" />
-      </properties>
-    </object>
   </objectgroup>
+  <objectgroup id="5" name="Exits" color="#67c4bd" />
 </map>

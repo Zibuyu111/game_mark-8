@@ -29,48 +29,46 @@
 89,90,91,92,93,94,95,96
 </data>
   </layer>
-  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
-    <object id="1" type="walk" x="128" y="200">
-      <polygon points="0,0 21,-32 38,-51 62,-47 72,-29 60,-9 90,3 150,7 181,-25 202,-20 215,6 192,31 6,31" />
-    </object>
-    <object id="2" type="walk" x="153" y="204">
-      <polyline points="0,0 29,5 81,18 136,18 167,-12" />
-    </object>
-    <object id="3" type="walk" x="182" y="209">
-      <polyline points="0,0 -11,-28 -7,-44" />
-    </object>
-  </objectgroup>
-  <objectgroup id="5" name="Interactions" color="#ffe088">
-    <object id="20" name="Player Entry" type="spawn" x="153" y="204">
-      <point />
-    </object>
-    <object id="21" name="回工作台" type="door" x="153" y="204">
-      <point />
+  <objectgroup id="4" name="Interactions" color="#f3bd64">
+    <object id="1" name="电传机接线" type="inspect" x="227" y="65" width="74" height="69">
       <properties>
-        <property name="target" value="workbench" />
-      </properties>
-    </object>
-    <object id="22" name="串行插口" type="inspect" x="175" y="165">
-      <point />
-      <properties>
-        <property name="note" value="接线单写着 OUTPUT 3:0。" />
+        <property name="note" value="接线单上写着 OUTPUT 3:0。冒号后面的数字是位号。" />
         <property name="prop" value="teletype" />
         <property name="activity" value="n07" />
       </properties>
     </object>
-    <object id="23" name="拨码与数据灯" type="inspect" x="320" y="192">
-      <point />
+    <object id="2" name="拨码与数据灯" type="inspect" x="302" y="114" width="67" height="52">
       <properties>
-        <property name="note" value="H 的 ASCII 码是 48H。数据灯从 D7 排到 D0。" />
+        <property name="note" value="拨杆从左到右对应 D7 到 D0。按下装入键，八位数据就一起送进累加器。" />
         <property name="prop" value="front_panel" />
         <property name="activity" value="n08" />
       </properties>
     </object>
-    <object id="24" name="到卧室窗边" type="door" x="289" y="222">
+    <object id="3" name="接线笔记" type="inspect" x="63" y="128" width="71" height="42">
+      <properties>
+        <property name="note" value="纸上圈出了一对线。发送端和接收端必须用相同的波特率。" />
+        <property name="prop" value="graph_paper" />
+      </properties>
+    </object>
+    <object id="4" name="资料柜" type="inspect" x="439" y="82" width="61" height="90">
+      <properties>
+        <property name="note" value="旧的接线图和备用插头分开放在两格抽屉里。" />
+        <property name="prop" value="parts_bin" />
+      </properties>
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Exits" color="#67c4bd">
+    <object id="50" name="回工作台" type="door" x="20" y="244">
+      <properties>
+        <property name="target" value="workbench" />
+      </properties>
       <point />
+    </object>
+    <object id="51" name="到卧室窗边" type="door" x="165" y="244">
       <properties>
         <property name="target" value="bedroom_dawn" />
       </properties>
+      <point />
     </object>
   </objectgroup>
 </map>
