@@ -1,0 +1,3406 @@
+{
+  "schemaVersion": 1,
+  "facts": [
+    {
+      "id": "F-201",
+      "claim": "Teletype Model 33 的 ASR 型内置八单位纸带阅读器和纸带穿孔器。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "Model 33 ASR (Automatic Send and Receive), which has a built-in eight-hole punched tape reader and tape punch;"
+        }
+      ]
+    },
+    {
+      "id": "F-202",
+      "claim": "Model 33 的 KSR 型没有纸带阅读器和穿孔器。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "Model 33 KSR (Keyboard Send and Receive), which lacks the paper tape reader and punch;"
+        }
+      ]
+    },
+    {
+      "id": "F-203",
+      "claim": "ASR-33 的纸带阅读器在机身左前方，带一根三位拨杆（START/STOP/FREE）；穿孔器紧挨在阅读器后面。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The left-front unit is the tape reader with its three-position START/STOP/FREE lever in the STOP position."
+        }
+      ],
+      "note": "同一图注接着写：\"The tape punch is the unit directly behind the reader.\""
+    },
+    {
+      "id": "F-204",
+      "claim": "ASR-33 的纸带穿孔器必须使用涂过油的纸带。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The tape punch required oiled paper tape to keep its mechanism lubricated."
+        }
+      ]
+    },
+    {
+      "id": "F-205",
+      "claim": "ASR-33 的阅读器靠金属探针机械地探测纸带上有没有孔。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "Sensing of punched holes by the paper tape reader is done by using metal pins which mechanically probe for their presence or absence."
+        }
+      ]
+    },
+    {
+      "id": "F-206",
+      "claim": "ASR-33 的纸带穿孔器和阅读器不能各自独立使用。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "Independent use of the paper tape punch and reader is not possible with the Model 33 ASR."
+        }
+      ]
+    },
+    {
+      "id": "F-207",
+      "claim": "ASR-33 的纸带阅读器和穿孔器能处理八位数据，可以用来向计算机载入或导出二进制数据。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The paper tape reader and punch can handle eight-bit data, allowing the devices to be efficiently used to download or upload binary data for computers."
+        }
+      ]
+    },
+    {
+      "id": "F-208",
+      "claim": "Model 33 用 110 波特收发七位 ASCII 码（外加一位偶校验位和两位停止位），只支持大写子集，没有小写字母。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The Model 33 keyboard generates the seven-bit ASCII code, also known as CCITT International Telegraphic Alphabet No. 5, with one (even) parity bit and two stop bits, with a symbol rate of 110 baud"
+        },
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "but it only supports an upper-case subset of that code; it does not support lower-case letters or the `, {, |, }, and ~ characters."
+        }
+      ],
+      "note": "两段摘句之间在原文里隔着一个脚注标记[28]。"
+    },
+    {
+      "id": "F-209",
+      "claim": "到 1975 年 Teletype Model 33 的累计产量已超过 50 万台。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "Over a half-million 33s were made by 1975, and the 500,000th was plated with gold and placed on special exhibit."
+        }
+      ]
+    },
+    {
+      "id": "F-210",
+      "claim": "Model 33 在 1963 年问世时的售价约 1000 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The Model 33 originally cost about $1000"
+        }
+      ],
+      "note": "Wikipedia 这一句引的是 Don Lancaster《TV Typewriter Cookbook》(1976) 第 210–211 页。"
+    },
+    {
+      "id": "F-211",
+      "claim": "1976 年一台新的 Model 33 RO（只能接收打印，没有键盘）约 600 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "In 1976, a new Model 33 RO printer cost about $600"
+        }
+      ],
+      "note": "同一条目：\"Model 33 RO (Receive Only) which has neither a keyboard nor a reader/punch.\""
+    },
+    {
+      "id": "F-212",
+      "claim": "1975 年 8 月 MITS 在《Popular Electronics》上的价目表把 Teletype Model 33 ASR 列为 1500 美元，只有装好的整机，没有套件。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "Teletype Model 33 ASR | N/a | $1,500"
+        }
+      ],
+      "note": "摘句是 Wikipedia 转载的 MITS 价目表的一行，表头为 Description / Kit price / Assembled，表下注明 \"MITS Price List, Popular Electronics, August 1975.\"。原广告没有打开核对。"
+    },
+    {
+      "id": "F-213",
+      "claim": "1963 年 AT&T 给 TWX 网络启用了基于 Model 33 的四位行（4-row）服务：110 波特调制解调器，ASCII 码去掉小写字母。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Telex – Wikipedia（Teletypewriter Exchange Service 一节）",
+          "url": "https://en.wikipedia.org/wiki/Teletypewriter_Exchange_Service",
+          "quote": "In 1963, AT&T implemented a new coding technology for TWX, called"
+        },
+        {
+          "title": "Telex – Wikipedia（Teletypewriter Exchange Service 一节）",
+          "url": "https://en.wikipedia.org/wiki/Teletypewriter_Exchange_Service",
+          "quote": "(64 characters in four key rows) based on the new Teletype Model 33 teleprinter using a 110-baud modem and a subset of the seven-bit ASCII code without lower-case letters."
+        }
+      ],
+      "note": "两段摘句之间在原文里是斜体的 4-row。"
+    },
+    {
+      "id": "F-214",
+      "claim": "1972 年 3 月一位 ACS 会员写道，他的自制电脑\"花了 1200 美元加上那台 ASR-33\"，而买 ASR-33 约占整个项目成本的 40%。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "My maohine must have cost $1200 plus the ASR-33."
+        },
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "invest in a Teletype ASR-33. This represents about 40% of the total cost of the project."
+        }
+      ],
+      "note": "通顺读法：My machine must have cost $1200 plus the ASR-33；Finally I felt confident enough to invest in a Teletype ASR-33. This represents about 40% of the total cost of the project. 由此推算他的 ASR-33 约 800 美元，这是推算不是原文。Vol. II No. 12（1972 年 3 月）第 1–2 页，PDF 第 138–139 页；pdftotext -layout 文本行 7620–7621、7697–7700。年份是 1972，不是 1974。"
+    },
+    {
+      "id": "F-215",
+      "claim": "1970 年 8 月的 ACS 通讯有一则求购：想找一台能修好的 ASR-33 或 KSR-33 电传。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "He would also like to locate a repairable ASR-33 or KSR-33 Tele-"
+        }
+      ],
+      "note": "句子跨页，下一页接 \"type coded for either parity or non-parity ASCII code.\"。Vol. II No. 7（1970 年 8 月）第 2–3 页，PDF 第 111–112 页；文本行 6168–6169、5948–5949。年份是 1970。"
+    },
+    {
+      "id": "F-216",
+      "claim": "1969 年 10 月的 ACS 通讯说，一套完整的 Model 28 ASR 在商业处理品市场上 1300 美元起，但有些 MARS 会员能免费弄到。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "A oomplete 28 ASR (roughly equal to the 19) is commercial-surplus prioed at $1300"
+        },
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "though some MARS members get"
+        }
+      ],
+      "note": "通顺读法：A complete 28 ASR (roughly equal to the 19) is commercial-surplus priced at $1300 up, though some MARS members get them free. Vol. II No. 3（1969 年 10 月）第 1 页，PDF 第 82 页；文本行 4530–4534。说的是 Model 28，不是 Model 33；年份是 1969。"
+    },
+    {
+      "id": "F-217",
+      "claim": "1966 年 10 月的 ACS 通讯有\"Where to Buy Used Teletype Gear\"一栏，列出布鲁克林的 Atlantic Surplus Sales 等出售二手 Teletype 器材的商家。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "Where to BUl Used TeletYpe GaR At1ant1c Surplus SellS Oorp. 250 Columbia Street Brookl11l, New York"
+        }
+      ],
+      "note": "通顺读法：Where to Buy Used Teletype Gear / Atlantic Surplus Sales Corp. 第 2 期（1966 年 10 月）第 2 页，PDF 第 9 页；文本行 456–487。同栏还列了芝加哥 J. Thalen、波士顿 Alltronics-Howard、奥克兰 Elliott Buchanan W6VPC、洛杉矶 Columbia Electronics、比弗利山 R.I. Goodheart Co.。年份是 1966。"
+    },
+    {
+      "id": "F-218",
+      "claim": "1974 年 6 月的 ACS 通讯里有会员写道，业余无线电大会是便宜器材的好来源，他在会上 50 美元买到一台完好的 IBM I/O 打字机。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "I have found that ham con- ventions are great sources of cheap equipment. I bought an IEM I/O type- wr1ter at one for $50 in perfeot oondit10n."
+        }
+      ],
+      "note": "通顺读法：I have found that ham conventions are great sources of cheap equipment. I bought an IBM I/O typewriter at one for $50 in perfect condition.（OCR 把 IBM 认成 IEM）Vol. III No. 9（1974 年 6 月）第 3 页，PDF 第 192 页；文本行 10631–10640。"
+    },
+    {
+      "id": "F-219",
+      "claim": "1974 年 4 月号《Popular Electronics》刊登 Don Lancaster 的《ASCII Keyboard and Encoder》，Southwest Technical Products 卖全套零件 39.50 美元；文中说这键盘加一个并串转换器\"等于半台 ASR-33 Teletype\"。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "An artiole with this title, by Don Lancaster, appeared in the April 1974 Popular Eleotron1cs (pp 27- 31). A oomplete kit of parts 1s $39.50 from Southwest Teohnical Pro- duots"
+        },
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "The keyboard, with a sim- ple parallel-to-series oonverter, forms half an ASR-33 Teletype at a very reasonable oost."
+        }
+      ],
+      "note": "Vol. III No. 9（1974 年 6 月）第 5–6 页，PDF 第 194–195 页；文本行 10778–10785、10812–10819。Popular Electronics 原文没有打开核对。"
+    },
+    {
+      "id": "F-220",
+      "claim": "1974 年 7 月 25 日《Electronics》周刊的一篇文章说，用一片移位寄存器加少量控制逻辑就能把电传接到微处理器上，元件成本约 6.50 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "A anltt reglster and some control 10glc are all that it take., brlnglng total component cost to only about $6.50."
+        }
+      ],
+      "note": "通顺读法：A shift register and some control logic are all that it takes, bringing total component cost to only about $6.50. 文章题 Interfacing a teletypewriter with an IC microprocessor（Electronics，1974 年 7 月 25 日，第 96 页）。Vol. III No. 10（1974 年 11 月）第 4 页，PDF 第 199 页；文本行 11043–11055。Electronics 原文没有打开核对。"
+    },
+    {
+      "id": "F-221",
+      "claim": "Terry Ritter 1974 年给 Mark-8 接的电传是一台他认为出自 1930 年代的老机器，接到电传磁铁的接口是他自己设计焊制的。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "A Mark-8 Experience – Terry Ritter (ciphersbyritter.com)",
+          "url": "http://www.ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "I think this machine was from the 1930's, and the carriage actually moved left and right under the type head, just like a typewriter."
+        },
+        {
+          "title": "A Mark-8 Experience – Terry Ritter (ciphersbyritter.com)",
+          "url": "http://www.ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "I designed and built the interface from the computer to the teletype magnets in the box at the left."
+        }
+      ],
+      "note": "1974 年亲历者的回忆页，最后更新于 2002 年。"
+    },
+    {
+      "id": "F-222",
+      "claim": "1974 年 11 月的 ACS 通讯介绍 Southwest Technical Products 的 CT-1024 视频终端套件：不带机箱和电源 175 美元，用电视机显示 16 行、每行 32 字符。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "The SWTP CT-l024 terminal system displa,s up to 16 lines of 32 oharaoters eaoh"
+        },
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "net or power supply is $175, power"
+        }
+      ],
+      "note": "通顺读法：The SWTP CT-1024 terminal system displays up to 16 lines of 32 characters each … The kit without cabinet or power supply is $175, power supply is $15.50, keyboard kit is $39.95. Vol. III No. 10（1974 年 11 月）第 2 页，PDF 第 197 页；文本行 10933–10944。"
+    },
+    {
+      "id": "F-223",
+      "claim": "1975 年问世的廉价\"哑终端\"（如 ADM-3）开始冲击电传终端的市场。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "\"Dumb terminals\", such as the low-cost ADM-3 (1975) began to undercut the market for Teletype terminals."
+        }
+      ]
+    },
+    {
+      "id": "F-224",
+      "claim": "1974 年 7 月号《Radio-Electronics》的 Mark-8 文章说，输出锁存模块用来把数据送给外部设备或仪器，\"例如电传打字机\"。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The Output Latch module is used to send data from the computer to some external device or instrument, such as a teletype or perhaps the Radio -Electronics TV Typewriter (Radio -Electronics, September 1973)."
+        }
+      ],
+      "note": "Mark-8 文章在杂志第 29–33 页。扫描件只有 OCR 文本层，摘句里连字符两边的空格（Radio -Electronics）是 OCR 加的。curl 会被这个站点拒绝，用 webReader 能取到全文。"
+    },
+    {
+      "id": "F-225",
+      "claim": "1974 年 7 月号《Radio-Electronics》的 Mark-8 文章写明：Intel 8008 微处理器单片向 Intel 购买要 120 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The microprocessor integrated circuit is available from Intel Corporation, 3065 Bowers Avenue, Santa Clara, CA 95051 at a cost of $120.00."
+        }
+      ],
+      "note": "在文章末尾的零件清单之后，第 29–33 页内。"
+    },
+    {
+      "id": "F-226",
+      "claim": "Intel 8008 在 1972 年 4 月进入 Intel 的产品目录，当时定价 120 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel 8008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Intel_8008",
+          "quote": "Intel renamed it the 8008 and put it in their catalog in April 1972, priced at US$120"
+        }
+      ]
+    },
+    {
+      "id": "F-227",
+      "claim": "1974 年 6 月的 ACS 通讯说，8008 从 Intel 买是 120 美元，但在别处 50 美元左右就能买到。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "8008 from Intel is $120, but can be had for $50 or so elsewhere."
+        }
+      ],
+      "note": "Vol. III No. 9（1974 年 6 月）第 1 页，PDF 第 190 页；文本行 10538–10539。"
+    },
+    {
+      "id": "F-228",
+      "claim": "ACS 通讯 1974 年 6 月号转述：1973 年有一则邮购广告，加州 Oakland Airport 的 Bill Godbout Electronics 卖 8008，50 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "there was an ad in 1973 offer- ing the 8008 for $50, by B111 God- bout Electronics, Box 2673, Oakland Airport, Calif. 94614."
+        }
+      ],
+      "note": "通顺读法：…by Bill Godbout Electronics…（OCR 把 Bill 认成 B111）Vol. III No. 9（1974 年 6 月）第 3 页，PDF 第 192 页；文本行 10623–10629。广告原件没有看到，这是 ACS 通讯的转述。"
+    },
+    {
+      "id": "F-229",
+      "claim": "1975 年 3 月的 ACS 通讯列出圣何塞的会员 Al Bardo 向会员出售零件：8008 每个 40 美元，8008-1 每个 60 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "Al Bardo (2032 S.W. E~res8way, San Jose, Callf. 95126) sells the 110lA RAM for $2, 2102 at $7, 1702A"
+        },
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "for $13, 8008 for $40, 8008-1 for $60"
+        }
+      ],
+      "note": "Vol. III No. 11（1975 年 3 月）第 3–4 页，PDF 第 204–205 页；句子从第 3 页右栏末尾接到第 4 页左栏开头，所以拆成两段摘句。文本行 11346–11352。同页还有人写 8008 连同 Mark-8 用的电阻、电容和 15 片 7400 卖 75 美元（OCR：\"15 7400's for the Mark-a, 875\"，读作 $75）。"
+    },
+    {
+      "id": "F-230",
+      "claim": "Intel 8080 在 1974 年 4 月推出时，Intel 给单片定的价格是 360 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "When the 8080 was introduced in April 1974, Intel set the single unit price at $360 ($2350 in 2025)."
+        }
+      ]
+    },
+    {
+      "id": "F-231",
+      "claim": "1974 年 6 月的 ACS 通讯说，Mark-8 用的 1101 存储芯片批量购买约每个 1.80 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "The 1101 is available in quantity for about $1.80 eaoh."
+        }
+      ],
+      "note": "Vol. III No. 9（1974 年 6 月）第 1 页，PDF 第 190 页；文本行 10540–10542。"
+    },
+    {
+      "id": "F-232",
+      "claim": "按设计者 Jonathan Titus 对 ACS 通讯的说法，一台最小的 Mark-8（256 个八位字）大约要 300 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "Aocording to the Mark-8's designer, ACS member Jonathan Titus (see the May 1973 Newsletter, page 6), a"
+        },
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "minimum Hark-8, with 256 8-bit words, is about $300."
+        }
+      ],
+      "note": "Vol. III No. 9（1974 年 6 月）第 1 页，PDF 第 190 页；句子从左栏末尾接到右栏开头，所以拆成两段摘句。文本行 10559–10561、10513–10514。"
+    },
+    {
+      "id": "F-233",
+      "claim": "Mark-8 的六块印刷电路板一套 47.50 美元（含美国境内运费），由新泽西州 Englewood 的 Techniques Inc. 供应。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "A complete set of circuit boards is available for the Mark -8 Minicomputer from Techniques Inc., 235 Jackson Stree, Englewood, N.J. 07631. Prices include ship- ping charges inside the United States. Complete set of six boards (1 of each) $47.50"
+        }
+      ],
+      "note": "Wikipedia 的 Mark-8 条目和 Titus 本人 1999 年的回忆都取整说 50 美元；按原刊的 47.50 记，不算两种说法。"
+    },
+    {
+      "id": "F-234",
+      "claim": "1974 年 7 月号上市时 Techniques 手头只有 100 套 Mark-8 板子，卖完后要再等 6 到 8 周才有货。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Techniques had 100 sets of boards in stock when this issue went on sale. When these boards are sold, there will be a 6 to 8 -week delay before additional boards become available."
+        }
+      ]
+    },
+    {
+      "id": "F-235",
+      "claim": "Mark-8 的 52 页补充资料包售价 5 美元另加邮费；寄美国、加拿大的第一类邮件合计 5.50 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The cost of this 52 -page package is $5.00 plus postage."
+        }
+      ],
+      "note": "同一页的价目：\"U.S., Canada First -class mail $5.50\"；ACS 通讯 1974 年 6 月号写 \"$5.50 (plus 7% tax for New York State residents)\"。Wikipedia 取整说 5 美元。"
+    },
+    {
+      "id": "F-236",
+      "claim": "Mark-8 文章建议电源买现成的，并说处理品市场上有很多合用的好电源。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "There are many good power supplies on the surplus market that may be used with the Mark -8."
+        }
+      ]
+    },
+    {
+      "id": "F-237",
+      "claim": "1974 年 7 月号《Radio-Electronics》载有 Poly Paks（马萨诸塞州 Lynnfield）的邮购零件广告，按只列出 7400 系列 TTL 等芯片的价格，可以电话订货、货到付款。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "POLY PAKS P.O. BOX 942R. LYNNFIELD.MASS. 01940"
+        },
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "C.O.D.'S MAY BE PHONED"
+        }
+      ],
+      "note": "同一广告的 TTL 价目（OCR）：\"537400.. 20 for $1. 537490.. 5 cor $1. 537404.. 20 for $1.\"，读作 SN7400 20 只 1 美元等。广告在第 97 页。广告里是否列了 8008 及其价格，OCR 糊成一团，没法确认。"
+    },
+    {
+      "id": "F-238",
+      "claim": "同一期上 Southwest Technical Products（圣安东尼奥）的广告卖 48 键 ASCII 键盘编码器套件 KDB-1，39.95 美元含邮费。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "KDB -1 Kit $39.95 ppd"
+        }
+      ],
+      "note": "广告原文：\"KEYBOARD ENCODER.. * 48 Keys * ASC -II Encoder * For: Computers Terminals TV Typewriters Calculators RTTY Displays CATV and more\"，第 74 页。"
+    },
+    {
+      "id": "F-239",
+      "claim": "同一期上 Edmund Scientific（新泽西州 Barrington）的免费目录广告自称备有\"许多难得的处理品特价\"。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "many hard -to -get surplus bargains"
+        }
+      ],
+      "note": "全句：\"… parts, kits, accessories - many hard -to -get surplus bargains. 100's of charts, illus- trations. For hobbyists, experimenters, schools, in- dustry.\""
+    },
+    {
+      "id": "F-240",
+      "claim": "1974 年 6 月的 ACS 通讯介绍巴尔的摩一家对公众开放的器材店 Data Instrumentation Associates：卖测试仪器、电源和数字设备，周六 9:30 到 17:00 开门。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "A variety of eqUipment is sold by Data Instrumentation Assooiates (208 S. Pulaski st., E·altimore, Md. 21223)."
+        },
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "Open to the pUblio saturdays, 9:30 to 5:00."
+        }
+      ],
+      "note": "Vol. III No. 9（1974 年 6 月）第 6 页，PDF 第 195 页；文本行 10808–10821。"
+    },
+    {
+      "id": "F-241",
+      "claim": "1974 年 6 月的 ACS 通讯说，Southwest Technical Products 给 ACS 会员 Don Lancaster 的《TTL Cookbook》折扣价 7.95 美元（书店价 8.95 美元）。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "west has agreed to offer the text at disoount tor ACS members. The"
+        },
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "prioe is $7.95 from Southwest Teoh- nioal Products"
+        }
+      ],
+      "note": "Vol. III No. 9（1974 年 6 月）第 5 页，PDF 第 194 页；句子从左栏末尾接到右栏开头，所以拆成两段摘句。文本行 10782–10785、10733–10735。同一栏：\"The \"TTL Cookbook\" is $8.95 from\" Sams。"
+    },
+    {
+      "id": "F-242",
+      "claim": "1974 年 7 月号《Radio-Electronics》的读者来信栏里，Don Lancaster 回答\"哪里买 Signetics 的 IC\"：向 Signetics 买，但要排很长的队等货。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "1. Where do I get Signetics IC's? Answer - from Signetics (long back order)."
+        }
+      ]
+    },
+    {
+      "id": "F-243",
+      "claim": "按 Wikipedia 的说法，想装 Mark-8 的人得自己从各种渠道凑齐全部电子零件。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark-8",
+          "quote": "Prospective Mark-8 builders had to gather the various electronics parts themselves from various sources."
+        }
+      ]
+    },
+    {
+      "id": "F-244",
+      "claim": "ACS 1966 年 8 月创刊号统计：来信者中许多是工程师，不少人在 IBM、Univac、GE、Honeywell 做逻辑或存储器设计，5 人留了业余无线电呼号，2 人是中学生。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "Many are engineers; several work for com- puter manufacturers (IBM, Univac, GE, Honeywell) in logic or memory design. Two are in highschool."
+        },
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "Five gave their ham call letters."
+        }
+      ],
+      "note": "第 1 期（1966 年 8 月）第 1 页，PDF 第 2 页；文本行 63–80。这是 1966 年创刊时的情况，不是 1974 年。"
+    },
+    {
+      "id": "F-245",
+      "claim": "1974 年 ACS 的会费（含第三卷通讯）是 5 美元，通讯每两三个月出一期，联络人是康涅狄格州 Darien 的 Stephen B. Gray。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "For membership in the ACS, and a subsoription to Vol. III of the Newsletter, send $5 to: Stephen B. Gray Amateur Oomputer Sooiety 260 Moroton Ave. Darien, Oonn. 06820 The AOS Newsletter will appear every two or three months."
+        }
+      ],
+      "note": "Vol. III No. 9（1974 年 6 月）第 6 页，PDF 第 195 页；文本行 10788–10804。"
+    },
+    {
+      "id": "F-246",
+      "claim": "Mark-8 的设计者 Jonathan Titus 本人就是 ACS 会员。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "Aocording to the Mark-8's designer, ACS member Jonathan Titus (see the May 1973 Newsletter, page 6)"
+        }
+      ],
+      "note": "Vol. III No. 9（1974 年 6 月）第 1 页，PDF 第 190 页；文本行 10559–10561。"
+    },
+    {
+      "id": "F-247",
+      "claim": "1975 年 3 月的 ACS 通讯说，加州 Lompoc 的 Micro-8 Computer User Group 的通讯\"原本是 Mark-8 用户组\"，后来扩大到所有微电脑系统；订阅 6 期 6 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "The Mioro-8 Newsletter is publish- ed by the Micro-8 Computer User Group (Cabrillo Computer Center, 4350 Constellation Road, Lompoo, Calif. 93436). It was originally th~ 1-1ark-8 user group, but widen- ed its soope to include all micro- oomputer systems. A subscription is $6 for six issues."
+        }
+      ],
+      "note": "Vol. III No. 11（1975 年 3 月）第 2 页，PDF 第 203 页；文本行 11277–11287。"
+    },
+    {
+      "id": "F-248",
+      "claim": "Terry Ritter 1974 年秋是德克萨斯大学奥斯汀分校工程学院三年级学生，钱\"刚够买一套板子和足够的处理品零件\"让它们跑起来。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "A Mark-8 Experience – Terry Ritter (ciphersbyritter.com)",
+          "url": "http://www.ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "In the fall of 1974 I had just moved from San Antonio to become a Junior in the Engineering school at the University of Texas at Austin, and I had just enough money to buy a set of boards and enough surplus parts and make them work."
+        }
+      ]
+    },
+    {
+      "id": "F-249",
+      "claim": "Ritter 的 Mark-8 到 1974 年 10 月能运行了。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "A Mark-8 Experience – Terry Ritter (ciphersbyritter.com)",
+          "url": "http://www.ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "But by October 1974 the computer did work."
+        }
+      ],
+      "note": "原文里 did 是斜体；网页版显示为 \"the computer _did_ work\"。"
+    },
+    {
+      "id": "F-250",
+      "claim": "Mark-8 制作者 George Overfelt 回忆，他是跟着杂志一期一期买板子装配的；他的职业是技术员，做电源对他很容易。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "David Larsen 与 George Overfelt 的电话访谈整理稿（2013 年访谈，2014 年整理）– retrotechnology.com",
+          "url": "http://retrotechnology.com/dri/8008_overfelt_1.txt",
+          "quote": "I kept buying the boards, one at a time, and putting them together."
+        },
+        {
+          "title": "David Larsen 与 George Overfelt 的电话访谈整理稿（2013 年访谈，2014 年整理）– retrotechnology.com",
+          "url": "http://retrotechnology.com/dri/8008_overfelt_1.txt",
+          "quote": "That was easy for me, being a technician, I'd been building power supplies all my life."
+        }
+      ],
+      "note": "Larsen 的网页把装机年份写成 1976，Overfelt 本人说是 1974 年（\"back there in 1974\"）。访谈里他说明确没接过电传或终端。"
+    },
+    {
+      "id": "F-251",
+      "claim": "美国联邦最低工资从 1974 年 5 月 1 日起是每小时 2.00 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "History of Federal Minimum Wage Rates Under the Fair Labor Standards Act, 1938 - 2009 – U.S. Department of Labor",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/history/chart",
+          "quote": "May 1, 1974 | $2.00 | $2.00 | Nonfarm - $1.90, Farm - $1.60"
+        }
+      ],
+      "note": "摘句是表格的一行（生效日期 / 1938 年法适用 / 1961 年修正案适用 / 1966 年及以后修正案适用）。1975 年 1 月 1 日起调到 2.10 美元。换算：8008 的 120 美元约等于 60 小时最低工资，5 美元的资料包约 2.5 小时。"
+    },
+    {
+      "id": "F-252",
+      "claim": "美国人口普查局 1976 年的报告说，1973 到 1974 年美国家庭收入中位数上涨 7%（报告括注的金额是 12,840 美元），涨幅低于物价，实际购买力下降。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Money Income in 1974 of Families and Persons in the United States (P60-101) – U.S. Census Bureau",
+          "url": "https://www.census.gov/library/publications/1976/demo/p60-101.html",
+          "quote": "the 7 percent increase in median family income ($12,840) from 1973 to 1974 was less than the rise in prices, resulting in a net loss in real purchasing power."
+        }
+      ],
+      "note": "报告 P60-101，1976 年 1 月。括注的 12,840 美元按上下文是 1974 年的中位数（1973 年约 1.2 万乘 1.07），原句没有明写年份。"
+    },
+    {
+      "id": "F-253",
+      "claim": "1974 年户主全年全职工作的家庭，收入中位数是 16,070 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Money Income in 1974 of Families and Persons in the United States (P60-101) – U.S. Census Bureau",
+          "url": "https://www.census.gov/library/publications/1976/demo/p60-101.html",
+          "quote": "The median income of the latter group was $16,070 in 1974, not significantly different from the 1973 median in real terms."
+        }
+      ]
+    },
+    {
+      "id": "F-254",
+      "claim": "1974 年《Radio-Electronics》的定价：一年订阅 7 美元，零售每册 60 美分。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "One -year subscription rate: U.S.A., U.S. possessions and Canada, $7. Pan - American countries, $8. Other countries. $8.50. Single copies 60c."
+        }
+      ],
+      "note": "第 3 页的版权栏。"
+    },
+    {
+      "id": "F-255",
+      "claim": "1974 年 7 月号《Radio-Electronics》的读者来信栏里，有一封来自一名离毕业还有一年的 DeVry Tech 电子工程本科生的信。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974 (Mark-8 cover article) – worldradiohistory.com scan (OCR)",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "I am a year from graduating with my Bachelors degree in Electronic Engineer- ing from DeVry Tech., and am planning to design and build an synthesizer for my seminar project!"
+        }
+      ]
+    },
+    {
+      "id": "F-256",
+      "claim": "《Byte》杂志 1975 年才创刊；Wikipedia 说它创刊时\"第一批个人电脑刚作为套件出现在电子杂志封底的广告里\"，最初的年订阅费是 10 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Byte (magazine) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Byte_(magazine)",
+          "quote": "Byte started in 1975, shortly after the first personal computers appeared as kits advertised in the back of electronics magazines."
+        },
+        {
+          "title": "Byte (magazine) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Byte_(magazine)",
+          "quote": "Byte was published monthly, with an initial yearly subscription price of $10."
+        }
+      ],
+      "note": "同一条目的信息框：First issue = September 1975。"
+    },
+    {
+      "id": "F-257",
+      "claim": "Wayne Green 的业余无线电杂志《73》在 1974 年末到 1975 年刊登了多篇讲计算机使用的文章，读者反响强烈。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Byte (magazine) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Byte_(magazine)",
+          "quote": "In late 1974 and throughout 1975, 73 published a number of articles on the use of computers, which resulted in a significant response from the readers."
+        }
+      ]
+    },
+    {
+      "id": "F-258",
+      "claim": "1974 年 Carl Helmers 连载六篇文章介绍他基于 Intel 8008 的\"Experimenter's Computer System\"；1975 年 1 月它发展成月刊《ECS》，有 400 个订户。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Byte (magazine) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Byte_(magazine)",
+          "quote": "In 1974, Carl Helmers published a series of six articles that detailed the design and construction of his \"Experimenter's Computer System\", a personal computer based on the Intel 8008 microprocessor. In January 1975 this became the monthly ECS magazine with 400 subscribers."
+        }
+      ]
+    },
+    {
+      "id": "F-259",
+      "claim": "1974 年 11 月的 ACS 通讯介绍《Creative Computing》：一本非营利的、讲教学和娱乐计算的新杂志，每年出 6 期，机构订户一年 15 美元，学生 6 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "Thls ls a new, non-protlt magazlne of eduoatlonal and recreatlonal oomput1ng, pub11shed 6 tlmes a lear, $15 a year to lnstltutlons, ,a tor lndivlduals, $6 for students,"
+        }
+      ],
+      "note": "通顺读法：This is a new, non-profit magazine of educational and recreational computing, published 6 times a year, $15 a year to institutions, [不清] a year for individuals, $6 for students。Vol. III No. 10（1974 年 11 月）第 4 页，PDF 第 199 页；文本行 11043–11052。个人订户的年费数字 OCR 不清。"
+    },
+    {
+      "id": "F-260",
+      "claim": "Homebrew Computer Club 的第一次会议在 1975 年 3 月 5 日，地点是 Gordon French 在加州 Menlo Park 的车库。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Homebrew Computer Club – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Homebrew_Computer_Club",
+          "quote": "The first meeting of the club was held on March 5, 1975, in French's garage in Menlo Park, San Mateo County, California, on the occasion of the arrival in the area of the first Micro Instrumentation and Telemetry Systems (MITS) Altair 8800 microcomputer, a unit sent for review by People's Computer Company."
+        }
+      ]
+    },
+    {
+      "id": "F-261",
+      "claim": "Homebrew Computer Club 的会员多数是爱好者，但有电子工程或计算机编程的背景。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Homebrew Computer Club – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Homebrew_Computer_Club",
+          "quote": "Most of the members were hobbyists but had an electronic engineering or computer programming background."
+        }
+      ]
+    },
+    {
+      "id": "F-262",
+      "claim": "Homebrew Computer Club 是为交换零件、电路和信息而聚会的团体；正式会议后，常有人到附近 Safeway 超市的停车场接着开非正式的\"交换会\"。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Homebrew Computer Club – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Homebrew_Computer_Club",
+          "quote": "gathered to trade parts, circuits, and information pertaining to DIY construction of personal computing devices."
+        },
+        {
+          "title": "Homebrew Computer Club – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Homebrew_Computer_Club",
+          "quote": "the participants often reconvened for an informal, late night \"swap meet\" in the parking lot of the Safeway store down the road"
+        }
+      ],
+      "note": "Wikipedia 把\"交换会\"一段标为自出版来源。"
+    },
+    {
+      "id": "F-263",
+      "claim": "1975 年初，SCELBI 的微电脑套件三分之一卖给学校、三分之一卖给企业、三分之一卖给爱好者（SCELBI 的 Nathaniel Wadsworth 对 ACS 通讯说的）。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "A third of the SCELEI computer kits are sold to schools, a third to busi- nesses, a third to hobbyists."
+        }
+      ],
+      "note": "Vol. III No. 11（1975 年 3 月）第 1 页，PDF 第 202 页；文本行 11224–11229。"
+    },
+    {
+      "id": "F-264",
+      "claim": "Wikipedia 说，此前十年大学一直要求理工科学生修一门程序课（通常用 FORTRAN 或 BASIC），所以有一大批懂电脑的潜在客户。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "For a decade, colleges had required science and engineering majors to take a course in computer programming, typically using the FORTRAN or BASIC languages."
+        }
+      ]
+    },
+    {
+      "id": "F-265",
+      "claim": "到 1974 年，电子爱好者正在转向数字电压表、频率计这类数字项目。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "Electronics hobbyists were moving on to digital projects such as digital voltmeters and frequency counters."
+        }
+      ]
+    },
+    {
+      "id": "F-266",
+      "claim": "1974 年 Intel 有一个用户组：贡献软件或者每年交 100 美元就能入会。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "There is an Intel user's group; member- ship is obtained either by contri- buting software or by paying $100 a year."
+        }
+      ],
+      "note": "Vol. III No. 9（1974 年 6 月）第 1 页，PDF 第 190 页；文本行 10526–10528。"
+    },
+    {
+      "id": "F-267",
+      "claim": "Mark-8 资料包和板子的销量有两种说法：Titus 1999 年说约 7500 册资料包、约 400 套板子；Wikipedia 说几千册、约一百套。",
+      "topic": "hobbyist_1974",
+      "status": "disputed",
+      "sources": [
+        {
+          "title": "Jon Titus, Bugbooks, and the Mark 8 – retrotechnology.com (Herb Johnson, 2014)",
+          "url": "http://retrotechnology.com/dri/titus.html",
+          "quote": "It looks like Radio-Electronics sold about 7500 of the $5 [construction] booklets, which is far more that I would have remembered. About 400 sets of [$50] boards were sold."
+        },
+        {
+          "title": "Mark-8 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark-8",
+          "quote": "A couple of thousand booklets and some one hundred circuit board sets were eventually sold."
+        }
+      ],
+      "note": "Titus 的话是 retrotechnology.com 转引他 1999 年接受 Doug Salot（Blinkenlights 网站）的采访，说是查了自己的报税单上的版税；Wikipedia 那句挂着\"需要出处\"的标记。两边差好几倍，只能标 disputed，不得进台词和知识卡。"
+    },
+    {
+      "id": "F-268",
+      "claim": "Altair 8800 登上 1975 年 1 月号《Popular Electronics》的封面后，关注度迅速上升。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "Interest in the Altair 8800 grew quickly after it was featured on the cover of the January 1975 issue of Popular Electronics."
+        }
+      ]
+    },
+    {
+      "id": "F-269",
+      "claim": "Altair 8800 的套件价是 439 美元，装好的整机 621 美元。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "Kit: US $439 ($2600 in 2025) Assembled: US $621 ($3700 in 2025)"
+        }
+      ],
+      "note": "Wikipedia 信息框 Introductory price 一栏。同一条目转载的 MITS 价目表（Popular Electronics 1975 年 8 月）也是这两个数。"
+    },
+    {
+      "id": "F-270",
+      "claim": "载有 Altair 8800 的 1975 年 1 月号《Popular Electronics》从 1974 年 12 月 19 日开始上架报摊，那是圣诞前的一周。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "began appearing on newsstands on December 19, 1974—during the week before Christmas of 1974"
+        }
+      ],
+      "note": "同一条目说这一期在 1974 年 11 月 29 日登记。Popular Electronics 原刊没有打开核对。"
+    },
+    {
+      "id": "F-271",
+      "claim": "Altair 8800 没有内置屏幕或视频输出，要接串行终端或电传打字机才有输出。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "The Altair 8800 had no built-in screen or video output, so it would have to be connected to a serial terminal or teletype to have any output."
+        }
+      ]
+    },
+    {
+      "id": "F-272",
+      "claim": "Altair 8800 靠《Popular Electronics》《Radio-Electronics》和其他爱好者杂志上的广告邮购出售。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "It was sold by mail order through advertisements in Popular Electronics, Radio-Electronics, and in other hobbyist magazines."
+        }
+      ]
+    },
+    {
+      "id": "F-273",
+      "claim": "Mark-8 促使《Popular Electronics》的编辑考虑发表一个类似但更容易上手的微电脑项目，六个月后（1975 年 1 月）他们推出了 Altair 8800。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark-8",
+          "quote": "Although not very successful commercially, the Mark-8 prompted the editors of Popular Electronics magazine to consider publishing a similar but more easily accessible microcomputer project, and just six months later, in January 1975, they went through with their plans announcing the Altair 8800."
+        }
+      ]
+    },
+    {
+      "id": "F-274",
+      "claim": "《Popular Electronics》的编辑当时在评估 Jerry Ogden 的电脑训练器项目；Titus 的 Mark-8 上了 1974 年 7 月号《Radio-Electronics》的封面后，训练器项目被搁置。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "They were evaluating a computer trainer project by Jerry Ogden when the Mark-8 8008-based computer by Jonathan Titus appeared on the July 1974 cover of Radio-Electronics. The computer trainer was put on hold and the editors looked for a real computer system."
+        }
+      ]
+    },
+    {
+      "id": "F-275",
+      "claim": "TV Typewriter 和 Mark-8 都只是一套详细的图纸加一套空白印刷电路板，爱好者得自己凑齐全部集成电路和元件；《Popular Electronics》的编辑想要一个装在像样机箱里的完整套件。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "The TV Typewriter and the Mark-8 computer projects were just a detailed set of plans and a set of bare printed circuit boards. The hobbyist faced the daunting task of acquiring all of the integrated circuits and other components."
+        },
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "The editors of Popular Electronics wanted a complete kit in a professional-looking enclosure."
+        }
+      ]
+    },
+    {
+      "id": "F-276",
+      "claim": "1975 年 1 月号封面上的 Altair 其实是一个只装了前面板开关和 LED 的空箱子。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "The computer on the magazine cover is an empty box with just switches and LEDs on the front panel."
+        }
+      ],
+      "note": "同一条目说，真正的样机 1974 年 10 月完成后寄给编辑部，因铁路快递公司罢工没有送到。"
+    },
+    {
+      "id": "F-277",
+      "claim": "Ed Roberts 对银行说能卖 800 台 Altair（其实一年卖 200 台才够保本），而 1975 年 2 月 MITS 就收到了 1,000 台订单。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "Ed Roberts optimistically told his banker that he could sell 800 computers, while in reality they needed to sell 200 over the next year just to break even."
+        },
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "In February MITS received 1,000 orders for the Altair 8800."
+        }
+      ]
+    },
+    {
+      "id": "F-278",
+      "claim": "早在 1974 年 11 月，ACS 通讯就预告《Popular Electronics》1975 年 1、2 月号要介绍 MITS 基于 Intel 8080 的 Altair 8800 套件。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "The Jan. and Feb. 1975 i.luel ot Popular Eleotronio. will h.ve a de.oriptlve artiole on the Altalr 8800 oomputer kit trom MITS l ba.ed on the Intel 8080 ohip"
+        }
+      ],
+      "note": "通顺读法：The Jan. and Feb. 1975 issues of Popular Electronics will have a descriptive article on the Altair 8800 computer kit from MITS, based on the Intel 8080 chip。Vol. III No. 10（1974 年 11 月）第 1 页，PDF 第 196 页；文本行 10853–10857。同一页记 MITS 的地址是 6328 Linn N.E., Albuquerque, New Mexico 87108。"
+    },
+    {
+      "id": "F-279",
+      "claim": "Paul Allen 把 Altair BASIC 装在纸带上，亲自带到 Albuquerque 交给 MITS。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Altair 8800 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altair_8800",
+          "quote": "Allen flew to Albuquerque to deliver the program, Altair BASIC (aka MITS 4K BASIC), on a paper tape."
+        }
+      ]
+    },
+    {
+      "id": "F-280",
+      "claim": "1974 年 12 月号《Radio-Electronics》刊登了关于 Mark-8 的读者来信和设计者的答复，包括更正、说明，以及一封讲怎样弄到某些零件的信。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "Kore on the Mark-8 Co.puter K1t The Deo. +974 Radii-El~rOn10, hal letter. abouthek-8 oom-"
+        },
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "puter kit (June 197. Newlletter), with anlwera by the deligner, in- oludlng oorreotlonl and explana- tion., and alao a letter about how to obtaln oertaln parts."
+        }
+      ],
+      "note": "这一页的 OCR 很差。通顺读法：More on the Mark-8 Computer Kit — The Dec. 1974 Radio-Electronics has letters about the Mark-8 computer kit (June 1974 Newsletter), with answers by the designer, including corrections and explanations, and also a letter about how to obtain certain parts. Vol. III No. 10（1974 年 11 月）第 1 页，PDF 第 196 页；句子从左栏末尾接到右栏开头，所以拆成两段摘句。文本行 10895–10898、10849–10853。1974 年 12 月号的原刊没有打开。"
+    },
+    {
+      "id": "F-281",
+      "claim": "1975 年 3 月的 ACS 通讯转述当时的评论：Mark-8 有毛病，难以加到 1K 以上的内存、有 I/O 问题，\"机械上也是噩梦\"。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter 1966–1976 – Computer History Museum scan (OCR)",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "As for the Mark-8, it has problems, suoh as the difficulty of adding more than lK of memory, the I/O problem, and it's also a meohani- oal nightmare."
+        }
+      ],
+      "note": "Vol. III No. 11（1975 年 3 月）第 2 页，PDF 第 203 页；文本行 11263–11269。这是 ACS 收集的会员评论，是当时人的看法。"
+    },
+    {
+      "id": "F-282",
+      "claim": "Mark-8 由 Jonathan Titus 设计，他当时是 Virginia Tech 的化学研究生。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark-8",
+          "quote": "The Mark-8 was designed by Jonathan Titus, a Virginia Tech graduate student in chemistry."
+        }
+      ]
+    },
+    {
+      "id": "F-283",
+      "claim": "据 1998 年《Virginia Tech Magazine》的文章，Titus 为了推销 Mark-8 套件暂停了研究生学业。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Pioneers in microprocessor technology – Virginia Tech Magazine, Summer 1998 (Su Clauson-Wicker)",
+          "url": "https://www.archive.vtmag.vt.edu/sum98/feature2.html",
+          "quote": "Titus had put his graduate work on hold while he marketed his Mark-8 computer kit."
+        }
+      ]
+    },
+    {
+      "id": "F-284",
+      "claim": "Titus 在 1978 年完成化学博士学位；到 1998 年，他是《Test & Measurement World》和《Test & Measurement Europe》两本杂志的副总裁兼编辑总监。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Pioneers in microprocessor technology – Virginia Tech Magazine, Summer 1998 (Su Clauson-Wicker)",
+          "url": "https://www.archive.vtmag.vt.edu/sum98/feature2.html",
+          "quote": "Jon Titus finished his Ph.D. in chemistry in 1978 and is now vice-president and editorial director for Test and Measurement World and Test and Measurement Europe magazines."
+        }
+      ],
+      "note": "\"现在\"指文章发表的 1998 年；1998 年之后的职务没有查到可核实的出处。"
+    },
+    {
+      "id": "F-285",
+      "claim": "据 2014 年 retrotechnology.com 的记述，Titus 此后的职业一直在电子行业的行业刊物里做编辑和作者，兼做数字电路顾问。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus, Bugbooks, and the Mark 8 – retrotechnology.com (Herb Johnson, 2014)",
+          "url": "http://retrotechnology.com/dri/titus.html",
+          "quote": "Jon's career, from then forward into the 21st century, was and is in the electronics trade journals as a trade journal editor and author, and as a digital consultant."
+        }
+      ]
+    },
+    {
+      "id": "F-286",
+      "claim": "据 1998 年的文章，波士顿的 The Computer Museum 把 Titus 列为 1974 年第一个把个人电脑套件推向市场的人。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Pioneers in microprocessor technology – Virginia Tech Magazine, Summer 1998 (Su Clauson-Wicker)",
+          "url": "https://www.archive.vtmag.vt.edu/sum98/feature2.html",
+          "quote": "The Computer Museum in Boston lists Titus, in 1974, as the first person to market a personal computer kit, and Rony's Bugbook as the first microcomputer textbook."
+        }
+      ]
+    },
+    {
+      "id": "F-287",
+      "claim": "据 1998 年的文章，Titus 的 Mark-8 收藏在史密森尼学会的\"Information Age\"展区。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Pioneers in microprocessor technology – Virginia Tech Magazine, Summer 1998 (Su Clauson-Wicker)",
+          "url": "https://www.archive.vtmag.vt.edu/sum98/feature2.html",
+          "quote": "Titus' Mark-8 microcomputer resides in the Smithsonian Institution's \"Information Age\" display"
+        }
+      ],
+      "note": "网页源码里引号写作 &quot;。这是 1998 年时的陈列情况。"
+    },
+    {
+      "id": "F-288",
+      "claim": "Titus 说，Mark-8 项目想做的就是向其他爱好者和实验者表明他们可以拥有自己的电脑。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus, Bugbooks, and the Mark 8 – retrotechnology.com (Herb Johnson, 2014)",
+          "url": "http://retrotechnology.com/dri/titus.html",
+          "quote": "The project was intended by him to \"show other hobbyists and experimenters they could have their own computer\"."
+        }
+      ]
+    },
+    {
+      "id": "F-289",
+      "claim": "Bugbook 系列从 1974 年开始出版，其中一些册子有 Larsen 和 Titus 的参与。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus, Bugbooks, and the Mark 8 – retrotechnology.com (Herb Johnson, 2014)",
+          "url": "http://retrotechnology.com/dri/titus.html",
+          "quote": "Some of these were later published in book form as the \"Bugbook\" series starting in 1974."
+        },
+        {
+          "title": "Pioneers in microprocessor technology – Virginia Tech Magazine, Summer 1998 (Su Clauson-Wicker)",
+          "url": "https://www.archive.vtmag.vt.edu/sum98/feature2.html",
+          "quote": "In the summers, Rony wrote a series of seven \"Bugbooks,\" as he devised interfacing and programming experiments using the microcomputer. Some editions used input from Larsen and Titus."
+        }
+      ]
+    },
+    {
+      "id": "F-290",
+      "claim": "Titus 的一个类似的 8080 设计授权给了 E&L Instruments，做成 MMD-1（Mini Micro Designer）。",
+      "topic": "hobbyist_1974",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus, Bugbooks, and the Mark 8 – retrotechnology.com (Herb Johnson, 2014)",
+          "url": "http://retrotechnology.com/dri/titus.html",
+          "quote": "A similar 8080 design was licensed to E&L Instruments as the MMD-1 or Mini Micro Designer."
+        }
+      ]
+    },
+    {
+      "id": "F-301",
+      "claim": "Intel 8008 的指令集共有 48 条指令。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The instruction set of the 8008 consists of 48 instructions including data manipulation, binary arithmetic, and jump to subroutine. [手册第 3 页 / PDF 第 6 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-302",
+      "claim": "8008 的指令编码为 1、2 或 3 个字节：立即数指令 2 字节，跳转指令 3 字节。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Most instructions are coded in one byte (8 bits); data immediate instructions use two bytes; jump instructions utilizing three bytes. [手册第 3 页 / PDF 第 6 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-303",
+      "claim": "8008 的指令需要 1、2 或 3 个机器周期；第一个周期总是取指周期 PCI，其后的周期是读内存 PCR、写内存 PCW 或输入输出 PCC。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "As previously noted, instructions for the 8008 require one, two, or three machine cycles for complete execution. The first cycle is always an instruction fetch cycle (PCI). The second and third cycles are for data reading (PCR), data writing (PCW), or I/O operations (PCC). [手册第 5 页 / PDF 第 8 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-304",
+      "claim": "一个完整的 8008 机器周期有 5 个状态 T1 到 T5：T1、T2 送地址，T3 取指令或数据，T4、T5 执行。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Typically, a machine cycle consists of five states, two states in which an address is sent to memory (T1 and T2), one for the instruction or data fetch (T3), and two states for the execution of the instruction (T4 and T5). [手册第 4 页 / PDF 第 7 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-305",
+      "claim": "8008 的每个状态占 2 个时钟周期；SYNC 信号是 φ2 的二分频。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The 8008 is driven by two non-overlapping clocks. Two clock periods are required for each state of the processor. A SYNC signal (divide by two of φ2) is sent out by the 8008. [手册第 47 页 / PDF 第 50 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-306",
+      "claim": "8008 在 500 kHz 时钟下，不访问内存的指令执行时间为 20 微秒；8008-1（800 kHz）的一个指令周期为 12.5 微秒。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Presently operating with a 500 kHz clock, the CPU executes non-memory referencing instructions in 20 microseconds. [手册第 3 页 / PDF 第 6 页]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Instruction Cycle Time — 12.5 μs with 8008-1 or 20 μs with 8008 [数据表首页 / PDF 第 3 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-307",
+      "claim": "多周期指令在不需要时省去 T4、T5 两个执行状态，所以各指令的状态数不同（3 到 11 个）。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Most instructions for the 8008 are multi-cycle and do not require the two execution states, T4 and T5. As a result, these states are omitted when they are not needed and the 8008 operates asynchronously with respect to the cycle length. [手册第 5 页 / PDF 第 8 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-308",
+      "claim": "8008 的寄存器编码是 A=000、B=001、C=010、D=011、E=100、H=101、L=110；存储单元 M 由 H、L 两个寄存器的内容寻址。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "These registers, ri, are designated A(accumulator—000), B(001), C(010), D(011), E(100), H(101), L(110). […] Memory registers are addressed by the contents of registers H & L. [手册第 9 页注释 1、2 / PDF 第 12 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-309",
+      "claim": "寄存器间传送指令 Lr1r2 的操作码是 11DDDSSS，1 字节，1 个机器周期（PCI），最少 5 个状态，不影响任何标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Lr1r2 (one cycle – PCI) 11 DDD SSS (r1)←(r2) Load register r1 with the content of r2. [手册第 42 页 / PDF 第 45 页]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The load instructions do not affect the flag flip-flops. [手册第 8 页 / PDF 第 11 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-310",
+      "claim": "从内存取数到寄存器的指令 LrM 的操作码是 11DDD111，1 字节，2 个机器周期（PCI/PCR），最少 8 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "LrM (two cycles – PCI/PCR) 11 DDD 111 (r)←(M) Load register r with the content of the memory location addressed by the contents of registers H and L. [手册第 42 页 / PDF 第 45 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-311",
+      "claim": "把寄存器内容存入内存的指令 LMr 的操作码是 11111SSS，1 字节，2 个机器周期（PCI/PCW），最少 7 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "LMr (two cycles – PCI/PCW) 11 111 SSS (M)←(r) Load the memory location addressed by the contents of registers H and L with the content of register r. [手册第 42 页 / PDF 第 45 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-312",
+      "claim": "立即数送寄存器的指令 LrI 的操作码是 00DDD110，后跟 1 个数据字节，共 2 字节，2 个机器周期（PCI/PCR），最少 8 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "LrI (two cycles – PCI/PCR) 00 DDD 110 <B2> (r)←<B2> Load byte two of the instruction into register r. [手册第 42 页 / PDF 第 45 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-313",
+      "claim": "立即数送内存的指令 LMI 的操作码是 00111110，后跟 1 个数据字节，共 2 字节，3 个机器周期（PCI/PCR/PCW），最少 9 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "LMI (three cycles – PCI/PCR/PCW) 00 111 110 <B2> (M)←<B2> [手册第 42 页 / PDF 第 45 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-314",
+      "claim": "寄存器加 1 指令 INr 的操作码是 00DDD000，1 字节，1 个机器周期，5 个状态；影响除进位外的全部标志；DDD 不能是 000（那是 HALT）也不能是 111（内存不能加 1）。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "INr (one cycle – PCI) 00 DDD 000 (r)←(r)+1. The content of register r is incremented by one. All of the condition flip-flops except carry are affected by the result. Note that DDD≠000 (HALT instr.) and DDD≠111 (content of memory may not be incremented). [手册第 43 页 / PDF 第 46 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-315",
+      "claim": "寄存器减 1 指令 DCr 的操作码是 00DDD001，1 字节，1 个机器周期，5 个状态；影响除进位外的全部标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "DCr (one cycle – PCI) 00 DDD 001 (r)←(r)−1. The content of register r is decremented by one. All of the condition flip-flops except carry are affected by the result. [手册第 43 页 / PDF 第 46 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-316",
+      "claim": "对寄存器的 8 种算术逻辑指令 ADr、ACr、SUr、SBr、NDr、XRr、ORr、CPr 的操作码是 10pppSSS（ppp 依次为 000、001、…、111），1 字节，1 个机器周期，5 个状态；算术逻辑指令影响全部四个标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "ALU INDEX REGISTER INSTRUCTIONS – One Byte (one cycle – PCI) […] ADr 10 000 SSS (A)←(A)+(r) Add the content of register r to the content of register A [手册第 43 页 / PDF 第 46 页]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The result of the ALU instructions affect all of the flag flip-flops. [手册第 8 页 / PDF 第 11 页]"
+        }
+      ],
+      "note": "ppp 与运算的对应：000 ADD、001 ADD with carry、010 SUBTRACT、011 SUBTRACT with borrow、100 Logical AND、101 Exclusive OR、110 Inclusive OR、111 COMPARE。"
+    },
+    {
+      "id": "F-317",
+      "claim": "对内存的 8 种算术逻辑指令 ADM、ACM、SUM、SBM、NDM、XRM、ORM、CPM 的操作码是 10ppp111，1 字节，2 个机器周期（PCI/PCR），最少 8 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "ALU OPERATIONS WITH MEMORY – One Byte (two cycles – PCI/PCR) […] ADM 10 000 111 (A)←(A)+(M) ADD [手册第 44 页 / PDF 第 47 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-318",
+      "claim": "8 种立即数算术逻辑指令 ADI、ACI、SUI、SBI、NDI、XRI、ORI、CPI 的操作码是 00ppp100，后跟 1 个数据字节，共 2 字节，2 个机器周期（PCI/PCR），最少 8 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "ALU IMMEDIATE INSTRUCTIONS – Two Bytes (two cycles – PCI/PCR) […] ADI 00 000 100 <B2> (A)←(A)+<B2> ADD [手册第 44 页 / PDF 第 47 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-319",
+      "claim": "逻辑运算（AND、XOR、OR）只影响符号、零、奇偶三个标志，并把进位清 0；比较指令 CMP、CPI 影响全部四个标志且不改变累加器。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "ANA, XRA, ORA : Sign, zero, parity. Carry is zeroed. […] CMP: Carry, sign, zero, parity. Zero set if ( A) = ( REGM ) Carry reset if ( A) < (REGM) Carry set if ( A ) ≥ (REGM) [Appendix A-3；同页表格：The content of the accumulator is unchanged.]"
+        }
+      ]
+    },
+    {
+      "id": "F-320",
+      "claim": "四条循环移位指令的操作码是 RLC=00000010、RRC=00001010、RAL=00010010、RAR=00011010，各 1 字节，1 个机器周期，5 个状态，只影响进位标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "ROTATE INSTRUCTIONS – One Byte (one cycle – PCI) The accumulator content (register A) may be rotated either right or left, around the carry bit or through the carry bit. Only the carry flip-flop is affected by these instructions; the other flags are unchanged. RLC 00 000 010 […] RRC 00 001 010 […] RAL 00 010 010 […] RAR 00 011 010 [手册第 45 页 / PDF 第 48 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-321",
+      "claim": "无条件跳转 JMP 的操作码是 01XXX100，3 字节（后两个字节是目标地址），3 个机器周期（PCI/PCR/PCR），最少 11 个状态，不影响标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "JUMP INSTRUCTIONS – Three Bytes (three cycles – PCI/PCR/PCR) […] JMP (Jump Unconditionally) 01 XXX 100 <B2> <B3> (P)←<B2><B3> Jump unconditionally to the instruction located in memory location addressed by byte two and byte three. [手册第 45 页 / PDF 第 48 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-322",
+      "claim": "条件跳转 JFc（条件为假跳转）的操作码是 010C4C3000，JTc（条件为真跳转）是 011C4C3000，各 3 字节；条件不满足时 9 个状态，跳转时 11 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "JFc (Jump if Condition False) 01 0C4C3 000 […] JTc (Jump if Condition True) 01 1C4C3 000 […] If (c) = 1, (P)←<B2><B3>; otherwise, (P) = (P)+3. [手册第 45 页 / PDF 第 48 页；状态数见第 9 页表格 (9 or 11)]"
+        }
+      ]
+    },
+    {
+      "id": "F-323",
+      "claim": "子程序调用 CAL 的操作码是 01XXX110，3 字节，11 个状态；条件调用 CFc、CTc 的操作码是 010C4C3010、011C4C3010，条件不满足 9 个状态，调用时 11 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "CAL (Call subroutine Unconditionally) 01 XXX 110 <B2> <B3> (Stack)←(P), (P)←<B2><B3>. Shift the content of P to the pushdown stack. Jump unconditionally to the instruction located in memory location addressed by byte three. [手册第 45 页 / PDF 第 48 页]"
+        }
+      ],
+      "note": "原文末句为 \"byte three\"，对照同页 JMP 条目应为字节二和字节三（即 <B2><B3>）；CAL 与条件调用 CFc、CTc 在手册第 9 页表格里的状态数都是 (9 or 11) 或 (11)。"
+    },
+    {
+      "id": "F-324",
+      "claim": "返回指令 RET 的操作码是 00XXX111，1 字节，1 个机器周期，5 个状态；条件返回 RFc、RTc 的操作码是 000C4C3011、001C4C3011，条件不满足 3 个状态，返回时 5 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "RETURN INSTRUCTIONS – One Byte (one cycle – PCI) […] RET 00 XXX 111 (P)←(Stack). Return to the instruction in the memory location addressed by the last value shifted into the pushdown stack. […] RFc (Return Condition False) 00 0C4C3 011 […] RTc (Return Condition True) 00 1C4C3 011 [手册第 46 页 / PDF 第 49 页；状态数见第 9 页表格 (5)、(3 or 5)]"
+        }
+      ]
+    },
+    {
+      "id": "F-325",
+      "claim": "重新启动指令 RST 的操作码是 00AAA101，1 字节，1 个机器周期，5 个状态；它把返回地址压栈并跳到地址 0000000AAA000，即第 0 页的 8 个位置（0、8、16…56），只能覆盖内存最低的 64 个字。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "RST 00 AAA 101 (Stack)←(P); (P)←(000000 00AAA000) Shift the contents of P to the pushdown stack. The content, AAA, of the instruction register is shifted into bits 3 through 5 of the P-counter. All other bits of the P-counter are set to zero. As a one-word \"call\", eight eight-byte subroutines may be accessed, the lower 64 words of memory. [手册第 46 页 / PDF 第 49 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-326",
+      "claim": "输入指令 INP 的操作码是 0100MMM1，1 字节，可寻址 8 个输入设备（0 到 7），2 个机器周期（PCI/PCC），8 个状态，不影响标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Eight input devices may be referenced by the input instruction […] INP 01 00M MM1 (two cycles – PCI/PCC) (A)←(input data lines). [手册第 46 页 / PDF 第 49 页；状态数 (8) 见第 9 页表格]"
+        }
+      ]
+    },
+    {
+      "id": "F-327",
+      "claim": "输出指令 OUT 的操作码是 01RRMMM1（RR 不为 00），1 字节，可寻址 24 个输出设备，2 个机器周期（PCI/PCC），6 个状态，不影响标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Twenty-four output devices may be referenced by the output instruction […] OUT 01 RRM MM1 (Output data lines)←(A). […] RRMMM denotes output device number (RR ≠ 00). [手册第 46 页 / PDF 第 49 页；状态数 (6) 见第 9 页表格]"
+        }
+      ]
+    },
+    {
+      "id": "F-328",
+      "claim": "停机指令 HLT 的操作码是 0000000X（X 为任意位）或 11111111，1 字节，1 个机器周期（PCI），4 个状态，CPU 进入 STOPPED 状态直到被中断。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "HLT INSTRUCTION – One Byte (one cycle – PCI) HLT 00 000 00X or 11 111 111 [手册第 46 页 / PDF 第 49 页]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "00 000 00X Enter the STOPPED state and remain there until interrupted. [(4) 见手册第 9 页表格]"
+        }
+      ]
+    },
+    {
+      "id": "F-329",
+      "claim": "条件码 C4C3 的编码是：00 进位（溢出或下溢）、01 零（结果为零）、10 符号（结果的最高位为 1）、11 奇偶（1 的个数为偶数）。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Flag flip-flops are defined by C4C3: carry (00-overflow or underflow), zero (01-result is zero), sign (10-MSB of result is \"1\"), parity (11-parity is even). [手册第 9 页注释 5 / PDF 第 12 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-330",
+      "claim": "Intel 1973 年 11 月的汇编语言手册按机器周期计执行时间：寄存器类指令 1 个周期，立即数和访存指令 2 个周期，全部跳转和调用指令 3 个周期；INTELLEC 8 的一个机器周期是 12.5 微秒。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "The number of machine cycles needed to complete each INTELLEC 8 instruction is given in this appendix. The time required to complete on INTELLEC 8 machine cycle is 12.5 microseconds. [Appendix C-1]"
+        },
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "All CALL instructions 3 […] All JUMP instructions 3 […] ADD 1 2 cycles if memory is referenced [Appendix C-1]"
+        }
+      ],
+      "note": "口径差异：这份手册按\"机器周期\"计，且把 OUT、IN 都记作 2 个周期；1972 年 11 月的用户手册按\"状态\"计（OUT 6 态、IN 8 态、MOV M,r 7 态），并说明 T4、T5 可省略。两份都是 Intel 的手册，状态数更细，模拟器若按时间计应以状态数为准。"
+    },
+    {
+      "id": "F-331",
+      "claim": "Intel 1973 年 11 月的手册在附录 B 列出 256 个操作码字节各自的指令（八进制和十六进制），例如 00 为 HLT、02 为 RLC、04 为 ADI、05 为 RST、06 为 MVI A、07 为 RET、08 为 INR B、09 为 DCR B。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "this appendix provides the assembly language instruction represented by each of the 256 possible instruction code bytes. [Appendix B-1]"
+        },
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "0 000 00 HLT […] 2 002 02 RLC […] 4 004 04 ADI EXP […] 5 005 05 RST EXP […] 6 006 06 MVI A, EXP […] 7 007 07 RET […] 8 010 08 INR B […] 9 011 09 DCRB [Appendix B-2]"
+        }
+      ]
+    },
+    {
+      "id": "F-332",
+      "claim": "1973 年 11 月手册用的助记符是 MOV、MVI、INR、DCR、ADD、ADC、SUB、SBB、ANA、XRA、ORA、CMP、RLC、RRC、RAL、RAR、ADI 等；1972 年 11 月手册用的是 Lr1r2、LrM、LMr、LrI、LMI、INr、DCr、ADr 这类功能记号。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "A.I SINGLE REGISTER INSTRUCTIONS […] INR (REGM) - ( REGM) +1 Increment register REGM DCR (REGM) - ( REGM) -1 Decrement register REGM [Appendix A-2]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Index Register Instructions The load instructions do not affect the flag flip-flops. The increment and decrement instructions affect all flip-flops except the carry. [手册第 8 页 / PDF 第 11 页，表中行为 Lr1r2、LrM、LMr、LrI、LMI、INr、DCr]"
+        }
+      ]
+    },
+    {
+      "id": "F-333",
+      "claim": "8008 内部有一个 8 位累加器 A 和六个 8 位寄存器 B、C、D、E、H、L，共七个 8 位寄存器。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The scratch pad contains the accumulator (A register) and six additional 8-bit registers, (B, C, D, E, H, L). All arithmetic operations use the accumulator as one of the operands. [手册第 7 页 / PDF 第 10 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-334",
+      "claim": "8008 有四个标志位：进位 C、零 Z、符号 S、奇偶 P，由算术和逻辑运算的结果置位。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Four control bits, carry flip-flop (c), zero flip-flop (z), sign flip-flop (s), and parity flip-flop (p), are set as the result of each arithmetic and logical operation. [手册第 7 页 / PDF 第 10 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-335",
+      "claim": "奇偶标志 P 在结果里 1 的个数为偶数时置 1，为奇数时置 0。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "The parity bit is set to 1 for even parity, and is set to 0 for odd parity. [手册第 2-20 页]"
+        }
+      ],
+      "note": "该 PDF 的 OCR 文本层把这句里的数字 1 识别成字母 I；此处按印刷原文写。"
+    },
+    {
+      "id": "F-336",
+      "claim": "符号标志 S 取结果第 7 位的值，第 7 位为 1 表示这个数是负数。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "At the conclusion of certain instructions (as specified in the instruction description sections of Section 3), the sign bit will be set to the condition of the answer 7 bit in order to reflect the sign of the answer. [手册第 2-19 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-337",
+      "claim": "零标志在结果为 0 时置 1，即使同时发生了进位。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "A result that has an overflow but a zero answer byte, as illustrated below, will alos set the zero bit: [手册第 2-19 页；图为 10100111 + 01011001 = 00000000，Overflow out of bit 7，Zero bit set to 1]"
+        }
+      ],
+      "note": "引文中的 \"alos\" 是 OCR 对 also 的误识，保留原样以便对照文本层。"
+    },
+    {
+      "id": "F-338",
+      "claim": "8008 的程序计数器是 14 位，可直接寻址 16K 字节内存。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "A memory stack containing a 14-bit program counter and seven 14-bit words is used internally to store program and subroutine addresses. The 14-bit address permits the direct addressing of 16K bytes of memory (any mix of RAM, ROM or S.R.). [手册第 3 页 / PDF 第 6 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-339",
+      "claim": "8008 的地址栈由 8 个 14 位寄存器组成，其中一个用作程序计数器，其余 7 个用来保存子程序返回地址，所以子程序最多嵌套 7 层。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The address stack contains eight 14-bit registers providing storage for eight lower and six higher order address bits in each register. One register is used as the program counter (storing the effective address) and the other seven permit address storage for nesting of subroutines up to seven levels. [手册第 7 页 / PDF 第 10 页]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Address stack contains eight 14-bit registers (including program counter) which permit nesting of subroutines up to seven levels [数据表首页 / PDF 第 3 页]"
+        }
+      ],
+      "note": "常被简称为\"8 级栈\"。Intel 的口径是：栈有 8 个寄存器，其中一个就是 PC，可用的嵌套层数是 7。维基百科写 \"a seven-level, 14-bit call stack\"，WikiChip 写 \"seven levels of call stack\"，与 Intel 手册一致。1973 年手册直接写 \"The stack consists of seven 14-bit registers\"。"
+    },
+    {
+      "id": "F-340",
+      "claim": "8008 上电时内部触发器使它先进入 STOPPED 状态，随后的 16 个时钟周期把累加器、暂存寄存器、程序计数器和栈清零。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "When power (VDD) and clocks (φ1, φ2) are first turned on, a flip-flop internal to the 8008 is set by the rise of VDD. This internal signal forces a HALT (00000000) into the instruction register and the 8008 then is in the STOPPED state. The following sixteen clock periods after entering the STOPPED state are required to clear (logic \"0\") memories (accumulator, scratch pad, program counter, and stack). [手册第 11 页 / PDF 第 14 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-341",
+      "claim": "复位后程序计数器和栈都是 0，所以程序从地址 0 开始执行。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "EXAMPLE 1: Shown below are two start-up alternatives where an instruction is not forced into the 8008 during the interrupt cycle. The normal program flow starts the 8008. [手册第 12 页 / PDF 第 15 页；表中 8008 ADDRESS OUT 一栏 14 位全为 0]"
+        },
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "The stack is zeroed when power is first applied to the 8008 or after a RESET operation has occurred; thus if a stack read is performed from a stack register which has not been written, a memory address of 0 will be read. [手册第 2-7 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-342",
+      "claim": "跳转和调用指令的第 2 字节是地址的低半部，第 3 字节是高半部；因为只用 14 位地址，第 3 字节的 D7、D6 两位不起作用。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "In the above JUMP and CALL instructions <B2> contains the least significant half of the address and <B3> contains the most significant half of the address. Note that D6 and D7 of <B3> are \"don't care\" bits since the CPU uses fourteen bits of address. [手册第 45 页 / PDF 第 48 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-343",
+      "claim": "Intel 1973 年手册规定 IN 指令的操作数是 0 到 7（输入设备号），OUT 指令的操作数是 8 到 31（输出设备号）。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "An eight bit data byte is read from input device number EXP ( 0 - 7 ) and replaces the contents of the accumulator. [手册第 3-86 页]"
+        },
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "The contents of the accumulator are written to output device number EXP ( 8 - 31 ). [手册第 3-87 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-344",
+      "claim": "8008 用 7 位 ASCII 码，最高位（校验位）恒为 0。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "The 8008 uses a seven-bit ASCII code, which is the normal 8 bit ASCII code with the parity (high order) bit always reset. [Appendix D-1]"
+        }
+      ]
+    },
+    {
+      "id": "F-345",
+      "claim": "8008 初期型号的时钟频率最高 0.5 MHz，后来的 8008-1 最高 0.8 MHz。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel 8008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Intel_8008",
+          "quote": "Initial versions could work at clock frequencies up to 0.5 MHz. This was later increased in the 8008-1 to a specified maximum of 0.8 MHz."
+        }
+      ]
+    },
+    {
+      "id": "F-346",
+      "claim": "8008 的指令执行需要 3 到 11 个状态，每个状态 2 个时钟周期：寄存器间传送和寄存器算逻运算 5 个状态（0.5 MHz 时 20 微秒），访存 8 个状态（32 微秒），跳转和调用在条件成立时 11 个状态（44 微秒）。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel 8008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Intel_8008",
+          "quote": "Instructions take between 3 and 11 T-states, where each T-state is 2 clock cycles."
+        },
+        {
+          "title": "Intel 8008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Intel_8008",
+          "quote": "Register–register loads and ALU operations take 5T (20 μs at 0.5 MHz), register–memory 8T (32 μs), while calls and jumps (when taken) take 11 T-states (44 μs)."
+        }
+      ],
+      "note": "与 Intel 1972 年手册的状态数一致，是同一数据的二次表述。"
+    },
+    {
+      "id": "F-347",
+      "claim": "Mark-8 的 CPU 板电原理图标题是\"2 PHASE 500 kHz CLOCK\"（两相 500 kHz 时钟），晶体 XTAL1 标注为 4000.000 kHz。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "2 PHASE 500 kHz CLOCK […] XTAL1 4000.000 kHz [扫描件 PDF 第 16 页，杂志页码 16，CPU 板电原理图左上角]"
+        }
+      ]
+    },
+    {
+      "id": "F-348",
+      "claim": "Mark-8 文章的零件清单里，CPU 板用的晶体是 4000.000 kHz。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "XTAL 1—4000.000-KHz crystal type EX ($3.95 from International Crystal, 10 N. Lee Street, Oklahoma City, OK) [扫描件 PDF 第 4 页零件清单 CPU BOARD 栏]"
+        }
+      ]
+    },
+    {
+      "id": "F-349",
+      "claim": "Mark-8 文章说，计算机执行每条指令的每个字节要 20 微秒，所以基本指令的执行时间在 20 到 60 微秒之间。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "The computer takes 20 μs to execute each byte of these instructions, so the time to execute any of the basic instructions may vary from 20 to 60 μs. [正文第 1 页；扫描件 OCR 把 μs 识别成 pts]"
+        }
+      ],
+      "note": "与 500 kHz 时钟下 5 个状态 20 微秒一致；按 Intel 手册的精确状态数，1、2、3 字节指令分别是 20、约 32、约 44 微秒，Titus 的 20/40/60 是取整的说法。"
+    },
+    {
+      "id": "F-350",
+      "claim": "Mark-8 提供两个 8 位输入端口和四个 8 位输出端口；两个外部数据输入端口的编号是 0 和 1。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "Two 8-bit input ports are provided for getting data into the computer and four 8-bit output ports are provided to output data to external devices. [正文第 2 页]"
+        },
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "Note that two sets of these input lines are input ports 0 and 1. These are the two external data input ports. [正文第 3 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-351",
+      "claim": "Mark-8 的输出端口用 OUT 指令 01 01 MMM 1 里的三位 MMM 选中，Intel 手册里的 RR 两位必须设成 01；例如 01 010 111 把数据送到 3 号输出端口。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "NOTE: The OUTPUT instruction in the Intel User's Manual has two RR bits shown in it. These bits must be set to RR = 01 for proper data output. OUT: 01 01 MMM 1. [正文第 3 页]"
+        },
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "For example 01 010 111 would output data at output port 3, since 011 = MMM = 3. [正文第 3 页]"
+        }
+      ],
+      "note": "Mark-8 文章的 0 到 3 号输出端口对应 Intel 手册的输出设备号 8 到 11（八进制 OUT 121、123、125、127）；输入端口 0、1 对应 IN 指令 103、113（八进制）。"
+    },
+    {
+      "id": "F-352",
+      "claim": "Mark-8 的 0 号输出端口在读出模块上，用 OUT 指令 01 01 000 1（八进制 121）送数据，可用 LED 显示一个字节。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "Output port 0 is also located on the Readout module and it may be used in programming to give a visual output of a byte of data. […] Data to be displayed at output port 0 must be sent with an OUT instruction 01 01 000 1 or 121 [正文第 3 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-353",
+      "claim": "Teletype Model 33 用本地的 20 mA 电流环同计算机通信，这是 RS-232 普及之前计算机终端的事实标准串行接口。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "Another CCU type is called \"Computer Control Private Line\", which operated on a local 20 mA current loop, the de facto standard serial protocol for computer terminals before the rise of RS-232 signaling."
+        }
+      ]
+    },
+    {
+      "id": "F-354",
+      "claim": "Teletype Model 33 的打印机构最快每秒 10 个字符（100 词/分钟），码元速率 110 波特。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The printing mechanism is usually geared to run at a maximum ten characters per second speed, or 100 words per minute (wpm)"
+        },
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The Model 33 keyboard generates the seven-bit ASCII code, also known as CCITT International Telegraphic Alphabet No. 5, with one (even) parity bit and two stop bits, with a symbol rate of 110 baud"
+        }
+      ],
+      "note": "110 波特除以每秒 10 个字符得每个字符 11 个码元：1 个起始位、7 个数据位、1 个校验位、2 个停止位。起始位的说法出自通用异步串行格式和 Blackburn 的程序，维基条目原文只列了校验位和停止位。"
+    },
+    {
+      "id": "F-355",
+      "claim": "Teletype Model 33 的打印字轮有 4 排、每排 16 个字符，最多能打 64 个字符，键盘只支持大写 ASCII 子集。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The type element, called a \"typewheel\" in Teletype's technical manuals, is cylindrical, with characters arranged in four tiers, 16 characters per tier, and thus is capable of printing 64 characters."
+        },
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The Model 33 ASR keyboard supported an upper-case-only ASCII character subset."
+        }
+      ]
+    },
+    {
+      "id": "F-356",
+      "claim": "在一台 Mark-8 主人 Bryan Blackburn 的电传输出子程序 TTYOUT 里，电传数据用八进制 OUT 127（即 3 号输出端口）的第 0 位发出。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "TTYOUT 243 240 NDA Clear Carry Bit TTY expects data in A, uses D and and E […] 245 127 OUT3Output start bit Output Port [第 4 页]"
+        }
+      ],
+      "note": "这是 2000 年代一位 Mark-8 主人放在网上的程序，不是 1974 年的资料；原页没有写日期。\"第 0 位\"的依据：他用 RAL 把进位（已清 0）移到第 0 位发起始位，输入时用 NDI 001 取第 0 位。"
+    },
+    {
+      "id": "F-357",
+      "claim": "该子程序每个字符发 11 个位时间：先发 0 作起始位，再发 8 个数据位（每次 RRC 右移，低位先发），最后发 1 作停止位并保持两个位时间。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "244 022 RAL Set for Start Bit […] 255 012 RRC Set up for next bit [第 4 页]"
+        },
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "077 046 LEI Set bit counter to 8 bits [第 2 页，TTYIN 段；TTYOUT 用 LEI 010 作同样的 8 位计数]"
+        },
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "STOPBITS 265 340 LEA Move A to E 266 006 LAI Set up stop bit 267 001 270 127 OUT3Send stop bit 271 106 CAL Delay 1 bit time TTYD1 […] 274 106 CAL Delay 1 bit time TTYD1 [第 4 页]"
+        }
+      ],
+      "note": "电传是 7 位 ASCII 加 1 位校验；这个程序第 8 个数据位发的是 0（无奇偶校验）。"
+    },
+    {
+      "id": "F-358",
+      "claim": "该程序的一位时间延时子程序 TTYD1 是\"LDI 167；IND；JFZ 回到 IND\"的计数循环，注释写 9 ms；半位延时 TTYD2 用 LDI 273，注释写 4.5 ms。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "TTYD1 140 036 LDI Load D with delay 141 167 9 ms ST 142 030 IND Increment D 143 110 JFZ Jump not zero ST [第 3 页]"
+        },
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "TTYD2 150 036 LDI Load D with delay 151 273 4.5 ms [第 3 页]"
+        }
+      ],
+      "note": "按 Intel 手册的状态数核算：IND 5 态 = 20 微秒，JFZ 跳转成立 11 态 = 44 微秒，每次循环 64 微秒；D 从八进制 167（十进制 119）加到回 0 要 137 次，循环约 8.8 毫秒，加上 LDI 32 微秒和 RET 20 微秒约 8.8 毫秒，接近 110 波特的 9.09 毫秒（快约 3%）。TTYD2：256−187 = 69 次，约 4.5 毫秒。"
+    },
+    {
+      "id": "F-359",
+      "claim": "该程序的电传输入用八进制 INP 103（即 0 号输入端口），再同 001 相与取出第 0 位来等起始位。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "TTYIN 063 103 INP Input to look for start bit Input Port 064 044 NDI AND with 001 to isolate TTY bit and set flags [第 2 页]"
+        }
+      ],
+      "note": "线路空闲和停止位是 1（Mark），起始位是 0（Space），这是从这个程序推出来的：停止位用 LAI 001 发 1，等起始位时等第 0 位变成 0。电平到 20 mA 电流的硬件对应关系没有查到 1974 年的原始资料。"
+    },
+    {
+      "id": "F-360",
+      "claim": "Bryan Blackburn 说自己的 Mark-8 软件大多是手写的，并提醒这些程序可能有没改掉的错误。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 Documentation – bytecollector.com",
+          "url": "http://bytecollector.com/m8_docs.htm",
+          "quote": "Most of my software is hand written, so until I get the gumption to type it into a word processor, it will never show up here!"
+        },
+        {
+          "title": "Mark-8 Documentation – bytecollector.com",
+          "url": "http://bytecollector.com/m8_docs.htm",
+          "quote": "Careful: They may not be bug free! I have a bad habit of not documenting all my bug fixes."
+        }
+      ]
+    },
+    {
+      "id": "F-361",
+      "claim": "Intel 1973 年的手册说，INTELLEC 8 上驻留三个系统程序：编辑器、汇编器和系统监控程序。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "For the user with limited programming needs, three system programs resident on the INTELLEC 8 are provided; they are an Editor, an Assembler, and a System Monitor. [手册第 1-1 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-362",
+      "claim": "Intel 还提供交叉汇编器，可以在任何配有 32 位以上字长 FORTRAN 编译器的计算机上生成 8008 程序。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "For the user with extensive programming needs, cross assemblers are available which allow programs to be generated on any computer having a FORTRAN compiler whose word size is 32 bits or greater, limiting INTELLEC 8 use to final checkout of programs only. [手册第 1-1 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-363",
+      "claim": "Mark-8 文章建议把二进制数换算成八进制直接使用，并说所有程序都要通过开关寄存器和手动控制送进计算机。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "It becomes much easier to convert the binary numbers to their octal equivalent and use these direct equivalents instead. [正文第 1 页]"
+        },
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "All of your programs must be entered into the computer through the switch register using the manual controls. [正文第 9 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-364",
+      "claim": "Mark-8 文章的示例程序按\"地址 HI、地址 LO、指令（二进制、八进制）、注释\"的表列出，要逐个字节用 DEPOSIT 开关写入内存，写入后地址自动加 1。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "Address HI LO Instruction Binary Octal Comments* […] 00 000 01010001 121 -Output data from register A to output port 0 [正文第 7 页]"
+        },
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "The DEPOSIT switch allows us to deposit data from the switch register to the memory location that we have just addressed. […] The memory address is automatically incremented when we actuate the DEPOSIT switch. [正文第 6 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-365",
+      "claim": "1975 年 Terry F. Ritter 在《People's Computer Company》通讯上写道：概念清楚之后，用一张简单的八进制转换表就能写机器码；往机器码里插入指令时，后面的指令要上移，凡是指向被改动区域的跳转地址也都得改。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "People's Computer Company newsletter, Vol. 3 No. 4 (1975) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "It is thus not hard to use a simple octal conversion list for the appropriate commands once the concepts are firm. [machine language vs assembler – an opinion 一文，第 25 页]"
+        },
+        {
+          "title": "People's Computer Company newsletter, Vol. 3 No. 4 (1975) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "in machine language, each \"jump to\" includes the actual address of the instruction you wish to \"jump to.\" If additional steps are inserted in the machine code, not only must all succeeding steps be \"bubbled up,\" but all jump commands referring to addresses in the modified area must also be altered. [同上]"
+        }
+      ]
+    },
+    {
+      "id": "F-366",
+      "claim": "Mark-8 文章发表两个月后，《Radio-Electronics》登了一封信，提议由 Cabrillo Computer Center 充当 Mark-8 用户组的联络处；到 1975 年初这个组已有 500 名成员，出了 5 期通讯。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "People's Computer Company newsletter, Vol. 3 No. 4 (1975) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "Two months after the article appeared a letter to the editor appeared in RE offering the Cabrillo Computer Center staff as a clearing house for a MARK-8 User Group. [Harold L. Singer, The Micro-8 User Group，第 20 页]"
+        },
+        {
+          "title": "People's Computer Company newsletter, Vol. 3 No. 4 (1975) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "The user's group has grown to 500 members and is still growing. We have published five newsletters so far. [同上]"
+        }
+      ],
+      "note": "同一文说头两个月就有 220 名成员。文章标题是\"The Micro-8 User Group\"，地址在加州 Lompoc 的 Cabrillo High School。"
+    },
+    {
+      "id": "F-367",
+      "claim": "1975 年 3 月的《Amateur Computer Society Newsletter》说，Micro-8 Newsletter 由 Micro-8 Computer User Group 出版，它原本是 Mark-8 用户组，后来扩大到所有微型计算机。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter, Vol. III No. 11, March 1975, p. 5 (PDF p. 206) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "The Micro-8 Newsletter is published ed by the Micro-8 Computer User Group (Cabrillo Computer Center, 4350 Constellation Road, Lompoc, Calif. 93436). It was originally th~ 1-1ark-8 user group, but widened its scope to include all microcomputer systems. [Vol. III No. 11, March 1975, p. 2]"
+        }
+      ],
+      "note": "引文按该 PDF 的 OCR 文本层原样抄录（\"publish ed\"、\"th~ 1-1ark-8\" 是 OCR 误识，原文为 published、the Mark-8）。文本读自 research/downloads/hobbyist_1974/acs_newsletters.txt 第 11277–11283 行，那是另一位考据员下载的同一份 PDF。"
+    },
+    {
+      "id": "F-368",
+      "claim": "1975 年 3 月的《Amateur Computer Society Newsletter》报道 SCELBI Computer Consulting 出版了《Machine Language Programming for the 8008 (and similar microcomputers)》，内容包括 8008 指令集以及画流程图、映射、编辑和汇编等。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter, Vol. III No. 11, March 1975, p. 5 (PDF p. 206) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "SCELBI Computer Consulting, Inc. (1322 Rear, Boston Post Road, Milford, Conn. 06460) has just announced their new manual, \"Machine Language Programming for the 8008 (and similar microcomputers),\" containing a detailed presentation of the 8008 instruction set, and coverage of flow-charting, mapping, editing and assembling, search and sort routines, [Vol. III No. 11, March 1975, p. 5 / PDF 第 206 页，已对照页面图像核对]"
+        }
+      ]
+    },
+    {
+      "id": "F-369",
+      "claim": "\"hello, world\" 程序已知的最早版本出自 Brian Kernighan 1972 年的《A Tutorial Introduction to the Language B》，用三个外部变量 'hell'、'o, w'、'orld' 拼出 hello, world!。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The C-language version was preceded by Kernighan's own 1972 A Tutorial Introduction to the Language B, where the first known version of the program is found in an example used to illustrate external variables"
+        },
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "main( ) { extrn a, b, c; putchar(a); putchar(b); putchar(c); putchar('!*n'); } a 'hell'; b 'o, w'; c 'orld';"
+        }
+      ],
+      "note": "B 教程原文我没能打开：bell-labs.com 上的 PDF 地址返回 410/403。这里的依据是维基百科的转述。"
+    },
+    {
+      "id": "F-370",
+      "claim": "1972 年 B 教程里，\"hello, world!\" 的前一个例子打印的是 \"hi!\"，引入它是为了用一个稍长的、需要几个字符常量的问候语。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The previous example in the tutorial printed hi! on the terminal, and the phrase hello, world! was introduced as a slightly longer greeting that required several character constants for its expression."
+        }
+      ]
+    },
+    {
+      "id": "F-371",
+      "claim": "1978 年《The C Programming Language》书中的例子打印 \"hello, world\"，它继承自 Kernighan 1974 年贝尔实验室内部备忘录《Programming in C: A Tutorial》，那里的写法是 main( ) { printf(\"hello, world\"); }。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The example program from the book prints \"hello, world\", and was inherited from a 1974 Bell Laboratories internal memorandum by Brian Kernighan, Programming in C: A Tutorial"
+        },
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "main( ) { printf(\"hello, world\"); }"
+        }
+      ],
+      "note": "备忘录本身的日期（是否在 1974 年年中之前）没能核实：bell-labs.com 的 ctut.pdf 返回 410。"
+    },
+    {
+      "id": "F-372",
+      "claim": "Jargon File 的说法不同：\"hello, world\" 起源于 1967 年的 BCPL 语言。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The Jargon File reports that \"hello, world\" instead originated in 1967 with the language BCPL."
+        }
+      ],
+      "note": "这是\"有另一种说法\"的记录，不是定论；见下一条 disputed。"
+    },
+    {
+      "id": "F-373",
+      "claim": "\"HELLO WORLD\" 这句话最早出现于哪一年，有两种说法：维基百科称已知最早的版本是 1972 年的 B 语言教程，又转述 Jargon File 说它 1967 年起源于 BCPL。",
+      "topic": "cpu_8008_tty",
+      "status": "disputed",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The C-language version was preceded by Kernighan's own 1972 A Tutorial Introduction to the Language B, where the first known version of the program is found"
+        },
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The Jargon File reports that \"hello, world\" instead originated in 1967 with the language BCPL."
+        }
+      ],
+      "note": "两种说法：1972（B 教程，有原文可查的版本）对 1967（BCPL，Jargon File 的说法，未见原文）。B 教程和 C 教程的原文这次都没能打开。按 docs/brief.md 第 3 节，标 disputed 的条目不进台词和知识卡。"
+    },
+    {
+      "id": "F-374",
+      "claim": "这些早期例子的写法是小写、带逗号的 \"hello, world\"（B 教程版本还带感叹号和换行）；全大写、不带标点是只支持大写的设备上的变体。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The phrase \"Hello, World!\" has seen various deviations in casing and punctuation, such as the capitalization of the leading H and W, and the presence of the comma or exclamation mark. Some devices limit the format to specific variations, such as all-capitalized versions on systems that support only capital letters"
+        }
+      ],
+      "note": "本作里大写、无标点的 HELLO WORLD 属于这种变体，是改编，不是 1974 年的原文写法。"
+    },
+    {
+      "id": "F-501",
+      "claim": "Mark-8 专题登在《Radio-Electronics》第 45 卷第 7 期（1974 年 7 月号），目录里的标题是 Build the Mark 8 Minicomputer，从第 29 页开始，署名 Jon Titus。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号整期扫描（World Radio History）目录与版权栏",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "VOLUME 45 NO. 7 JULY 1974SPECIAL FEATURE 29 Build the Mark 8 Minicomputer Your personal home -built computer. Use an ASCII keyboard input or tie in a TV Typewriter. Complete with expandable semiconductor memory. by Jon Titus"
+        }
+      ],
+      "note": "Wikipedia 的参考文献把标题写成 Build the Mark 8 Computer，与原刊目录不符，以原刊为准。"
+    },
+    {
+      "id": "F-502",
+      "claim": "1974 年 7 月号《Radio-Electronics》的封面上印着 BUILD THE MARK-8 和 Your Personal Minicomputer。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号整期扫描（World Radio History）封面",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "BUILD THE MARK -8 IC's Work Your Personal Minicomputer"
+        }
+      ],
+      "note": "OCR 把两条封面标题穿插在一起，How Calculator IC's Work 是同一期另一篇文章的标题。"
+    },
+    {
+      "id": "F-503",
+      "claim": "Mark-8 专题的正文占第 29 到 33 页。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号整期扫描（World Radio History），第 33 页末尾",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "051 043 052 000 053 007 RTUN /Unconditional return to main program 33Selecting and Usingby ROBERT F. SCOTT TECHNICAL EDITOR"
+        },
+        {
+          "title": "Mark-8 – Wikipedia，参考文献 1",
+          "url": "https://en.wikipedia.org/wiki/Mark-8",
+          "quote": "Titus, Jonathan (July 1974). \"Build the Mark 8 Computer\". _Radio Electronics_. __45__ (7): 29–33."
+        }
+      ],
+      "note": "29 是起始页（见目录）。33 页末尾是 Mark-8 的示例程序，之后紧接下一篇 Selecting and Using，所以正文到 33 页为止。"
+    },
+    {
+      "id": "F-504",
+      "claim": "1974 年时泰特斯是弗吉尼亚理工（Virginia Tech）化学系的研究生，正在读化学博士。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "I was a graduate student at Virginia Polytechnic Institute and State University (Virginia Tech) in Blacksburg, VA, working toward a Ph.D. in chemistry."
+        },
+        {
+          "title": "Virginia Tech Magazine 1998《Pioneers in microprocessor technology》",
+          "url": "https://www.archive.vtmag.vt.edu/sum98/feature2.html",
+          "quote": "a Virginia Tech engineering professor and a chemistry graduate student developed a consuming passion for tinkering with early microcomputers."
+        },
+        {
+          "title": "Hackaday 2023《Forget The Altair! Remember The Mark-8!》评论区泰特斯本人的留言（2023-12-16）",
+          "url": "https://hackaday.com/2023/12/16/forget-the-altair-remember-the-mark-8/",
+          "quote": "At the time I was a grad student in Virginia Tech’s chemistry department aiming for a Ph.D."
+        }
+      ],
+      "note": "泰特斯本人还说过他不是电气工程师，学位全是化学的（回忆录：By the way, I'm not an electrical engineer. My college degrees are all in chemistry）。mark-8.com 写他是 electrical engineering 的研究生，与本人说法和校方刊物相反，不采用。"
+    },
+    {
+      "id": "F-505",
+      "claim": "1974 年 7 月号《Radio-Electronics》由 Gernsback Publications 在纽约出版，零售价每本 60 美分。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号整期扫描（World Radio History）版权栏",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Radio -Electronics, Published monthly by Gernsback Publications, Inc., 200 Park Avenue South, New York City t 0003. Second -class postage paid at New York, N.Y. and additional mailing office. One -year subscription rate: U.S.A., U.S. possessions and Canada, $7. Pan - American countries, $8. Other countries. $8.50. Single copies 60c."
+        }
+      ]
+    },
+    {
+      "id": "F-506",
+      "claim": "Radio-Electronics 为 Mark-8 出售一份 52 页的补充资料包，定价 5.00 美元，邮费另计。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 29 页 GET THE COMPLETE STORY",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "This includes complete construction details, more data on how it works, a group of eight experiments you can perform with the computer and other important information. The cost of this 52 -page package is $5.00 plus postage."
+        },
+        {
+          "title": "Computer History Museum 时间线 1974 年条目",
+          "url": "https://www.computerhistory.org/timeline/computers/",
+          "quote": "Plans for the Mark-8 cost $5 and the blank circuit boards were available for $50."
+        }
+      ]
+    },
+    {
+      "id": "F-507",
+      "claim": "5 美元资料包的内容包括完整的制作说明、更多工作原理、八个实验，以及全尺寸的印刷电路板图和零件布置图。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 33 页编者按",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "These details include full -size printed circuit patterns and parts layout overlays."
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "I also wrote some extra experiments that R -E published in a separate booklet."
+        }
+      ],
+      "note": "广告原文对内容另有描述：This includes complete construction details, more data on how it works, a group of eight experiments you can perform with the computer and other important information。当年资料包的扫描件在 https://www.8008chron.com/mark8.pdf：第 2 到 5 页是杂志文章，第 6 到 15 页是杂志上没有的制作、控制和实验，第 16 到 22 页是电路图，第 23 页起是全尺寸板图。"
+    },
+    {
+      "id": "F-508",
+      "claim": "资料包由 Radio-Electronics 杂志社自己出售，订购款寄到纽约的邮政信箱，只收美元的支票或汇票。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 29 页订购说明",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Mail your check or money order with the coupon to Radio -Electronics, Micro -Computer, P.O. Box 1307, Radio City Station, New York, N.Y. 10019. Pay- ment must be in U.S. currency."
+        }
+      ]
+    },
+    {
+      "id": "F-509",
+      "claim": "资料包寄到美国和加拿大，一类邮件价 5.50 美元，航空邮件价 5.65 美元，收到订单后三周内寄出。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 29 页订购单",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Brochure price $5.00, postage is addi- tional. - U.S., Canada First -class mail $5.50` - U.S., Canada Air -mail $5.65* - Foreign, Surface $5.90 - Foreign, Air -mail $7.30 Only these four methods of shipment can be provided."
+        },
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 29 页订购单",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Brochures will be mailed within three weeks of receipt of your order."
+        }
+      ],
+      "note": "纽约州居民另加 7% 购物税。"
+    },
+    {
+      "id": "F-510",
+      "claim": "Mark-8 的六块空电路板一套卖 47.50 美元，含美国境内运费，由新泽西州 Englewood 的 Techniques Inc. 出售。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "A complete set of circuit boards is available for the Mark -8 Minicomputer from Techniques Inc., 235 Jackson Stree, Englewood, N.J. 07631. Prices include ship- ping charges inside the United States. Complete set of six boards (1 of each) $47.50"
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "I had contracted with a circuit -board company (Techniques) in New Jersey to sell sets of circuit boards for about $50."
+        },
+        {
+          "title": "Computer History Museum 时间线 1974 年条目",
+          "url": "https://www.computerhistory.org/timeline/computers/",
+          "quote": "Plans for the Mark-8 cost $5 and the blank circuit boards were available for $50."
+        }
+      ],
+      "note": "“约 5 美元”是资料包，“约 50 美元一套”是空电路板，是两样东西，不是两种说法。"
+    },
+    {
+      "id": "F-511",
+      "claim": "六块板也可以单买：CPU 板 7.50、地址锁存板 10.50、输入多路器板 9.50、1K 内存板 8.45、LED 寄存器显示板 8.45、输出端口板 8.50 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "CPU Board 7.50 Address Latch Board 10.50 Input Multiplexer Board 9.50 1K Memory Board 8.45 LED Register Display Board 8.45 Output Ports Board 8 50"
+        }
+      ],
+      "note": "OCR 把最后的 $8.50 认成了 8 50。六块单买合计 52.90 美元。"
+    },
+    {
+      "id": "F-512",
+      "claim": "杂志上市时 Techniques 手里只有 100 套电路板现货，卖完后要等 6 到 8 周才有新板。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Techniques had 100 sets of boards in stock when this issue went on sale. When these boards are sold, there will be a 6 to 8 -week delay before additional boards become available."
+        }
+      ],
+      "note": "这是上架时的库存，不是总销量。总销量见 F-514，有争议。"
+    },
+    {
+      "id": "F-513",
+      "claim": "5 美元资料包的总销量：泰特斯回忆约 7500 本，Wikipedia 说两三千本。",
+      "topic": "mark8_hardware",
+      "status": "disputed",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer》问答部分（1999-04-05 定稿）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "It looks l ike Radio -Electronics sold about 7500 of the $5 booklets, which is far more that I would have remembered."
+        },
+        {
+          "title": "Hackaday 2023《Forget The Altair! Remember The Mark-8!》",
+          "url": "https://hackaday.com/2023/12/16/forget-the-altair-remember-the-mark-8/",
+          "quote": "[Jon Titus], the designer, estimates that 7,500 plans were sold and about 400 sets of PCBs."
+        },
+        {
+          "title": "Mark-8 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark-8",
+          "quote": "A couple of thousand booklets and some one hundred circuit board sets were eventually sold.[citation needed]"
+        }
+      ],
+      "note": "泰特斯的数字来自他查过的旧报税单上的版税收入（1999 年的回忆，原话是 It looks like），Wikipedia 的数字标着 citation needed。两者不一致，按约定记 disputed。"
+    },
+    {
+      "id": "F-514",
+      "claim": "六块一套的电路板总销量：泰特斯回忆约 400 套，Micro-8 用户组通讯说超过 2000 套，Wikipedia 说一百来套。",
+      "topic": "mark8_hardware",
+      "status": "disputed",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer》问答部分（1999-04-05 定稿）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "It looks l ike Radio -Electronics sold about 7500 of the $5 booklets, which is far more that I would have remembered. About 400 sets of boards were sold."
+        },
+        {
+          "title": "People's Computer Company 报 Vol.3 No.4（1975 年 3 月）第 4 页 micro-8 newsletter 专栏，CHM 档案扫描",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "qesponse to this article has been phenomenal. Over 2000 PC board sets have been sold."
+        },
+        {
+          "title": "Mark-8 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark-8",
+          "quote": "A couple of thousand booklets and some one hundred circuit board sets were eventually sold.[citation needed]"
+        }
+      ],
+      "note": "Micro-8 用户组通讯登在 1975 年 3 月的报纸上，是当时的说法；泰特斯的数字来自版税记录的回忆。两者相差五倍，没有能定案的出处。文字层把句首的 R 认成了 q。"
+    },
+    {
+      "id": "F-515",
+      "claim": "泰特斯说，5 美元的资料只管电路板部分，没有机箱和前面板的图纸，机箱要制作者自己解决。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer》问答部分（1999-04-05 定稿）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "The project was just for the boards. I thought that most people would build their own cases to suit their needs."
+        }
+      ],
+      "note": "杂志的零件表里列了 Metal case 和 red plastic filter，是告诉人要买什么，不给机箱图。"
+    },
+    {
+      "id": "F-516",
+      "claim": "Mark-8 的中央处理器是 Intel 8008。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The heart of the Mark -8 Minicomputer is an Intel 8008 microprocessor IC that con- tains all of the arithmetic registers, sub- routine registers and most of the control logic necessary to interface the micro- processor with semiconductor memories as well as input and output registers."
+        }
+      ]
+    },
+    {
+      "id": "F-517",
+      "claim": "1974 年 7 月，Intel 8008 可以直接向 Intel 公司购买，每片 120.00 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The microprocessor integrated circuit is available from Intel Corporation, 3065 Bowers Avenue, Santa Clara, CA 95051 at a cost of $120.00."
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "I wrote to Intel and asked for some sample devices because the 8008 chips sold for $125 each from distributors who carried the chips. (Not many distributor s carried them, because they didn't know what sort of market there was for them.)"
+        }
+      ],
+      "note": "泰特斯说的 125 美元是他 1973 年写信托 Intel 要样品时的经销商价，很少有经销商进货。"
+    },
+    {
+      "id": "F-518",
+      "claim": "Mark-8 的内存用 1101 型 RAM，每片 256 字乘 1 位，最少 8 片组成 256 字节。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 31 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The 1101 random access memory or RAM is organized as a 256 x l -bit memory, so eight of the 1 101 type memories are used to give us 256. eight -bit words. This is the minimum configuration necessary for the operation of the Mark -8."
+        }
+      ],
+      "note": "OCR 把 1-bit 认成 l -bit，把 1101 认成 1 101。零件表写作 1101、1101A 或 1101A1 memory circuits, 256 x 1。"
+    },
+    {
+      "id": "F-519",
+      "claim": "一块 Mark-8 内存板最多装 32 片 1101，共 1024 字节；最多接四块内存板，共 4K 字节。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 31 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Each memory module can hold 32 of the1 101 memories for a total of 1024 or 1K words of storage. Up to four Memory mod- ules may be used with the Mark -8, giving us a maximum 4K of storage space."
+        }
+      ],
+      "note": "杂志正文说 8008 能直接寻址 16K（原文被 OCR 成 16,424），所以 4K 是板子的限制，不是处理器的。"
+    },
+    {
+      "id": "F-520",
+      "claim": "Mark-8 的 1101 内存是易失性的，关掉电源内容就丢。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 31 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The 1101 type memories are volatile semiconductor memories and information stored in them will be altered or lost if the power is shut off. If you want to save a program, leave the power on."
+        }
+      ]
+    },
+    {
+      "id": "F-521",
+      "claim": "除了 8008 和内存，Mark-8 用的都是标准 TTL 集成电路；输入端的两个多路器是 Signetics 的 8263 和 8267。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Standard TTL type IC's are used throughout and commonly available 1101. 110IA and1 101 A I type memories are used for the cen- tral storage."
+        },
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表，输入多路器板",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "IC1, IC2 -8263 multiplexer (Signetics) IC3 -7400 IC4, IC5 -8267 multiplexer (Signetics) 106 -7402 IC7 -7442 decoder"
+        }
+      ]
+    },
+    {
+      "id": "F-522",
+      "claim": "Signetics 的输入多路器芯片不太好买，泰特斯猜测有的制作者改了输入口电路以避开它们。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "The Signetics chips used to multiplex the input data proved a bit difficult to find, so I suspect some people who built a Mark -8 modified the input ports so they could have more of them and so they wouldn' t use the Signetics chips."
+        }
+      ]
+    },
+    {
+      "id": "F-523",
+      "claim": "Mark-8 的 CPU 板用一块 4000.000 kHz（4 MHz）的晶体，零件表标价 3.95 美元，由 International Crystal 出售。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表，CPU 板",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "XTAL 1- 4000.000 -KHz crystal type EX ($3.95 from International Crystal, 10 N. Lee Street, Oklahoma City, OK)"
+        }
+      ],
+      "note": "晶体的频率不是加到 8008 上的时钟频率。时钟见 F-544。"
+    },
+    {
+      "id": "F-524",
+      "claim": "CPU 板上的集成电路是：8008 一片，7400 八片，7476 三片，7404 五片，7474 两片，74L04 三片，7410 两片，7420 一片，7442 一片。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表，CPU 板",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "IC1, IC,4, IC6, IC7, IC9, IC13, IC17, IC19- 7400 IC2, IC,3, IC14 -7476 Dual JK flip -flop IC5, IC11, IC16, IC20, IC21 -7404 IC8, IC12 -7474 dual D flip -flop IC22, IC23, IC25 -74L04 hex inverter, low power IC10, IC18 -7410 IC 15 -7420 IC24 -8008 Intel microprocessor IC26 -7442 decoder"
+        }
+      ],
+      "note": "其余各板的清单见笔记 4.1。"
+    },
+    {
+      "id": "F-525",
+      "claim": "控制面板的零件是：一个红色 LED，一组摇臂或钮子开关，S13 到 S17 五个自动弹回的瞬时开关，以及金属机箱和红色滤光片。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表，控制面板",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "CONTROL PANEL Dl -MV -5020 or equivalent red, visible LED R1 - 220 ohms S1 thru Si l -spdt switches, rocker or toggle S13 thru S17 -spdt momentary, spring return, rocker or toggle"
+        },
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表，控制面板",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Misc -Metal case, red plastic filter, line cord, hardware, hook -up wire, solder."
+        }
+      ],
+      "note": "普通开关的数目 OCR 作 S1 thru Si l，11 还是 12 分不清。Terry Ritter 回忆他买了 16 个开关（见 F-552 的引文）。"
+    },
+    {
+      "id": "F-526",
+      "claim": "Mark-8 需要 +5 伏 3 安和 -9 伏 1.5 安两路电源，杂志建议购买现成的，二手市场上有很多可用的。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 33 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The power supply requirements of the Mark -8 are +5 Vdc at 3 amps and -9 Vdc at 1.5 amps. Since regulation at these high cur- rent levels is critical we suggest that the power supply or supplies are purchased. There are many good power supplies on the surplus market that may be used with the Mark -8."
+        }
+      ]
+    },
+    {
+      "id": "F-527",
+      "claim": "泰特斯的样机用的是从 Precision Systems 买来的二手计算机电源，35.00 美元包邮。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The power supply used with the prototype was a surplus computer power supply available from Precision Systems, P.O. Box 6, Murray Hill, N.J. 07974, for $35.00 postpaid."
+        }
+      ],
+      "note": "扫描件是图像，没有文字层，引文是我按第 6 页右栏的印刷原文抄的。同页说这只电源 +5 V 8.5 A、+12 V 2.5 A、-12 V 2 A，-12 V 一路可以调到 -9 V。"
+    },
+    {
+      "id": "F-528",
+      "claim": "也可以用 Wortek 的 PRS-1 和 PRS-3 两个电源代替，每个 25.00 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 33 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "A substi- tute, available from Wortek, 5971 Reseda Blvd., Tarzana, Calif. 91356 will work as well. Order part numbers PRS -1 and PRS -3, each $25.00"
+        }
+      ]
+    },
+    {
+      "id": "F-529",
+      "claim": "泰特斯回忆，1974 年爱好者装出一台 Mark-8 的花费大约是 350 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999），Early Reactions 一节",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "Here comes one that they can build for about $350."
+        }
+      ],
+      "note": "设计者本人的估计。另一位制作者 1975 年的账单是 278 美元（F-530）。两个数出自不同的人、不同的机器，不是对同一个量的矛盾说法。台词里报“三百多美元”最稳。"
+    },
+    {
+      "id": "F-530",
+      "claim": "1975 年 3 月一位读者给《People's Computer Company》的信里列出，带 1K 内存的 Mark-8 花了他 278.00 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "People's Computer Company 报 Vol.3 No.4（1975 年 3 月）第 8 页读者来信，CHM 档案扫描",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "Total Cost TV Typewriter 133.00 ASCII Keyboard 39.00 UART 35.00 Mark-8 with 1K words 278.00 Cassette tape recorder free Television display free $485.00"
+        }
+      ],
+      "note": "引文按第 8 页左下的印刷原文抄录，各项目在原件里各占一行。文字层的 OCR 很差，278.00 被认成 27&00。合计对得上：133 + 39 + 35 + 278 = 485。写信人是加州 Lemoore 的 Gary T. Post，他的电视机和录音机标的是 free。"
+    },
+    {
+      "id": "F-531",
+      "claim": "到 1975 年春，加州 Sunnyvale 的一家邮购商已按 145 美元出售 Mark-8 的整套芯片：8008、全部电阻和电容、全部 74 系列集成电路和 8 片 2102 内存（1K）。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "People's Computer Company 报 Vol.3 No.4（1975 年 3 月）第 8 页读者来信，CHM 档案扫描",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "The Maxi-kit with 1K memory (1-8008, all resistors, all .1 disc capacitors, and all 7400's, plus 8-2102's) for $145 is sold by"
+        }
+      ],
+      "note": "这是 1975 年的情况，内存是 2102 而不是 1101。引文按第 8 页右栏的印刷原文抄录，止于公司名之前，因为公司名的小字我看图读不准。文字层的 OCR 很差。"
+    },
+    {
+      "id": "F-532",
+      "claim": "1975 年 2 月号《Radio-Electronics》第 98 页 Bill Godbout Electronics 的广告里，8008 卖 50.00 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "People's Computer Company 报 Vol.3 No.4（1975 年 3 月）第 8 页读者来信，CHM 档案扫描",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "Bill Godbout Electronics, Box 2673, Oakland Airport, Ca. 94614, Advertising, in Feb. '75 issue, page 98 lists 8008's for $50.00"
+        }
+      ],
+      "note": "出自读者来信的转述，我没有打开 1975 年 2 月号核对广告本身。引文按第 8 页右栏的印刷原文抄录。"
+    },
+    {
+      "id": "F-533",
+      "claim": "同一期杂志上，Southwest Technical Products 的广告卖一种 48 键、带 ASCII 编码器的键盘套件 KDB-1，39.95 美元包邮。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 74 页广告",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "KDB -1 Kit $39.95 ppd S WT Southwest Technical Products Corporation DEPT. RE 219 W. Rhapsody San Antonio, Texas 78216"
+        },
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 74 页广告",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "* 48 Keys * ASC -II Encoder * For: Computers Terminals TV Typewriters Calculators RTTY Displays CATV and more"
+        }
+      ],
+      "note": "广告说这种键盘适用于 Radio-Electronics 的 TV Typewriter 和电传式显示器，需要 +5 伏 100 毫安。"
+    },
+    {
+      "id": "F-534",
+      "claim": "Mark-8 由六个模块组成：CPU、内存地址与手工控制、输入多路器、内存、输出、读出。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The basic Minicomputer consists of six modules: I. Main CPU module. 2. Memory Address /Manual Control module. 3. Input Multiplexer module. 4. Memory module. 5. Output module. 6. Readout module."
+        }
+      ],
+      "note": "各模块管什么见笔记 5.1。"
+    },
+    {
+      "id": "F-535",
+      "claim": "六块电路板都是双面板，孔没有金属化，元件和线的两面都要焊。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页图注",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "PRINTED -CIRCUIT BOARD ASSEMBLY is a stack of six 2 -sided boards. Molex connectors and cables are used to interconnect the boards and to connect the boards to the front -panel controls."
+        },
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Construction 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The printed circuits are double sided, but the holes have not been plated through to keep the cost down. It will be necessary to be sure that both sides of the components are soldered to the board."
+        }
+      ],
+      "note": "扫描件是图像，引文按第 6 页左栏的印刷原文抄录。"
+    },
+    {
+      "id": "F-536",
+      "claim": "六块板之间不用专门的接插件，而是用最多 41 根线沿着板的底部穿连起来。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "All six circuit boards are connected by a series of up to 41 wires which are laced through the bottoms of the boards. All but a few are parallel connections."
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999），Plans For Improvement 一节",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "The original boards got connected by wires threaded from board to board along one edge. Soldering in the boards made it difficult to make modifications."
+        }
+      ],
+      "note": "资料包的理由：这样能把板子像扇子一样打开来测试，也省掉昂贵和专用的接插件。"
+    },
+    {
+      "id": "F-537",
+      "claim": "基本配置有两个 8 位输入口和四个 8 位输出口。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Two 8 -hit input ports are provided for get- ting data into the computer and four 8 -bit output ports are provided to output data to external devices."
+        }
+      ],
+      "note": "OCR 把第一个 8-bit 认成了 8-hit。杂志第 31 页说可以再加一块输出板，多用三个锁存器。"
+    },
+    {
+      "id": "F-538",
+      "claim": "前面板上有 32 个 LED，分四组各 8 个，显示 HI 地址、LO 地址、内存数据和输出端口 0。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 33 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The LED Register Display module pro- vides you with a visual indication of the con- tents of the HI and LO address latches and the memory data in the selected memory lo- cation indicated by that address. Output port 0 is also located on the Readout module and it may be used in programming to give a visual output of a byte of data. Each of the output registers is represented by eight LED indicators, 1 = ON, 0 = OFF."
+        },
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，My Mark-8 Computer 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "the top bank of 8 LED's held the high-order 6 bits of the address (H), and the next bank was the lower 8 bits of the address (L). The next lower bank was the 8-bit memory data at the above address (M), and the bottom bank was just a visible output port."
+        }
+      ],
+      "note": "零件表：D1 thru D32 - MV-50, MV-5020 or equivalent Red, visible LED's，各串 220 欧电阻。"
+    },
+    {
+      "id": "F-539",
+      "claim": "前面板上有 8 个开关组成开关寄存器（Switch Register），是手工往计算机里送数据的办法。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Controls 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "Since we are working with an 8-bit computer, eight switches are provided on the Interrupt Instruction Port. This is called the Switch Register or SR and it is one way to get data into the computer under manual control."
+        }
+      ],
+      "note": "扫描件是图像，引文按第 6 页右栏的印刷原文抄录。"
+    },
+    {
+      "id": "F-540",
+      "claim": "前面板上有一个 INTERRUPT/JAM 开关，拨到 JAM 时把开关寄存器的数据压到 I/O 总线上；开动计算机之前必须拨回 INTERRUPT 位。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Controls 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "This Jam mode is useful only when the computer is not operating, but before we start the computer the INTERRUPT/JAM control switch must be in the normal INTERRUPT position."
+        }
+      ],
+      "note": "同页：When the Jam is at ground, this forces the SL0 signal to also go to ground. When this happens, the 8267 multiplexers are held in the state which allows the data present at the Interrupt Instruction Port to be placed on the I/O bus。"
+    },
+    {
+      "id": "F-541",
+      "claim": "前面板上的 RUN/SINGLE STEP 开关决定计算机是全速运行还是一步一步走；全速是每秒 50,000 步。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Controls 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The Mark-8 has a RUN/SINGLE STEP switch which allows us to either run the program at the normal computer speed of 50,000 steps per second, or a step at a time."
+        }
+      ],
+      "note": "单步模式下每按一次 SINGLE STEP 开关走一个完整的计算机周期。"
+    },
+    {
+      "id": "F-542",
+      "claim": "往内存里装数据靠四个瞬时开关 LOAD ADDRESS-HI、LOAD ADDRESS-LO、DEPOSIT 和 EXAMINE；用它们时 INTERRUPT/JAM 必须在 JAM 位，RUN/SINGLE STEP 必须在 SINGLE STEP 位。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 7 页，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "When using any one of these next four controls, the INTERRUPT/JAM switch must be in the JAM position and the RUN/SINGLE STEP switch must be in the SINGLE STEP position."
+        },
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 7 页，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The LOAD ADDRESS-HI or LAH switch allows us to load the HI address latch with the number currently set on the switches in the switch register."
+        }
+      ],
+      "note": "同页：按一下 DEPOSIT 后地址自动加一（The memory address is automatically incremented when we actuate the DEPOSIT switch）；操作台上没有 START 按钮，启动办法见 F-543。"
+    },
+    {
+      "id": "F-543",
+      "claim": "Mark-8 没有 START 按钮。启动程序的办法是：在开关寄存器上拨出 104（无条件跳转），按 INTERRUPT，再按 SINGLE STEP，然后分两次送入起始地址的低字节和高字节，最后切到 RUN。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 7 页右栏，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "we return to the INTERRUPT mode and we enter 104 on the switches in the switch register. We then depress the INTERRUPT switch and then the SINGLE STEP switch. We then enter the low address of the start of the program on the switches and actuate SINGLE STEP, followed by the high address and the actuation of SINGLE STEP. We have now entered a multiple byte instruction. If we now switch to the RUN mode, the program will run."
+        }
+      ],
+      "note": "104 是八进制的无条件跳转指令。同页原话：You may have wondered, since there is no START pushbutton on the operators console。停机的办法是开关寄存器拨 377 后按 INTERRUPT。"
+    },
+    {
+      "id": "F-544",
+      "claim": "Mark-8 用晶体振荡器产生两相时钟，不需要调整。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The computer is controlled by a 2-phase clock supplied by a crystal oscillator which controls the pulse widths and frequency."
+        },
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页 Check-out and start-up 第 3 步，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "Since the Mark-8 uses a crystal clock, no clock adjustments are necessary."
+        }
+      ],
+      "note": "CPU 时钟频率的赫兹数我没有直接出处。由 20 µs 一个机器周期推出两相时钟各 500 kHz 是我的推算，不在本条里；请用 Intel 手册核实。泰特斯说 Intel 原电路用的是四个单稳态，他改成晶体振荡器（回忆录：I used a crystal oscillator）。"
+    },
+    {
+      "id": "F-545",
+      "claim": "Mark-8 执行指令的每个字节要 20 微秒，一条基本指令 20 到 60 微秒。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The computer takes 20 ps to execute each byte of these instructions, so the time to execute any of the basic instructions may vary from 20 to Ell ps. The time that the computer takes to execute one byte of the instruction is called the computer's cycle time."
+        }
+      ],
+      "note": "OCR 把 µs 认成 ps，把 60 认成 Ell；资料包扫描件第 2 页的图像是 20 µs 到 60 µs。杂志接着说多数小型机的周期比 Mark-8 快十倍左右。"
+    },
+    {
+      "id": "F-546",
+      "claim": "资料包嘱咐用低瓦数的烙铁，把元件两面的引脚都焊到板上；没有元件的孔要穿一小段线，两面焊通。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Construction 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "Short pieces of wire are inserted into these holes and soldered on both sides of the board to give a continuous current path. Use a low-wattage soldering iron and be sure that pins and components are soldered to both sides of the board."
+        }
+      ]
+    },
+    {
+      "id": "F-547",
+      "claim": "资料包要求给 8008 用 Molex 型 IC 插座，而且在说明叫你插上之前先别把 8008 插进电路。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Construction 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "It is best to use Molex-type IC connectors for the 8008 microprocessor integrated circuit since some tests will be performed before it is placed in its circuit. Do not put the circuit in its socket before the instructions tell you to do so."
+        }
+      ]
+    },
+    {
+      "id": "F-548",
+      "claim": "通电检查时先不插 8008：插座各脚对地应在 0 到 +5 伏之间，只有 1 脚是 -9 伏；别的脚也是 -9 伏就说明有焊桥。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页 Check-out and start-up 第 3 步，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "Voltages should read between ground and +5 volts. Only one pin, pin 1, should be at -9 volts. If others are at -9 volts, check for solder bridges. Turn the power OFF and insert the 8008 IC."
+        }
+      ]
+    },
+    {
+      "id": "F-549",
+      "claim": "插上 8008 再通电，面板上的 5 伏和 9 伏指示灯应该亮；不亮说明接线接触不良或短路。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页 Check-out and start-up 第 4 步，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The 5-volt and 9-volt LED indicators should light. If they do not this could indicate either a poor connection or a short in the wiring."
+        }
+      ],
+      "note": "零件表的控制面板部分只列了一个 LED，和这里的两个指示灯对不上，是面板上两个还是电源上两个没查清。"
+    },
+    {
+      "id": "F-550",
+      "claim": "资料包的第一段测试程序只有三个字节（104 000 000），用来检验微处理器能不能工作，跑完后跳回 0 号单元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页右栏，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "Load LO = 000 Load HI = 000 Deposit = 104 Deposit = 000 Deposit = 000 This short program is used to test the operation of the microprocessor."
+        },
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页右栏，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "If the program does not run turn off the power and check the connections to the CPU module and be sure that all components and wires are soldered through the board on both sides."
+        }
+      ],
+      "note": "引文里的装入步骤在原件里各占一行。同页原话：Now as you actuate the SINGLE STEP switch, the program should run through and then jump back to the start at location 00 000。"
+    },
+    {
+      "id": "F-551",
+      "claim": "资料包的第二段测试程序把一个寄存器不断加一，送到输出端口 0，LED 看起来像二进制计数器。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页右栏，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The next program will test the computer in a more dynamic mode. It will increment the contents of a register and will then display it on the LED output for output port 0."
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer》问答部分（1999-04-05 定稿）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "Then I recall running a simple test that incremented a register in the 8008 and put out the binary bit pattern to an output port."
+        }
+      ],
+      "note": "清单在扫描件第 9 页，标题 REGISTER INCREMENT TEST PROGRAM，共 19 个字节，全在 0 页。同页原话：The computer should now be counting or incrementing the output port 0, making it look like a binary counter。与 docs/brief.md 第 3 节说的泰特斯第一个程序一致。"
+    },
+    {
+      "id": "F-552",
+      "claim": "1974 年装过一台的 Terry Ritter 回忆：Mark-8 不是套件，能买到的只有图纸和一套电路板，TTL 芯片、电容、32 片 1101 内存、16 个开关、32 个 LED 都要自己买齐，然后才能往板上焊元件、连线。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，The Way It Was 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "The Mark-8 was not a kit. One could get schematics and a set of circuit boards. Then I had to order the right TTL digital logic chips, many disc capacitors, 32 \"1101\" 256-bit memory chips (a full 1K bytes!), 16 switches, 32 light-emitting diodes (LED's), and so on. Only then could I solder parts to the boards, and wire things up."
+        }
+      ],
+      "note": "Ritter 1974 年秋是得克萨斯大学奥斯汀分校工程系三年级学生，自己装的是 1K 内存。"
+    },
+    {
+      "id": "F-553",
+      "claim": "Ritter 的机器第一次通电时不能工作，他排查出多处错误，多数是 IC 引脚之间搭接短路，又换了几件坏元件，到 1974 年 10 月才正常。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，The Way It Was 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "When first built and powered, naturally the computer did not work. I had to trace down various errors (often, shorted connections between IC pins), and replace a few bad parts. But by October 1974 the computer _did_ work."
+        }
+      ],
+      "note": "网页渲染时 did 是斜体，webReader 会显示成 _did_。"
+    },
+    {
+      "id": "F-554",
+      "claim": "Ritter 的 Mark-8 板子没有金属化孔，IC 引脚要靠焊锡把两面连通，所以他除了 8008 之外不用插座。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，The Way It Was 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "The original double-sided PC-boards did not have plated through holes, and often expected the IC or socket pins to connect between runs on the top and bottom. Using sockets would have been tricky, because they had to be soldered both on the top and the bottom of the board, and then the top joint could not be inspected easily. So I did not use sockets, except for the 8008 itself."
+        }
+      ],
+      "note": "因此换一颗坏芯片要先把引脚剪掉，再逐个焊开、通孔（同页：To remove an old chip I would chop off the pins with diagonal cutters, then unsolder each pin and clear each hole, one at a time）。"
+    },
+    {
+      "id": "F-555",
+      "claim": "Ritter 自己做了 +5 伏和 -9 伏两台线性电源，用 723 稳压芯片，发热很大；键盘和电传的接口也是他自己做的。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，Computer and Power Supplies 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "To the right we see the two power supplies, one each for +5 volts and -9 volts. These were linear supplies based on 723 regulator chips, and they got hot."
+        },
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，The Way It Was 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "Of course I also had to design and build the power supplies and interface a keyboard and, very soon, a teletype."
+        }
+      ]
+    },
+    {
+      "id": "F-556",
+      "claim": "Ritter 的面板开关触点脏，出了很多问题。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，Computer and Power Supplies 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "I had a lot of switch dirty contact problems."
+        }
+      ],
+      "note": "他的开关是装在剪下的芯片包装条上的塑料拨动开关。"
+    },
+    {
+      "id": "F-557",
+      "claim": "Ritter 的 Mark-8 没有机箱，也没有框架；板与板之间不用底板，直接用镀锡总线焊连。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，My Mark-8 Computer 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "Note the lack of a case, or even a frame to hold the cards."
+        },
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，My Mark-8 Computer 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "Instead of using a backplane, I just wired the boards together with tinned bus wire."
+        }
+      ]
+    },
+    {
+      "id": "F-558",
+      "claim": "Mark-8 的板子和连线是焊出来的，不是绕接：零件表每块板的杂项都是 24 号线和焊锡。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Misc -PC board, No. 24 wire, solder"
+        },
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，The Way It Was 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "Later I did use Molex socket-pins on an add-in 2102 memory board, which gave me a full 4K of main memory!"
+        }
+      ],
+      "note": "Ritter 只在后来加的 2102 内存板上用了绕接插座引脚，Mark-8 的六块主板是焊的。原刊和资料包都没有提绕接。"
+    },
+    {
+      "id": "F-559",
+      "claim": "泰特斯的样机是用 Veroboard 点对点焊出来的；第一次插上电源就能工作，只出过一根 IC 引脚弯了碰到邻脚造成短路的问题。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999），Prototype 一节",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "My prototype of the entire computer was wired point to point using Veroboard."
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999），Prototype 一节",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "I did have one bent pin on an IC that causes a problem, but I quickly found the pin, which was rubbing against an adjacent pin and causing a short."
+        }
+      ],
+      "note": "这是泰特斯 1973 年的样机，不是别人照资料包装的机器。同节原话：I plugged in the power supply and the computer worked the first time。"
+    },
+    {
+      "id": "F-560",
+      "claim": "泰特斯 2023 年说，资料包的电路图里有错，责任在他校对时漏掉了几处连线。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Hackaday 2023《Forget The Altair! Remember The Mark-8!》评论区泰特斯本人的留言（2023-12-16）",
+          "url": "https://hackaday.com/2023/12/16/forget-the-altair-remember-the-mark-8/",
+          "quote": "I apologize for any errors in the schematic diagrams in the Radio-Electronics booklet. It was my job to proofread them and obviously I must have missed a few connections."
+        }
+      ],
+      "note": "泰特斯 1999 年又说过他从没收到过 Mark-8 跑不起来的投诉（回忆录：I never received one complaint that the Mark-8 wouldn't run）。哪张图错在哪没查到。"
+    }
+  ]
+}

@@ -1,0 +1,1118 @@
+{
+  "schemaVersion": 1,
+  "facts": [
+    {
+      "id": "F-301",
+      "claim": "Intel 8008 的指令集共有 48 条指令。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The instruction set of the 8008 consists of 48 instructions including data manipulation, binary arithmetic, and jump to subroutine. [手册第 3 页 / PDF 第 6 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-302",
+      "claim": "8008 的指令编码为 1、2 或 3 个字节：立即数指令 2 字节，跳转指令 3 字节。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Most instructions are coded in one byte (8 bits); data immediate instructions use two bytes; jump instructions utilizing three bytes. [手册第 3 页 / PDF 第 6 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-303",
+      "claim": "8008 的指令需要 1、2 或 3 个机器周期；第一个周期总是取指周期 PCI，其后的周期是读内存 PCR、写内存 PCW 或输入输出 PCC。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "As previously noted, instructions for the 8008 require one, two, or three machine cycles for complete execution. The first cycle is always an instruction fetch cycle (PCI). The second and third cycles are for data reading (PCR), data writing (PCW), or I/O operations (PCC). [手册第 5 页 / PDF 第 8 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-304",
+      "claim": "一个完整的 8008 机器周期有 5 个状态 T1 到 T5：T1、T2 送地址，T3 取指令或数据，T4、T5 执行。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Typically, a machine cycle consists of five states, two states in which an address is sent to memory (T1 and T2), one for the instruction or data fetch (T3), and two states for the execution of the instruction (T4 and T5). [手册第 4 页 / PDF 第 7 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-305",
+      "claim": "8008 的每个状态占 2 个时钟周期；SYNC 信号是 φ2 的二分频。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The 8008 is driven by two non-overlapping clocks. Two clock periods are required for each state of the processor. A SYNC signal (divide by two of φ2) is sent out by the 8008. [手册第 47 页 / PDF 第 50 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-306",
+      "claim": "8008 在 500 kHz 时钟下，不访问内存的指令执行时间为 20 微秒；8008-1（800 kHz）的一个指令周期为 12.5 微秒。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Presently operating with a 500 kHz clock, the CPU executes non-memory referencing instructions in 20 microseconds. [手册第 3 页 / PDF 第 6 页]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Instruction Cycle Time — 12.5 μs with 8008-1 or 20 μs with 8008 [数据表首页 / PDF 第 3 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-307",
+      "claim": "多周期指令在不需要时省去 T4、T5 两个执行状态，所以各指令的状态数不同（3 到 11 个）。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Most instructions for the 8008 are multi-cycle and do not require the two execution states, T4 and T5. As a result, these states are omitted when they are not needed and the 8008 operates asynchronously with respect to the cycle length. [手册第 5 页 / PDF 第 8 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-308",
+      "claim": "8008 的寄存器编码是 A=000、B=001、C=010、D=011、E=100、H=101、L=110；存储单元 M 由 H、L 两个寄存器的内容寻址。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "These registers, ri, are designated A(accumulator—000), B(001), C(010), D(011), E(100), H(101), L(110). […] Memory registers are addressed by the contents of registers H & L. [手册第 9 页注释 1、2 / PDF 第 12 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-309",
+      "claim": "寄存器间传送指令 Lr1r2 的操作码是 11DDDSSS，1 字节，1 个机器周期（PCI），最少 5 个状态，不影响任何标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Lr1r2 (one cycle – PCI) 11 DDD SSS (r1)←(r2) Load register r1 with the content of r2. [手册第 42 页 / PDF 第 45 页]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The load instructions do not affect the flag flip-flops. [手册第 8 页 / PDF 第 11 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-310",
+      "claim": "从内存取数到寄存器的指令 LrM 的操作码是 11DDD111，1 字节，2 个机器周期（PCI/PCR），最少 8 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "LrM (two cycles – PCI/PCR) 11 DDD 111 (r)←(M) Load register r with the content of the memory location addressed by the contents of registers H and L. [手册第 42 页 / PDF 第 45 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-311",
+      "claim": "把寄存器内容存入内存的指令 LMr 的操作码是 11111SSS，1 字节，2 个机器周期（PCI/PCW），最少 7 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "LMr (two cycles – PCI/PCW) 11 111 SSS (M)←(r) Load the memory location addressed by the contents of registers H and L with the content of register r. [手册第 42 页 / PDF 第 45 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-312",
+      "claim": "立即数送寄存器的指令 LrI 的操作码是 00DDD110，后跟 1 个数据字节，共 2 字节，2 个机器周期（PCI/PCR），最少 8 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "LrI (two cycles – PCI/PCR) 00 DDD 110 <B2> (r)←<B2> Load byte two of the instruction into register r. [手册第 42 页 / PDF 第 45 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-313",
+      "claim": "立即数送内存的指令 LMI 的操作码是 00111110，后跟 1 个数据字节，共 2 字节，3 个机器周期（PCI/PCR/PCW），最少 9 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "LMI (three cycles – PCI/PCR/PCW) 00 111 110 <B2> (M)←<B2> [手册第 42 页 / PDF 第 45 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-314",
+      "claim": "寄存器加 1 指令 INr 的操作码是 00DDD000，1 字节，1 个机器周期，5 个状态；影响除进位外的全部标志；DDD 不能是 000（那是 HALT）也不能是 111（内存不能加 1）。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "INr (one cycle – PCI) 00 DDD 000 (r)←(r)+1. The content of register r is incremented by one. All of the condition flip-flops except carry are affected by the result. Note that DDD≠000 (HALT instr.) and DDD≠111 (content of memory may not be incremented). [手册第 43 页 / PDF 第 46 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-315",
+      "claim": "寄存器减 1 指令 DCr 的操作码是 00DDD001，1 字节，1 个机器周期，5 个状态；影响除进位外的全部标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "DCr (one cycle – PCI) 00 DDD 001 (r)←(r)−1. The content of register r is decremented by one. All of the condition flip-flops except carry are affected by the result. [手册第 43 页 / PDF 第 46 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-316",
+      "claim": "对寄存器的 8 种算术逻辑指令 ADr、ACr、SUr、SBr、NDr、XRr、ORr、CPr 的操作码是 10pppSSS（ppp 依次为 000、001、…、111），1 字节，1 个机器周期，5 个状态；算术逻辑指令影响全部四个标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "ALU INDEX REGISTER INSTRUCTIONS – One Byte (one cycle – PCI) […] ADr 10 000 SSS (A)←(A)+(r) Add the content of register r to the content of register A [手册第 43 页 / PDF 第 46 页]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The result of the ALU instructions affect all of the flag flip-flops. [手册第 8 页 / PDF 第 11 页]"
+        }
+      ],
+      "note": "ppp 与运算的对应：000 ADD、001 ADD with carry、010 SUBTRACT、011 SUBTRACT with borrow、100 Logical AND、101 Exclusive OR、110 Inclusive OR、111 COMPARE。"
+    },
+    {
+      "id": "F-317",
+      "claim": "对内存的 8 种算术逻辑指令 ADM、ACM、SUM、SBM、NDM、XRM、ORM、CPM 的操作码是 10ppp111，1 字节，2 个机器周期（PCI/PCR），最少 8 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "ALU OPERATIONS WITH MEMORY – One Byte (two cycles – PCI/PCR) […] ADM 10 000 111 (A)←(A)+(M) ADD [手册第 44 页 / PDF 第 47 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-318",
+      "claim": "8 种立即数算术逻辑指令 ADI、ACI、SUI、SBI、NDI、XRI、ORI、CPI 的操作码是 00ppp100，后跟 1 个数据字节，共 2 字节，2 个机器周期（PCI/PCR），最少 8 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "ALU IMMEDIATE INSTRUCTIONS – Two Bytes (two cycles – PCI/PCR) […] ADI 00 000 100 <B2> (A)←(A)+<B2> ADD [手册第 44 页 / PDF 第 47 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-319",
+      "claim": "逻辑运算（AND、XOR、OR）只影响符号、零、奇偶三个标志，并把进位清 0；比较指令 CMP、CPI 影响全部四个标志且不改变累加器。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "ANA, XRA, ORA : Sign, zero, parity. Carry is zeroed. […] CMP: Carry, sign, zero, parity. Zero set if ( A) = ( REGM ) Carry reset if ( A) < (REGM) Carry set if ( A ) ≥ (REGM) [Appendix A-3；同页表格：The content of the accumulator is unchanged.]"
+        }
+      ]
+    },
+    {
+      "id": "F-320",
+      "claim": "四条循环移位指令的操作码是 RLC=00000010、RRC=00001010、RAL=00010010、RAR=00011010，各 1 字节，1 个机器周期，5 个状态，只影响进位标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "ROTATE INSTRUCTIONS – One Byte (one cycle – PCI) The accumulator content (register A) may be rotated either right or left, around the carry bit or through the carry bit. Only the carry flip-flop is affected by these instructions; the other flags are unchanged. RLC 00 000 010 […] RRC 00 001 010 […] RAL 00 010 010 […] RAR 00 011 010 [手册第 45 页 / PDF 第 48 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-321",
+      "claim": "无条件跳转 JMP 的操作码是 01XXX100，3 字节（后两个字节是目标地址），3 个机器周期（PCI/PCR/PCR），最少 11 个状态，不影响标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "JUMP INSTRUCTIONS – Three Bytes (three cycles – PCI/PCR/PCR) […] JMP (Jump Unconditionally) 01 XXX 100 <B2> <B3> (P)←<B2><B3> Jump unconditionally to the instruction located in memory location addressed by byte two and byte three. [手册第 45 页 / PDF 第 48 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-322",
+      "claim": "条件跳转 JFc（条件为假跳转）的操作码是 010C4C3000，JTc（条件为真跳转）是 011C4C3000，各 3 字节；条件不满足时 9 个状态，跳转时 11 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "JFc (Jump if Condition False) 01 0C4C3 000 […] JTc (Jump if Condition True) 01 1C4C3 000 […] If (c) = 1, (P)←<B2><B3>; otherwise, (P) = (P)+3. [手册第 45 页 / PDF 第 48 页；状态数见第 9 页表格 (9 or 11)]"
+        }
+      ]
+    },
+    {
+      "id": "F-323",
+      "claim": "子程序调用 CAL 的操作码是 01XXX110，3 字节，11 个状态；条件调用 CFc、CTc 的操作码是 010C4C3010、011C4C3010，条件不满足 9 个状态，调用时 11 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "CAL (Call subroutine Unconditionally) 01 XXX 110 <B2> <B3> (Stack)←(P), (P)←<B2><B3>. Shift the content of P to the pushdown stack. Jump unconditionally to the instruction located in memory location addressed by byte three. [手册第 45 页 / PDF 第 48 页]"
+        }
+      ],
+      "note": "原文末句为 \"byte three\"，对照同页 JMP 条目应为字节二和字节三（即 <B2><B3>）；CAL 与条件调用 CFc、CTc 在手册第 9 页表格里的状态数都是 (9 or 11) 或 (11)。"
+    },
+    {
+      "id": "F-324",
+      "claim": "返回指令 RET 的操作码是 00XXX111，1 字节，1 个机器周期，5 个状态；条件返回 RFc、RTc 的操作码是 000C4C3011、001C4C3011，条件不满足 3 个状态，返回时 5 个状态。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "RETURN INSTRUCTIONS – One Byte (one cycle – PCI) […] RET 00 XXX 111 (P)←(Stack). Return to the instruction in the memory location addressed by the last value shifted into the pushdown stack. […] RFc (Return Condition False) 00 0C4C3 011 […] RTc (Return Condition True) 00 1C4C3 011 [手册第 46 页 / PDF 第 49 页；状态数见第 9 页表格 (5)、(3 or 5)]"
+        }
+      ]
+    },
+    {
+      "id": "F-325",
+      "claim": "重新启动指令 RST 的操作码是 00AAA101，1 字节，1 个机器周期，5 个状态；它把返回地址压栈并跳到地址 0000000AAA000，即第 0 页的 8 个位置（0、8、16…56），只能覆盖内存最低的 64 个字。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "RST 00 AAA 101 (Stack)←(P); (P)←(000000 00AAA000) Shift the contents of P to the pushdown stack. The content, AAA, of the instruction register is shifted into bits 3 through 5 of the P-counter. All other bits of the P-counter are set to zero. As a one-word \"call\", eight eight-byte subroutines may be accessed, the lower 64 words of memory. [手册第 46 页 / PDF 第 49 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-326",
+      "claim": "输入指令 INP 的操作码是 0100MMM1，1 字节，可寻址 8 个输入设备（0 到 7），2 个机器周期（PCI/PCC），8 个状态，不影响标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Eight input devices may be referenced by the input instruction […] INP 01 00M MM1 (two cycles – PCI/PCC) (A)←(input data lines). [手册第 46 页 / PDF 第 49 页；状态数 (8) 见第 9 页表格]"
+        }
+      ]
+    },
+    {
+      "id": "F-327",
+      "claim": "输出指令 OUT 的操作码是 01RRMMM1（RR 不为 00），1 字节，可寻址 24 个输出设备，2 个机器周期（PCI/PCC），6 个状态，不影响标志。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Twenty-four output devices may be referenced by the output instruction […] OUT 01 RRM MM1 (Output data lines)←(A). […] RRMMM denotes output device number (RR ≠ 00). [手册第 46 页 / PDF 第 49 页；状态数 (6) 见第 9 页表格]"
+        }
+      ]
+    },
+    {
+      "id": "F-328",
+      "claim": "停机指令 HLT 的操作码是 0000000X（X 为任意位）或 11111111，1 字节，1 个机器周期（PCI），4 个状态，CPU 进入 STOPPED 状态直到被中断。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "HLT INSTRUCTION – One Byte (one cycle – PCI) HLT 00 000 00X or 11 111 111 [手册第 46 页 / PDF 第 49 页]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "00 000 00X Enter the STOPPED state and remain there until interrupted. [(4) 见手册第 9 页表格]"
+        }
+      ]
+    },
+    {
+      "id": "F-329",
+      "claim": "条件码 C4C3 的编码是：00 进位（溢出或下溢）、01 零（结果为零）、10 符号（结果的最高位为 1）、11 奇偶（1 的个数为偶数）。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Flag flip-flops are defined by C4C3: carry (00-overflow or underflow), zero (01-result is zero), sign (10-MSB of result is \"1\"), parity (11-parity is even). [手册第 9 页注释 5 / PDF 第 12 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-330",
+      "claim": "Intel 1973 年 11 月的汇编语言手册按机器周期计执行时间：寄存器类指令 1 个周期，立即数和访存指令 2 个周期，全部跳转和调用指令 3 个周期；INTELLEC 8 的一个机器周期是 12.5 微秒。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "The number of machine cycles needed to complete each INTELLEC 8 instruction is given in this appendix. The time required to complete on INTELLEC 8 machine cycle is 12.5 microseconds. [Appendix C-1]"
+        },
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "All CALL instructions 3 […] All JUMP instructions 3 […] ADD 1 2 cycles if memory is referenced [Appendix C-1]"
+        }
+      ],
+      "note": "口径差异：这份手册按\"机器周期\"计，且把 OUT、IN 都记作 2 个周期；1972 年 11 月的用户手册按\"状态\"计（OUT 6 态、IN 8 态、MOV M,r 7 态），并说明 T4、T5 可省略。两份都是 Intel 的手册，状态数更细，模拟器若按时间计应以状态数为准。"
+    },
+    {
+      "id": "F-331",
+      "claim": "Intel 1973 年 11 月的手册在附录 B 列出 256 个操作码字节各自的指令（八进制和十六进制），例如 00 为 HLT、02 为 RLC、04 为 ADI、05 为 RST、06 为 MVI A、07 为 RET、08 为 INR B、09 为 DCR B。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "this appendix provides the assembly language instruction represented by each of the 256 possible instruction code bytes. [Appendix B-1]"
+        },
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "0 000 00 HLT […] 2 002 02 RLC […] 4 004 04 ADI EXP […] 5 005 05 RST EXP […] 6 006 06 MVI A, EXP […] 7 007 07 RET […] 8 010 08 INR B […] 9 011 09 DCRB [Appendix B-2]"
+        }
+      ]
+    },
+    {
+      "id": "F-332",
+      "claim": "1973 年 11 月手册用的助记符是 MOV、MVI、INR、DCR、ADD、ADC、SUB、SBB、ANA、XRA、ORA、CMP、RLC、RRC、RAL、RAR、ADI 等；1972 年 11 月手册用的是 Lr1r2、LrM、LMr、LrI、LMI、INr、DCr、ADr 这类功能记号。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "A.I SINGLE REGISTER INSTRUCTIONS […] INR (REGM) - ( REGM) +1 Increment register REGM DCR (REGM) - ( REGM) -1 Decrement register REGM [Appendix A-2]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Index Register Instructions The load instructions do not affect the flag flip-flops. The increment and decrement instructions affect all flip-flops except the carry. [手册第 8 页 / PDF 第 11 页，表中行为 Lr1r2、LrM、LMr、LrI、LMI、INr、DCr]"
+        }
+      ]
+    },
+    {
+      "id": "F-333",
+      "claim": "8008 内部有一个 8 位累加器 A 和六个 8 位寄存器 B、C、D、E、H、L，共七个 8 位寄存器。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The scratch pad contains the accumulator (A register) and six additional 8-bit registers, (B, C, D, E, H, L). All arithmetic operations use the accumulator as one of the operands. [手册第 7 页 / PDF 第 10 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-334",
+      "claim": "8008 有四个标志位：进位 C、零 Z、符号 S、奇偶 P，由算术和逻辑运算的结果置位。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Four control bits, carry flip-flop (c), zero flip-flop (z), sign flip-flop (s), and parity flip-flop (p), are set as the result of each arithmetic and logical operation. [手册第 7 页 / PDF 第 10 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-335",
+      "claim": "奇偶标志 P 在结果里 1 的个数为偶数时置 1，为奇数时置 0。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "The parity bit is set to 1 for even parity, and is set to 0 for odd parity. [手册第 2-20 页]"
+        }
+      ],
+      "note": "该 PDF 的 OCR 文本层把这句里的数字 1 识别成字母 I；此处按印刷原文写。"
+    },
+    {
+      "id": "F-336",
+      "claim": "符号标志 S 取结果第 7 位的值，第 7 位为 1 表示这个数是负数。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "At the conclusion of certain instructions (as specified in the instruction description sections of Section 3), the sign bit will be set to the condition of the answer 7 bit in order to reflect the sign of the answer. [手册第 2-19 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-337",
+      "claim": "零标志在结果为 0 时置 1，即使同时发生了进位。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "A result that has an overflow but a zero answer byte, as illustrated below, will alos set the zero bit: [手册第 2-19 页；图为 10100111 + 01011001 = 00000000，Overflow out of bit 7，Zero bit set to 1]"
+        }
+      ],
+      "note": "引文中的 \"alos\" 是 OCR 对 also 的误识，保留原样以便对照文本层。"
+    },
+    {
+      "id": "F-338",
+      "claim": "8008 的程序计数器是 14 位，可直接寻址 16K 字节内存。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "A memory stack containing a 14-bit program counter and seven 14-bit words is used internally to store program and subroutine addresses. The 14-bit address permits the direct addressing of 16K bytes of memory (any mix of RAM, ROM or S.R.). [手册第 3 页 / PDF 第 6 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-339",
+      "claim": "8008 的地址栈由 8 个 14 位寄存器组成，其中一个用作程序计数器，其余 7 个用来保存子程序返回地址，所以子程序最多嵌套 7 层。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "The address stack contains eight 14-bit registers providing storage for eight lower and six higher order address bits in each register. One register is used as the program counter (storing the effective address) and the other seven permit address storage for nesting of subroutines up to seven levels. [手册第 7 页 / PDF 第 10 页]"
+        },
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "Address stack contains eight 14-bit registers (including program counter) which permit nesting of subroutines up to seven levels [数据表首页 / PDF 第 3 页]"
+        }
+      ],
+      "note": "常被简称为\"8 级栈\"。Intel 的口径是：栈有 8 个寄存器，其中一个就是 PC，可用的嵌套层数是 7。维基百科写 \"a seven-level, 14-bit call stack\"，WikiChip 写 \"seven levels of call stack\"，与 Intel 手册一致。1973 年手册直接写 \"The stack consists of seven 14-bit registers\"。"
+    },
+    {
+      "id": "F-340",
+      "claim": "8008 上电时内部触发器使它先进入 STOPPED 状态，随后的 16 个时钟周期把累加器、暂存寄存器、程序计数器和栈清零。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "When power (VDD) and clocks (φ1, φ2) are first turned on, a flip-flop internal to the 8008 is set by the rise of VDD. This internal signal forces a HALT (00000000) into the instruction register and the 8008 then is in the STOPPED state. The following sixteen clock periods after entering the STOPPED state are required to clear (logic \"0\") memories (accumulator, scratch pad, program counter, and stack). [手册第 11 页 / PDF 第 14 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-341",
+      "claim": "复位后程序计数器和栈都是 0，所以程序从地址 0 开始执行。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "EXAMPLE 1: Shown below are two start-up alternatives where an instruction is not forced into the 8008 during the interrupt cycle. The normal program flow starts the 8008. [手册第 12 页 / PDF 第 15 页；表中 8008 ADDRESS OUT 一栏 14 位全为 0]"
+        },
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "The stack is zeroed when power is first applied to the 8008 or after a RESET operation has occurred; thus if a stack read is performed from a stack register which has not been written, a memory address of 0 will be read. [手册第 2-7 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-342",
+      "claim": "跳转和调用指令的第 2 字节是地址的低半部，第 3 字节是高半部；因为只用 14 位地址，第 3 字节的 D7、D6 两位不起作用。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, 8008 8-Bit Parallel Central Processor Unit User's Manual, Revision 2, November 1972 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/Intel_8008_8-Bit_Parallel_Central_Processing_Unit_Rev2_Nov72.pdf",
+          "quote": "In the above JUMP and CALL instructions <B2> contains the least significant half of the address and <B3> contains the most significant half of the address. Note that D6 and D7 of <B3> are \"don't care\" bits since the CPU uses fourteen bits of address. [手册第 45 页 / PDF 第 48 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-343",
+      "claim": "Intel 1973 年手册规定 IN 指令的操作数是 0 到 7（输入设备号），OUT 指令的操作数是 8 到 31（输出设备号）。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "An eight bit data byte is read from input device number EXP ( 0 - 7 ) and replaces the contents of the accumulator. [手册第 3-86 页]"
+        },
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "The contents of the accumulator are written to output device number EXP ( 8 - 31 ). [手册第 3-87 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-344",
+      "claim": "8008 用 7 位 ASCII 码，最高位（校验位）恒为 0。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "The 8008 uses a seven-bit ASCII code, which is the normal 8 bit ASCII code with the parity (high order) bit always reset. [Appendix D-1]"
+        }
+      ]
+    },
+    {
+      "id": "F-345",
+      "claim": "8008 初期型号的时钟频率最高 0.5 MHz，后来的 8008-1 最高 0.8 MHz。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel 8008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Intel_8008",
+          "quote": "Initial versions could work at clock frequencies up to 0.5 MHz. This was later increased in the 8008-1 to a specified maximum of 0.8 MHz."
+        }
+      ]
+    },
+    {
+      "id": "F-346",
+      "claim": "8008 的指令执行需要 3 到 11 个状态，每个状态 2 个时钟周期：寄存器间传送和寄存器算逻运算 5 个状态（0.5 MHz 时 20 微秒），访存 8 个状态（32 微秒），跳转和调用在条件成立时 11 个状态（44 微秒）。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel 8008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Intel_8008",
+          "quote": "Instructions take between 3 and 11 T-states, where each T-state is 2 clock cycles."
+        },
+        {
+          "title": "Intel 8008 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Intel_8008",
+          "quote": "Register–register loads and ALU operations take 5T (20 μs at 0.5 MHz), register–memory 8T (32 μs), while calls and jumps (when taken) take 11 T-states (44 μs)."
+        }
+      ],
+      "note": "与 Intel 1972 年手册的状态数一致，是同一数据的二次表述。"
+    },
+    {
+      "id": "F-347",
+      "claim": "Mark-8 的 CPU 板电原理图标题是\"2 PHASE 500 kHz CLOCK\"（两相 500 kHz 时钟），晶体 XTAL1 标注为 4000.000 kHz。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "2 PHASE 500 kHz CLOCK […] XTAL1 4000.000 kHz [扫描件 PDF 第 16 页，杂志页码 16，CPU 板电原理图左上角]"
+        }
+      ]
+    },
+    {
+      "id": "F-348",
+      "claim": "Mark-8 文章的零件清单里，CPU 板用的晶体是 4000.000 kHz。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "XTAL 1—4000.000-KHz crystal type EX ($3.95 from International Crystal, 10 N. Lee Street, Oklahoma City, OK) [扫描件 PDF 第 4 页零件清单 CPU BOARD 栏]"
+        }
+      ]
+    },
+    {
+      "id": "F-349",
+      "claim": "Mark-8 文章说，计算机执行每条指令的每个字节要 20 微秒，所以基本指令的执行时间在 20 到 60 微秒之间。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "The computer takes 20 μs to execute each byte of these instructions, so the time to execute any of the basic instructions may vary from 20 to 60 μs. [正文第 1 页；扫描件 OCR 把 μs 识别成 pts]"
+        }
+      ],
+      "note": "与 500 kHz 时钟下 5 个状态 20 微秒一致；按 Intel 手册的精确状态数，1、2、3 字节指令分别是 20、约 32、约 44 微秒，Titus 的 20/40/60 是取整的说法。"
+    },
+    {
+      "id": "F-350",
+      "claim": "Mark-8 提供两个 8 位输入端口和四个 8 位输出端口；两个外部数据输入端口的编号是 0 和 1。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "Two 8-bit input ports are provided for getting data into the computer and four 8-bit output ports are provided to output data to external devices. [正文第 2 页]"
+        },
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "Note that two sets of these input lines are input ports 0 and 1. These are the two external data input ports. [正文第 3 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-351",
+      "claim": "Mark-8 的输出端口用 OUT 指令 01 01 MMM 1 里的三位 MMM 选中，Intel 手册里的 RR 两位必须设成 01；例如 01 010 111 把数据送到 3 号输出端口。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "NOTE: The OUTPUT instruction in the Intel User's Manual has two RR bits shown in it. These bits must be set to RR = 01 for proper data output. OUT: 01 01 MMM 1. [正文第 3 页]"
+        },
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "For example 01 010 111 would output data at output port 3, since 011 = MMM = 3. [正文第 3 页]"
+        }
+      ],
+      "note": "Mark-8 文章的 0 到 3 号输出端口对应 Intel 手册的输出设备号 8 到 11（八进制 OUT 121、123、125、127）；输入端口 0、1 对应 IN 指令 103、113（八进制）。"
+    },
+    {
+      "id": "F-352",
+      "claim": "Mark-8 的 0 号输出端口在读出模块上，用 OUT 指令 01 01 000 1（八进制 121）送数据，可用 LED 显示一个字节。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "Output port 0 is also located on the Readout module and it may be used in programming to give a visual output of a byte of data. […] Data to be displayed at output port 0 must be sent with an OUT instruction 01 01 000 1 or 121 [正文第 3 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-353",
+      "claim": "Teletype Model 33 用本地的 20 mA 电流环同计算机通信，这是 RS-232 普及之前计算机终端的事实标准串行接口。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "Another CCU type is called \"Computer Control Private Line\", which operated on a local 20 mA current loop, the de facto standard serial protocol for computer terminals before the rise of RS-232 signaling."
+        }
+      ]
+    },
+    {
+      "id": "F-354",
+      "claim": "Teletype Model 33 的打印机构最快每秒 10 个字符（100 词/分钟），码元速率 110 波特。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The printing mechanism is usually geared to run at a maximum ten characters per second speed, or 100 words per minute (wpm)"
+        },
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The Model 33 keyboard generates the seven-bit ASCII code, also known as CCITT International Telegraphic Alphabet No. 5, with one (even) parity bit and two stop bits, with a symbol rate of 110 baud"
+        }
+      ],
+      "note": "110 波特除以每秒 10 个字符得每个字符 11 个码元：1 个起始位、7 个数据位、1 个校验位、2 个停止位。起始位的说法出自通用异步串行格式和 Blackburn 的程序，维基条目原文只列了校验位和停止位。"
+    },
+    {
+      "id": "F-355",
+      "claim": "Teletype Model 33 的打印字轮有 4 排、每排 16 个字符，最多能打 64 个字符，键盘只支持大写 ASCII 子集。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The type element, called a \"typewheel\" in Teletype's technical manuals, is cylindrical, with characters arranged in four tiers, 16 characters per tier, and thus is capable of printing 64 characters."
+        },
+        {
+          "title": "Teletype Model 33 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+          "quote": "The Model 33 ASR keyboard supported an upper-case-only ASCII character subset."
+        }
+      ]
+    },
+    {
+      "id": "F-356",
+      "claim": "在一台 Mark-8 主人 Bryan Blackburn 的电传输出子程序 TTYOUT 里，电传数据用八进制 OUT 127（即 3 号输出端口）的第 0 位发出。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "TTYOUT 243 240 NDA Clear Carry Bit TTY expects data in A, uses D and and E […] 245 127 OUT3Output start bit Output Port [第 4 页]"
+        }
+      ],
+      "note": "这是 2000 年代一位 Mark-8 主人放在网上的程序，不是 1974 年的资料；原页没有写日期。\"第 0 位\"的依据：他用 RAL 把进位（已清 0）移到第 0 位发起始位，输入时用 NDI 001 取第 0 位。"
+    },
+    {
+      "id": "F-357",
+      "claim": "该子程序每个字符发 11 个位时间：先发 0 作起始位，再发 8 个数据位（每次 RRC 右移，低位先发），最后发 1 作停止位并保持两个位时间。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "244 022 RAL Set for Start Bit […] 255 012 RRC Set up for next bit [第 4 页]"
+        },
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "077 046 LEI Set bit counter to 8 bits [第 2 页，TTYIN 段；TTYOUT 用 LEI 010 作同样的 8 位计数]"
+        },
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "STOPBITS 265 340 LEA Move A to E 266 006 LAI Set up stop bit 267 001 270 127 OUT3Send stop bit 271 106 CAL Delay 1 bit time TTYD1 […] 274 106 CAL Delay 1 bit time TTYD1 [第 4 页]"
+        }
+      ],
+      "note": "电传是 7 位 ASCII 加 1 位校验；这个程序第 8 个数据位发的是 0（无奇偶校验）。"
+    },
+    {
+      "id": "F-358",
+      "claim": "该程序的一位时间延时子程序 TTYD1 是\"LDI 167；IND；JFZ 回到 IND\"的计数循环，注释写 9 ms；半位延时 TTYD2 用 LDI 273，注释写 4.5 ms。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "TTYD1 140 036 LDI Load D with delay 141 167 9 ms ST 142 030 IND Increment D 143 110 JFZ Jump not zero ST [第 3 页]"
+        },
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "TTYD2 150 036 LDI Load D with delay 151 273 4.5 ms [第 3 页]"
+        }
+      ],
+      "note": "按 Intel 手册的状态数核算：IND 5 态 = 20 微秒，JFZ 跳转成立 11 态 = 44 微秒，每次循环 64 微秒；D 从八进制 167（十进制 119）加到回 0 要 137 次，循环约 8.8 毫秒，加上 LDI 32 微秒和 RET 20 微秒约 8.8 毫秒，接近 110 波特的 9.09 毫秒（快约 3%）。TTYD2：256−187 = 69 次，约 4.5 毫秒。"
+    },
+    {
+      "id": "F-359",
+      "claim": "该程序的电传输入用八进制 INP 103（即 0 号输入端口），再同 001 相与取出第 0 位来等起始位。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Bryan Blackburn, Binary Tape Punch – Reader V2_22 (Mark-8 software listing, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Software/TapeLoader_V2_22.pdf",
+          "quote": "TTYIN 063 103 INP Input to look for start bit Input Port 064 044 NDI AND with 001 to isolate TTY bit and set flags [第 2 页]"
+        }
+      ],
+      "note": "线路空闲和停止位是 1（Mark），起始位是 0（Space），这是从这个程序推出来的：停止位用 LAI 001 发 1，等起始位时等第 0 位变成 0。电平到 20 mA 电流的硬件对应关系没有查到 1974 年的原始资料。"
+    },
+    {
+      "id": "F-360",
+      "claim": "Bryan Blackburn 说自己的 Mark-8 软件大多是手写的，并提醒这些程序可能有没改掉的错误。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 Documentation – bytecollector.com",
+          "url": "http://bytecollector.com/m8_docs.htm",
+          "quote": "Most of my software is hand written, so until I get the gumption to type it into a word processor, it will never show up here!"
+        },
+        {
+          "title": "Mark-8 Documentation – bytecollector.com",
+          "url": "http://bytecollector.com/m8_docs.htm",
+          "quote": "Careful: They may not be bug free! I have a bad habit of not documenting all my bug fixes."
+        }
+      ]
+    },
+    {
+      "id": "F-361",
+      "claim": "Intel 1973 年的手册说，INTELLEC 8 上驻留三个系统程序：编辑器、汇编器和系统监控程序。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "For the user with limited programming needs, three system programs resident on the INTELLEC 8 are provided; they are an Editor, an Assembler, and a System Monitor. [手册第 1-1 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-362",
+      "claim": "Intel 还提供交叉汇编器，可以在任何配有 32 位以上字长 FORTRAN 编译器的计算机上生成 8008 程序。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Intel, MCS-8 Assembly Language Programming Manual, Preliminary Edition, November 1973 (bitsavers)",
+          "url": "https://bitsavers.org/components/intel/MCS8/MCS_8_Assembly_Language_Programming_Manual_Preliminary_Edition_Nov73.pdf",
+          "quote": "For the user with extensive programming needs, cross assemblers are available which allow programs to be generated on any computer having a FORTRAN compiler whose word size is 32 bits or greater, limiting INTELLEC 8 use to final checkout of programs only. [手册第 1-1 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-363",
+      "claim": "Mark-8 文章建议把二进制数换算成八进制直接使用，并说所有程序都要通过开关寄存器和手动控制送进计算机。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "It becomes much easier to convert the binary numbers to their octal equivalent and use these direct equivalents instead. [正文第 1 页]"
+        },
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "All of your programs must be entered into the computer through the switch register using the manual controls. [正文第 9 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-364",
+      "claim": "Mark-8 文章的示例程序按\"地址 HI、地址 LO、指令（二进制、八进制）、注释\"的表列出，要逐个字节用 DEPOSIT 开关写入内存，写入后地址自动加 1。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "Address HI LO Instruction Binary Octal Comments* […] 00 000 01010001 121 -Output data from register A to output port 0 [正文第 7 页]"
+        },
+        {
+          "title": "Radio-Electronics, July 1974, Mark-8 Minicomputer construction article and booklet (scan by Bryan Blackburn, bytecollector.com)",
+          "url": "http://bytecollector.com/archive/mark_8/My_Mark-8_Info/Mark-8_Construction/RE_Mark-8_Const-NEW.pdf",
+          "quote": "The DEPOSIT switch allows us to deposit data from the switch register to the memory location that we have just addressed. […] The memory address is automatically incremented when we actuate the DEPOSIT switch. [正文第 6 页]"
+        }
+      ]
+    },
+    {
+      "id": "F-365",
+      "claim": "1975 年 Terry F. Ritter 在《People's Computer Company》通讯上写道：概念清楚之后，用一张简单的八进制转换表就能写机器码；往机器码里插入指令时，后面的指令要上移，凡是指向被改动区域的跳转地址也都得改。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "People's Computer Company newsletter, Vol. 3 No. 4 (1975) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "It is thus not hard to use a simple octal conversion list for the appropriate commands once the concepts are firm. [machine language vs assembler – an opinion 一文，第 25 页]"
+        },
+        {
+          "title": "People's Computer Company newsletter, Vol. 3 No. 4 (1975) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "in machine language, each \"jump to\" includes the actual address of the instruction you wish to \"jump to.\" If additional steps are inserted in the machine code, not only must all succeeding steps be \"bubbled up,\" but all jump commands referring to addresses in the modified area must also be altered. [同上]"
+        }
+      ]
+    },
+    {
+      "id": "F-366",
+      "claim": "Mark-8 文章发表两个月后，《Radio-Electronics》登了一封信，提议由 Cabrillo Computer Center 充当 Mark-8 用户组的联络处；到 1975 年初这个组已有 500 名成员，出了 5 期通讯。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "People's Computer Company newsletter, Vol. 3 No. 4 (1975) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "Two months after the article appeared a letter to the editor appeared in RE offering the Cabrillo Computer Center staff as a clearing house for a MARK-8 User Group. [Harold L. Singer, The Micro-8 User Group，第 20 页]"
+        },
+        {
+          "title": "People's Computer Company newsletter, Vol. 3 No. 4 (1975) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "The user's group has grown to 500 members and is still growing. We have published five newsletters so far. [同上]"
+        }
+      ],
+      "note": "同一文说头两个月就有 220 名成员。文章标题是\"The Micro-8 User Group\"，地址在加州 Lompoc 的 Cabrillo High School。"
+    },
+    {
+      "id": "F-367",
+      "claim": "1975 年 3 月的《Amateur Computer Society Newsletter》说，Micro-8 Newsletter 由 Micro-8 Computer User Group 出版，它原本是 Mark-8 用户组，后来扩大到所有微型计算机。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter, Vol. III No. 11, March 1975, p. 5 (PDF p. 206) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "The Micro-8 Newsletter is published ed by the Micro-8 Computer User Group (Cabrillo Computer Center, 4350 Constellation Road, Lompoc, Calif. 93436). It was originally th~ 1-1ark-8 user group, but widened its scope to include all microcomputer systems. [Vol. III No. 11, March 1975, p. 2]"
+        }
+      ],
+      "note": "引文按该 PDF 的 OCR 文本层原样抄录（\"publish ed\"、\"th~ 1-1ark-8\" 是 OCR 误识，原文为 published、the Mark-8）。文本读自 research/downloads/hobbyist_1974/acs_newsletters.txt 第 11277–11283 行，那是另一位考据员下载的同一份 PDF。"
+    },
+    {
+      "id": "F-368",
+      "claim": "1975 年 3 月的《Amateur Computer Society Newsletter》报道 SCELBI Computer Consulting 出版了《Machine Language Programming for the 8008 (and similar microcomputers)》，内容包括 8008 指令集以及画流程图、映射、编辑和汇编等。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Amateur Computer Society Newsletter, Vol. III No. 11, March 1975, p. 5 (PDF p. 206) – Computer History Museum archive",
+          "url": "https://archive.computerhistory.org/resources/access/text/2012/03/102654910-05-01-acc.pdf",
+          "quote": "SCELBI Computer Consulting, Inc. (1322 Rear, Boston Post Road, Milford, Conn. 06460) has just announced their new manual, \"Machine Language Programming for the 8008 (and similar microcomputers),\" containing a detailed presentation of the 8008 instruction set, and coverage of flow-charting, mapping, editing and assembling, search and sort routines, [Vol. III No. 11, March 1975, p. 5 / PDF 第 206 页，已对照页面图像核对]"
+        }
+      ]
+    },
+    {
+      "id": "F-369",
+      "claim": "\"hello, world\" 程序已知的最早版本出自 Brian Kernighan 1972 年的《A Tutorial Introduction to the Language B》，用三个外部变量 'hell'、'o, w'、'orld' 拼出 hello, world!。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The C-language version was preceded by Kernighan's own 1972 A Tutorial Introduction to the Language B, where the first known version of the program is found in an example used to illustrate external variables"
+        },
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "main( ) { extrn a, b, c; putchar(a); putchar(b); putchar(c); putchar('!*n'); } a 'hell'; b 'o, w'; c 'orld';"
+        }
+      ],
+      "note": "B 教程原文我没能打开：bell-labs.com 上的 PDF 地址返回 410/403。这里的依据是维基百科的转述。"
+    },
+    {
+      "id": "F-370",
+      "claim": "1972 年 B 教程里，\"hello, world!\" 的前一个例子打印的是 \"hi!\"，引入它是为了用一个稍长的、需要几个字符常量的问候语。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The previous example in the tutorial printed hi! on the terminal, and the phrase hello, world! was introduced as a slightly longer greeting that required several character constants for its expression."
+        }
+      ]
+    },
+    {
+      "id": "F-371",
+      "claim": "1978 年《The C Programming Language》书中的例子打印 \"hello, world\"，它继承自 Kernighan 1974 年贝尔实验室内部备忘录《Programming in C: A Tutorial》，那里的写法是 main( ) { printf(\"hello, world\"); }。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The example program from the book prints \"hello, world\", and was inherited from a 1974 Bell Laboratories internal memorandum by Brian Kernighan, Programming in C: A Tutorial"
+        },
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "main( ) { printf(\"hello, world\"); }"
+        }
+      ],
+      "note": "备忘录本身的日期（是否在 1974 年年中之前）没能核实：bell-labs.com 的 ctut.pdf 返回 410。"
+    },
+    {
+      "id": "F-372",
+      "claim": "Jargon File 的说法不同：\"hello, world\" 起源于 1967 年的 BCPL 语言。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The Jargon File reports that \"hello, world\" instead originated in 1967 with the language BCPL."
+        }
+      ],
+      "note": "这是\"有另一种说法\"的记录，不是定论；见下一条 disputed。"
+    },
+    {
+      "id": "F-373",
+      "claim": "\"HELLO WORLD\" 这句话最早出现于哪一年，有两种说法：维基百科称已知最早的版本是 1972 年的 B 语言教程，又转述 Jargon File 说它 1967 年起源于 BCPL。",
+      "topic": "cpu_8008_tty",
+      "status": "disputed",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The C-language version was preceded by Kernighan's own 1972 A Tutorial Introduction to the Language B, where the first known version of the program is found"
+        },
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The Jargon File reports that \"hello, world\" instead originated in 1967 with the language BCPL."
+        }
+      ],
+      "note": "两种说法：1972（B 教程，有原文可查的版本）对 1967（BCPL，Jargon File 的说法，未见原文）。B 教程和 C 教程的原文这次都没能打开。按 docs/brief.md 第 3 节，标 disputed 的条目不进台词和知识卡。"
+    },
+    {
+      "id": "F-374",
+      "claim": "这些早期例子的写法是小写、带逗号的 \"hello, world\"（B 教程版本还带感叹号和换行）；全大写、不带标点是只支持大写的设备上的变体。",
+      "topic": "cpu_8008_tty",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "\"Hello, World!\" program – Wikipedia (read via en.m.wikipedia.org/wiki/Hello,_World!)",
+          "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program",
+          "quote": "The phrase \"Hello, World!\" has seen various deviations in casing and punctuation, such as the capitalization of the leading H and W, and the presence of the comma or exclamation mark. Some devices limit the format to specific variations, such as all-capitalized versions on systems that support only capital letters"
+        }
+      ],
+      "note": "本作里大写、无标点的 HELLO WORLD 属于这种变体，是改编，不是 1974 年的原文写法。"
+    }
+  ]
+}

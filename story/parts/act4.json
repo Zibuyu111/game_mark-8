@@ -1,0 +1,762 @@
+{
+  "pages": {
+    "p21": {
+      "act": "act4",
+      "layout": "row3",
+      "panels": [
+        {
+          "id": "p21a",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "graph_paper",
+            "pencil"
+          ],
+          "picture": "你左手压着手册里的指令表，右手在方格纸上抄代码。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "查手册：MVI A 的代码是 076（八进制）。"
+            }
+          ]
+        },
+        {
+          "id": "p21b",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "point",
+              "face": "proud"
+            }
+          ],
+          "props": [],
+          "picture": "你指着方格纸上圈出来的字母 A，像老师在讲课。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "A 是累加器：算东西、送东西，都先经过它。"
+            }
+          ]
+        },
+        {
+          "id": "p21c",
+          "shot": "medium",
+          "scene": "desk_wall",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "front_panel",
+            "paper_tape"
+          ],
+          "picture": "书桌上，前面板摊在纸带旁边，你的手已经搭上了开关。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "程序要一个字节一个字节，用开关拨进去。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k03",
+        "k08"
+      ],
+      "next": "n08"
+    },
+    "p21x": {
+      "act": "act4",
+      "layout": "full",
+      "panels": [
+        {
+          "id": "p21xa",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "surprise"
+            }
+          ],
+          "props": [
+            "teletype"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true,
+                "at": "left"
+              }
+            ],
+            "props": [
+              {
+                "x": 250,
+                "y": 330,
+                "scale": 2
+              }
+            ]
+          },
+          "picture": "电传的打印头咔哒响了一声，纸上却什么也没有；你张大了嘴。",
+          "texts": [
+            {
+              "kind": "sfx",
+              "text": "咔哒",
+              "x": 300,
+              "y": 90
+            },
+            {
+              "kind": "caption",
+              "text": "电传咔哒一声，什么也没打出来。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "TTYOUT 只看 A。可我装进的是 B。"
+            }
+          ]
+        }
+      ],
+      "next": "p21"
+    },
+    "p22": {
+      "act": "act4",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p22a",
+          "shot": "medium",
+          "scene": "desk_wall",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "front_panel"
+          ],
+          "picture": "你的手指在八个拨动开关上翻飞，每拨完一组就按一下 DEPOSIT。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "拨地址，拨数据，按 DEPOSIT。一个字节，八个开关。"
+            }
+          ]
+        },
+        {
+          "id": "p22b",
+          "shot": "medium",
+          "scene": "desk_wall",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "point",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "front_panel"
+          ],
+          "picture": "你的手悬在 RUN 开关上方，屏住呼吸。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "最后：切到 RUN。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "跑起来！"
+            }
+          ]
+        }
+      ],
+      "next": "n09"
+    },
+    "p23": {
+      "act": "act4",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p23a",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "surprise"
+            }
+          ],
+          "props": [
+            "teletype"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true,
+                "at": "left",
+                "facing": "side"
+              }
+            ],
+            "props": [
+              {
+                "x": 215,
+                "scale": 1,
+                "label": "HELLO\nWORLD",
+                "labelAt": [
+                  100,
+                  9
+                ],
+                "labelW": 30
+              }
+            ]
+          },
+          "picture": "电传的打印头一个字一个字地打过去，纸卷缓缓上升。",
+          "texts": [
+            {
+              "kind": "sfx",
+              "text": "咔哒",
+              "x": 318,
+              "y": 44
+            },
+            {
+              "kind": "caption",
+              "text": "咔哒。咔哒咔哒。"
+            }
+          ]
+        },
+        {
+          "id": "p23b",
+          "shot": "close",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "raise",
+              "face": "proud"
+            }
+          ],
+          "props": [],
+          "picture": "你从椅子上跳了起来，拳头举过头顶。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "它打出来了！HELLO WORLD"
+            }
+          ]
+        }
+      ],
+      "sfx": "tty_print",
+      "next": "p24"
+    },
+    "p24": {
+      "act": "act4",
+      "layout": "full",
+      "panels": [
+        {
+          "id": "p24a",
+          "shot": "wide",
+          "scene": "bedroom_dawn",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "proud"
+            }
+          ],
+          "props": [
+            "teletype",
+            "typed_sheet",
+            "front_panel"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true,
+                "at": "right",
+                "scale": 2
+              }
+            ],
+            "props": [
+              {
+                "x": 110,
+                "y": 330,
+                "scale": 2
+              },
+              {
+                "x": 200,
+                "y": 150
+              },
+              {
+                "x": 250,
+                "y": 335
+              }
+            ]
+          },
+          "picture": "清晨的卧室，阳光照进来。书桌上是 Mark-8 和电传，一张打着 HELLO WORLD 的纸钉在墙上。你站在桌旁，双手叉腰。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "打出来的纸，钉在墙上。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "半年后，《Popular Electronics》推出了 Altair 8800。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k09"
+      ],
+      "next": "END"
+    }
+  },
+  "nodes": {
+    "n01": {
+      "id": "n01",
+      "act": "act1",
+      "kind": "story",
+      "prompt": "钱不多，先从哪儿下手？",
+      "options": [
+        {
+          "id": "n01a",
+          "label": "翻遍杂志后面的邮购广告",
+          "leadsTo": "p03",
+          "marks": [
+            "ads"
+          ]
+        },
+        {
+          "id": "n01b",
+          "label": "带着杂志去无线电俱乐部问问",
+          "leadsTo": "p04",
+          "marks": [
+            "club"
+          ]
+        }
+      ]
+    },
+    "n02": {
+      "id": "n02",
+      "act": "act1",
+      "kind": "knowledge",
+      "prompt": "泰特斯的 5 美元资料包里，装的是什么？",
+      "options": [
+        {
+          "id": "n02a",
+          "label": "52 页的说明、实验和图纸",
+          "correct": true,
+          "leadsTo": "p07"
+        },
+        {
+          "id": "n02b",
+          "label": "一袋配齐的全部零件",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p06x"
+            ],
+            "explain": "资料包只有纸：制作说明、八个实验和电路板图。零件要自己凑，这就是 loose kit。"
+          }
+        }
+      ]
+    },
+    "n03": {
+      "id": "n03",
+      "act": "act2",
+      "kind": "knowledge",
+      "prompt": "Mark-8 的基本内存是 256 字节，它用几片 1101？",
+      "options": [
+        {
+          "id": "n03a",
+          "label": "8 片，每片 256 字 × 1 位",
+          "correct": true,
+          "leadsTo": "p10"
+        },
+        {
+          "id": "n03b",
+          "label": "1 片，里面就有 256 字节",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p09x"
+            ],
+            "explain": "1101 一片只有 256 字乘 1 位。8 片并排，每片出一位，才凑成一个字节的 8 位。"
+          }
+        }
+      ]
+    },
+    "n04": {
+      "id": "n04",
+      "act": "act2",
+      "kind": "story",
+      "prompt": "差一大截钱。怎么办？",
+      "options": [
+        {
+          "id": "n04a",
+          "label": "把旧收音机搬去车库甩卖",
+          "leadsTo": "p11",
+          "marks": [
+            "yard"
+          ]
+        },
+        {
+          "id": "n04b",
+          "label": "去大学机房帮工",
+          "leadsTo": "p12",
+          "marks": [
+            "lab"
+          ]
+        }
+      ]
+    },
+    "n05": {
+      "id": "n05",
+      "act": "act2",
+      "kind": "knowledge",
+      "prompt": "同样的 Intel 8008，怎么买？",
+      "options": [
+        {
+          "id": "n05a",
+          "label": "货比三家：看邮购广告和处理品店",
+          "correct": true,
+          "leadsTo": "p14"
+        },
+        {
+          "id": "n05b",
+          "label": "标价最高的肯定最好",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p13x"
+            ],
+            "explain": "1974 年 6 月的爱好者通讯说：Intel 卖 120 美元，别处 50 美元左右就能买到。同样的芯片，贵不等于好。"
+          }
+        }
+      ]
+    },
+    "n06": {
+      "id": "n06",
+      "act": "act3",
+      "kind": "knowledge",
+      "prompt": "一个不该是 -9 伏的脚，量出了 -9 伏。怎么回事？",
+      "options": [
+        {
+          "id": "n06a",
+          "label": "有焊桥，相邻的引脚搭住了",
+          "correct": true,
+          "leadsTo": "p18"
+        },
+        {
+          "id": "n06b",
+          "label": "万用表坏了，不管它",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p17x"
+            ],
+            "explain": "资料包说：只有 1 脚该是 -9 伏，别的脚也是 -9 伏就是有焊桥。得先把它找出来。"
+          }
+        }
+      ]
+    },
+    "n07": {
+      "id": "n07",
+      "act": "act3",
+      "kind": "knowledge",
+      "prompt": "想让电传替你打字，Mark-8 怎么把字符送给它？",
+      "options": [
+        {
+          "id": "n07a",
+          "label": "一次一位，用 20 mA 电流环，110 波特",
+          "correct": true,
+          "leadsTo": "p20"
+        },
+        {
+          "id": "n07b",
+          "label": "八位各接一根线，一次送一个字节",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p19x"
+            ],
+            "explain": "Mark-8 的电传靠软件把字符一位一位发到输出端口：起始位、8 个数据位、停止位，110 波特。"
+          }
+        }
+      ]
+    },
+    "n08": {
+      "id": "n08",
+      "act": "act4",
+      "kind": "knowledge",
+      "prompt": "要让电传打出 H，第一步是什么？",
+      "options": [
+        {
+          "id": "n08a",
+          "label": "把 H 的代码装进累加器 A：MVI A",
+          "correct": true,
+          "leadsTo": "p22"
+        },
+        {
+          "id": "n08b",
+          "label": "先把 H 的代码装进寄存器 B：MVI B",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p21x"
+            ],
+            "explain": "输出子程序 TTYOUT 只认累加器 A。字符进了 B，电传打出来的是 A 里原来的东西。"
+          }
+        }
+      ]
+    },
+    "n09": {
+      "id": "n09",
+      "act": "act4",
+      "kind": "code",
+      "prompt": "键入 8008 汇编，让电传打出 HELLO WORLD。",
+      "typeProgram": true,
+      "programRef": "hello_world",
+      "leadsTo": "p23"
+    }
+  },
+  "cards": {
+    "k01": {
+      "title": "Mark-8 资料包",
+      "short": "5 美元一册的 52 页资料：说明、实验和电路板图。",
+      "tag": "史实",
+      "facts": [
+        "F-506",
+        "F-507",
+        "F-509"
+      ],
+      "long": [
+        "1974 年 7 月号的《Radio-Electronics》除了杂志，还单独卖一份 Mark-8 的补充资料包，定价 5 美元，邮费另计。",
+        "它一共 52 页：完整的制作说明、更多关于工作原理的讲解、八个可以做的小实验，还有全尺寸的印刷电路板图和零件布置图。",
+        "寄到美国和加拿大，第一类邮件连邮费一共 5.50 美元，收到订单后三周内寄出。"
+      ]
+    },
+    "k02": {
+      "title": "Intel 8008",
+      "short": "Mark-8 的大脑：一片 Intel 8008，48 条指令。",
+      "tag": "史实",
+      "facts": [
+        "F-516",
+        "F-517",
+        "F-301"
+      ],
+      "long": [
+        "Mark-8 的中央处理器是 Intel 8008。一台计算机最核心的那部分，被做在了一片芯片上。",
+        "它一共有 48 条指令，每条 1 到 3 个字节。程序就是一串这样的指令。",
+        "1974 年 7 月，这片芯片可以直接向 Intel 购买，每片 120 美元，是整台机器里最贵的一件。"
+      ]
+    },
+    "k03": {
+      "title": "累加器 A",
+      "short": "A 是 8008 的累加器：算出来的、要送出去的数，先放在它这里。",
+      "tag": "史实",
+      "facts": [
+        "F-333",
+        "F-334"
+      ],
+      "long": [
+        "8008 里面有一个 8 位的累加器 A，还有 B、C、D、E、H、L 六个 8 位寄存器。寄存器就是芯片里面能暂存一个字节的小格子。",
+        "算术和逻辑运算的结果都放在 A 里，它是最忙的那一个。",
+        "运算之后还会留下四个标志位：进位、零、符号、奇偶。后面的指令可以看这些标志来决定要不要跳转。"
+      ]
+    },
+    "k04": {
+      "title": "内存 1101",
+      "short": "一片 1101 存 256 字 × 1 位；8 片凑成 256 字节。",
+      "tag": "史实",
+      "facts": [
+        "F-518",
+        "F-519",
+        "F-520"
+      ],
+      "long": [
+        "Mark-8 用 1101 型内存芯片。每一片里是 256 个字，每个字只有 1 位。",
+        "一个字节有 8 位，所以最少要 8 片并排，每片负责一位，才凑出 256 字节的内存。",
+        "一块内存板最多装 32 片，共 1024 字节；最多接四块，共 4K 字节。这种内存是易失性的：关掉电源，里面的内容就没了。"
+      ]
+    },
+    "k05": {
+      "title": "loose kit",
+      "short": "Mark-8 不是套件：只给图纸和板子，零件自己凑。",
+      "tag": "史实",
+      "facts": [
+        "F-243",
+        "F-552",
+        "F-510"
+      ],
+      "long": [
+        "当时的“套件”是一盒配齐的零件，照着说明书焊起来就行。Mark-8 不是这样：它是一份“散装套件”（loose kit）。",
+        "你能买到的是图纸，和一套空白的印刷电路板。六块板一套 47.50 美元，含运费，由新泽西州的一家公司出售。",
+        "TTL 芯片、电容、内存、开关、指示灯，全部要自己从各处买齐，然后往板上焊。"
+      ]
+    },
+    "k06": {
+      "title": "开关与指示灯",
+      "short": "前面板：8 个开关往里送数据，32 个灯看结果。",
+      "tag": "史实",
+      "facts": [
+        "F-538",
+        "F-539",
+        "F-542"
+      ],
+      "long": [
+        "前面板上有 8 个开关，组成一个“开关寄存器”。往计算机里送数据，就靠一个字节一个字节地拨。",
+        "还有 32 个指示灯，分成四组各 8 个，分别显示地址的高半部、低半部、内存里的数据和 0 号输出端口。",
+        "配合 LOAD ADDRESS、DEPOSIT、EXAMINE 几个按钮，就能把程序一个个字节写进内存。这是那个年代手工输入程序的办法。"
+      ]
+    },
+    "k07": {
+      "title": "电传打字机",
+      "short": "ASR-33：110 波特、20 mA 电流环，只会打大写字母。",
+      "tag": "史实",
+      "facts": [
+        "F-208",
+        "F-353",
+        "F-354",
+        "F-355"
+      ],
+      "long": [
+        "Teletype Model 33 是一台既能当键盘、又能当打印机的机器。它用本地的 20 mA 电流环同计算机通信，这是 RS-232 普及之前的事实标准。",
+        "它每秒最多打 10 个字符，码元速率是 110 波特。每个字符要传 11 位：1 个起始位、8 个数据位、2 个停止位。",
+        "它的字轮最多能打 64 个字符，只有大写字母，没有小写。所以 HELLO WORLD 只能是大写。"
+      ]
+    },
+    "k08": {
+      "title": "指令与手工汇编",
+      "short": "1974 年没有现成的汇编器：查表把指令翻成八进制。",
+      "tag": "史实",
+      "facts": [
+        "F-332",
+        "F-363",
+        "F-364",
+        "F-365"
+      ],
+      "long": [
+        "人写的是助记符，比如 MVI A、OUT、RET。芯片只认 0 和 1。1973 年的 Intel 手册后面有一张表，列出 256 个操作码字节各对应哪条指令。",
+        "Mark-8 的文章建议直接把二进制换算成八进制来用：三个二进制位记成一个八进制数，好读也好拨。",
+        "程序要逐个字节用 DEPOSIT 开关写进内存，写完一个，地址自动加 1。想插入一条指令，后面的都得往后挪，指向这里的跳转地址也要跟着改。"
+      ]
+    },
+    "k09": {
+      "title": "Altair 8800",
+      "short": "半年后，《Popular Electronics》推出了 Altair 8800。",
+      "tag": "史实",
+      "facts": [
+        "F-268",
+        "F-269",
+        "F-273"
+      ],
+      "long": [
+        "Mark-8 登上封面六个月之后，1975 年 1 月，《Popular Electronics》推出了 Altair 8800。",
+        "它是一台装在像样机箱里的完整套件，用 Intel 8080，套件价 439 美元，装好的整机 621 美元。",
+        "它也没有屏幕，要接串行终端或者电传打字机才能输出。而你的 Mark-8，比它早了半年。"
+      ]
+    }
+  },
+  "ending": {
+    "page": "p24",
+    "epilogue": {
+      "default": "你的 Mark-8 还在桌上跑着。第一台，是你自己凑出来的。",
+      "variants": [
+        {
+          "mark": "ads",
+          "text": "那一抽屉的订单存根，你留了很多年。"
+        },
+        {
+          "mark": "club",
+          "text": "雷后来成了你的参谋：一卡住，先打给他。"
+        },
+        {
+          "mark": "yard",
+          "text": "那台旧收音机的照片，一直夹在手册里。"
+        },
+        {
+          "mark": "lab",
+          "text": "黛娜说，下次归档磁带，还找你。"
+        }
+      ]
+    }
+  },
+  "acts": [
+    {
+      "id": "act1",
+      "name": "起",
+      "pages": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p06x",
+        "p07"
+      ]
+    },
+    {
+      "id": "act2",
+      "name": "承",
+      "pages": [
+        "p08",
+        "p09",
+        "p09x",
+        "p10",
+        "p11",
+        "p12",
+        "p13",
+        "p13x",
+        "p14",
+        "p15"
+      ]
+    },
+    {
+      "id": "act3",
+      "name": "转",
+      "pages": [
+        "p16",
+        "p17",
+        "p17x",
+        "p18",
+        "p19",
+        "p19x",
+        "p20"
+      ]
+    },
+    {
+      "id": "act4",
+      "name": "合",
+      "pages": [
+        "p21",
+        "p21x",
+        "p22",
+        "p23",
+        "p24"
+      ]
+    }
+  ]
+}

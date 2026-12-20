@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "sounds": [
+    {
+      "id": "page_turn",
+      "file": "Sfx/page_turn",
+      "event": "PageTurnStarted",
+      "volume": 0.8,
+      "description": "翻页：带通滤波的白噪声，60 毫秒扬起后衰减，叠一点 18 Hz 的抖动，像纸被掀起来。"
+    },
+    {
+      "id": "button_click",
+      "file": "Sfx/button_click",
+      "event": "ButtonClicked",
+      "volume": 0.7,
+      "description": "按钮点击：1.2 kHz 掉到 0.9 kHz 的正弦，25 毫秒衰减，开头 5 毫秒一点噪声。"
+    },
+    {
+      "id": "tty_print",
+      "file": "Sfx/tty_print",
+      "event": "TeletypeCharPrinted",
+      "volume": 0.6,
+      "description": "电传逐字打印：低通噪声的闷响加 150 Hz 的阻尼振动，再加一下 2.4 kHz 的敲击。"
+    },
+    {
+      "id": "wrong_answer",
+      "file": "Sfx/wrong_answer",
+      "event": "FeedbackShown",
+      "volume": 0.7,
+      "description": "答错提示：两声下行的方波，220 Hz 到 165 Hz。"
+    },
+    {
+      "id": "right_answer",
+      "file": "Sfx/right_answer",
+      "event": "OptionChosen",
+      "volume": 0.7,
+      "description": "答对提示：两声上行的正弦，660 Hz 到 990 Hz。它订阅 OptionChosen；答错时 FeedbackShown 会紧跟着触发，AudioService 收到 FeedbackShown 就停掉这一声。"
+    },
+    {
+      "id": "card_unlock",
+      "file": "Sfx/card_unlock",
+      "event": "KnowledgeCardUnlocked",
+      "volume": 0.7,
+      "description": "收集知识卡：四音琶音 C6 E6 G6 C7，正弦加一点高八度的闪光。"
+    },
+    {
+      "id": "game_clear",
+      "file": "Sfx/game_clear",
+      "event": "FreeModeUnlocked",
+      "volume": 0.9,
+      "description": "通关：号角 G4 C5 E5 G5 上行，接一个带颤音的长和弦。FreeModeUnlocked 只在通关时触发一次。"
+    }
+  ]
+}

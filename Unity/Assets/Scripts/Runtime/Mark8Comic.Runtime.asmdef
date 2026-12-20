@@ -1,0 +1,19 @@
+{
+    "name": "Mark8Comic.Runtime",
+    "rootNamespace": "Mark8Comic.Runtime",
+    "references": [
+        "Mark8Comic.Core",
+        "BookPageCurl",
+        "UnityEngine.UI",
+        "Newtonsoft.Json"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

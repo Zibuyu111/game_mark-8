@@ -1,0 +1,20 @@
+{
+    "name": "Mark8Comic.Editor",
+    "rootNamespace": "Mark8Comic.Editor",
+    "references": [
+        "Mark8Comic.Core",
+        "Mark8Comic.Runtime",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

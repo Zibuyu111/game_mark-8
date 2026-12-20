@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "programs": [
+    {
+      "id": "hello_world",
+      "title": "HELLO WORLD",
+      "target": {
+        "cpu": "intel8008", "clockHz": 500000, "clocksPerState": 2, "memoryBytes": 4096,
+        "ttyBaud": 110, "ttyDataPort": 3, "ttyDataBit": 0, "ttyIdleLevel": 1, "maxRunSeconds": 30
+      },
+      "given": [
+        {
+          "id": "main",
+          "title": "主程序（你要逐行拼出来的部分）",
+          "asm": ["; —— 主程序：把 MSG 里的字符一个一个送到电传 ——"],
+          "note": "这一格只放说明注释。程序从地址 0 开始跑：先让 H、L 指到消息，然后循环取字符、发字符、指针加一，直到取到 0（消息的结尾记号）。",
+          "where": "head"
+        },
+        {
+          "id": "ttyout",
+          "title": "电传输出子程序 TTYOUT",
+          "asm": [
+            "; —— TTYOUT：把 A 里的字符按 110 波特发到 3 号输出端口的第 0 位 ——",
+            "; 用法参照 当年 Mark-8 爱好者公开的写法（facts F-356..F-358）：",
+            "; 起始位 0 + 8 个数据位（低位先发）+ 停止位 1 保持两个位时间，",
+            "; 位时间用计数循环按状态数算准（500kHz 时钟每秒 250000 个状态，一位约 2273 个状态）。",
+            "TTYOUT: MOV C,A        ; 保存字符",
+            "        ANI 0FEH       ; 第 0 位清零，做成起始位",
+            "        OUT 3          ; 发起始位（指令码 127 八进制）",
+            "        CALL BITDLY    ; 等一个位时间",
+            "        MVI E,8        ; 8 个数据位",
+            "TTYOL:  MOV A,C",
+            "        RRC            ; 最低位转进进位标志",
+            "        MOV C,A",
+            "        MVI A,0        ; 先按 0 准备",
+            "        JNC TTYO1      ; 这一位是 0 就直接发",
+            "        ORI 1          ; 这一位是 1",
+            "TTYO1:  OUT 3          ; 发出这一位",
+            "        CALL BITDLY",
+            "        DCR E",
+            "        JNZ TTYOL",
+            "        MVI A,1        ; 停止位 1",
+            "        OUT 3",
+            "        CALL BITDLY    ; 停止位要保持两个位时间",
+            "        CALL BITDLY",
+            "        RET",
+            "BITDLY: MVI D,119      ; 延时循环：约 2273 个状态 = 110 波特的一个位时间",
+            "BDL:    INR D",
+            "        JNZ BDL",
+            "        RET"
+          ],
+          "note": "逐位发字符的时序全在这两个子程序里：手拼容易错一位，出来的就是乱码，所以直接给玩家。它用的是 OUT 指令和延时循环，都是主线里讲过的指令。",
+          "where": "tail"
+        },
+        {
+          "id": "msg",
+          "title": "消息数据",
+          "asm": [
+            "        ORG 123H",
+            "MSG:    DB 'H','E','L','L','O',' ','W','O','R','L','D',0"
+          ],
+          "note": "要打的话放在内存 123H 处，结尾放一个 0 当结束记号——子程序取到 0 就收工。电传打字机只能打大写，所以整句全大写（facts F-355、F-374）。",
+          "where": "tail"
+        },
+        {
+          "id": "ending",
+          "title": "收尾",
+          "asm": ["DONE:   HLT"],
+          "note": "取到消息结尾就跳到这里停机。HLT 是 8008 的停机指令。",
+          "where": "tail"
+        }
+      ],
+      "slots": [
+        {
+          "id": "s1",
+          "goal": "让指针的低位指向消息：MSG 在内存 123H 处，地址的低 8 位放进 L",
+          "hint": "MSG 是消息开头的地址。123H 的低 8 位是 23H。",
+          "options": [
+            { "id": "s1a", "asm": ["MVI L,MSG AND 0FFH"], "correct": true,
+              "label": "把消息地址的低 8 位装进 L",
+              "explain": "MVI L 把立即数装进 L。MSG 在 123H，AND 0FFH 取出低 8 位 23H，L 就是地址的低位。8008 访问内存要靠 H、L 这对指针（手册 3.4 节）。" },
+            { "id": "s1b", "asm": ["MVI A,MSG AND 0FFH"], "correct": false,
+              "label": "把消息地址的低 8 位装进 A",
+              "why": "地址要装进指针寄存器 L，不是累加器 A。A 里的数不会变成指针，L 还停在复位时的 00H，指针指到 0100H——那里是空内存，读出 0 就被当成结尾记号，电传上一个字都打不出来就停机。" },
+            { "id": "s1c", "asm": ["MVI L,MSG SHR 8"], "correct": false,
+              "label": "把消息地址的高位装进 L",
+              "why": "SHR 8 取的是地址的高 6 位（01H），装错到低位 L 上。指针变成 0101H——消息前面一格的空内存，读出 0 就当到了结尾，电传上一片空白。" }
+          ]
+        },
+        {
+          "id": "s2",
+          "goal": "让指针的高位指向消息：100H 的高 6 位放进 H",
+          "hint": "8008 的地址是 14 位：H 放高 6 位，L 放低 8 位。",
+          "options": [
+            { "id": "s2a", "asm": ["MVI H,MSG SHR 8"], "correct": true,
+              "label": "把消息地址的高位装进 H",
+              "explain": "MSG SHR 8 把 123H 右移 8 位，得到高半段 01H，装进 H。H=01H、L=23H，合起来正好指到 123H 的消息开头。" },
+            { "id": "s2b", "asm": ["MOV H,L"], "correct": false,
+              "label": "把 L 的内容抄进 H",
+              "why": "H 被抄成 L 的 23H，指针指到 2323H 那样的地方——内存里全是 0，读一个 0 就当成结尾，电传上一个字都不会有。" },
+            { "id": "s2c", "asm": ["MVI H,2"], "correct": false,
+              "label": "随手给 H 装个 2",
+              "why": "指针高字节写死成 2，指到 0200H——那里是空内存，读出来全是 0。第一个字符就被当成\"到结尾了\"，电传上什么都不会出现。" }
+          ]
+        },
+        {
+          "id": "s3",
+          "goal": "从指针指到的内存里取出一个字符，装进累加器 A",
+          "hint": "MOV 的两个操作数是\"目的地,来源\"，M 表示 H、L 指到的那个内存单元。",
+          "options": [
+            { "id": "s3a", "asm": ["NEXT: MOV A,M"], "correct": true,
+              "label": "把 H、L 指到的内存字节取进 A",
+              "explain": "MOV A,M 里的 M 是\"H、L 指到的内存单元\"。每次到这里，A 就装着当前要发的字符。标号 NEXT 是循环的入口。" },
+            { "id": "s3b", "asm": ["NEXT: MOV M,A"], "correct": false,
+              "label": "把 A 存进内存",
+              "why": "方向反了：MOV 是\"目的地,来源\"，MOV M,A 是把 A 写进内存，不是取出来。A 开头是 0，写进去把消息第一个字符都盖掉了，接着测出来是 0，电传一个字都不打就停机。" },
+            { "id": "s3c", "asm": ["NEXT: MOV A,L"], "correct": false,
+              "label": "把指针低位装进 A",
+              "why": "取来的是 L 里的地址数字（00H），不是消息字符。00H 会被当成\"到结尾\"，电传一个字都不打就停机。" }
+          ]
+        },
+        {
+          "id": "s4",
+          "goal": "测一下取到的字符是不是 0（0 是消息结尾的记号），好让标志位记住结果",
+          "hint": "自己跟自己做逻辑运算，标志位就记下了这个数是零还是非零。",
+          "options": [
+            { "id": "s4a", "asm": ["ANA A"], "correct": true,
+              "label": "A 跟自己按位与，把是否为零记进标志",
+              "explain": "ANA A 让 A 跟自己 AND：数不变，但零、符号、奇偶标志都按它置好。字符是 0 时零标志 Z=1，下一步就能据此跳转。这是 8008 上标准的\"测零\"手法。" },
+            { "id": "s4b", "asm": ["MVI A,0"], "correct": false,
+              "label": "直接给 A 装个 0",
+              "why": "这把刚取到的字符直接扔掉了，A 永远是 0，零标志永远是 1。程序会立刻\"以为到了结尾\"而停机，电传上一个字都打不出来。" },
+            { "id": "s4c", "asm": ["ANI 1"], "correct": false,
+              "label": "只看 A 的最低一位",
+              "why": "ANI 1 只留最低位：像 'H'（48H）这种最低位是 0 的字符，与完就是 0，零标志置 1——明明没到结尾却当成到了。电传连第一个字母都打不出来就停机。" }
+          ]
+        },
+        {
+          "id": "s5",
+          "goal": "如果取到的是 0（消息打完了），就跳到收尾那里停机",
+          "hint": "零标志 Z=1 表示刚才那个数是 0。",
+          "options": [
+            { "id": "s5a", "asm": ["JZ DONE"], "correct": true,
+              "label": "是 0 就跳到收尾",
+              "explain": "JZ = 零标志是 1 就跳。取到结尾记号 0 时 Z=1，正好跳去 DONE 停机，消息不打过头。" },
+            { "id": "s5b", "asm": ["JNZ DONE"], "correct": false,
+              "label": "不是 0 就跳到收尾",
+              "why": "条件弄反了：JNZ 是\"不是 0 才跳\"。第一个字符 'H' 不是 0，直接跳去停机——电传上什么都没有，一个字也打不出来。" },
+            { "id": "s5c", "asm": ["JMP DONE"], "correct": false,
+              "label": "不管三七二十一，跳去收尾",
+              "why": "JMP 是无条件跳转，程序刚开始就直接停机了。电传上一片空白，一格字都不会有。" }
+          ]
+        },
+        {
+          "id": "s6",
+          "goal": "把 A 里的字符交给电传输出子程序去发",
+          "hint": "子程序的名字叫 TTYOUT，调用完还要能回到下一行继续。",
+          "options": [
+            { "id": "s6a", "asm": ["CALL TTYOUT"], "correct": true,
+              "label": "调用电传输出子程序",
+              "explain": "CALL 会先把返回地址压进栈，再跳进 TTYOUT；子程序发完一个字符，RET 又把地址弹回来，接着执行 INR L。一去一回，正好发一个字符。" },
+            { "id": "s6b", "asm": ["JMP TTYOUT"], "correct": false,
+              "label": "直接跳进子程序",
+              "why": "JMP 不保存返回地址。TTYOUT 发完字符执行 RET 时，从空栈里弹出来的\"返回地址\"是 0，程序从头再跑一遍——电传会没完没了地打同一个字母 H。" },
+            { "id": "s6c", "asm": ["CALL BITDLY"], "correct": false,
+              "label": "调用延时子程序 BITDLY",
+              "why": "BITDLY 只负责等一个位时间，根本不碰电传。程序会一个字也不打地跑完整条消息，然后停机——电传上一片空白。" }
+          ]
+        },
+        {
+          "id": "s7",
+          "goal": "让指针往前挪一格，指到下一个字符",
+          "hint": "地址的低 8 位在 L 里，消息没有跨页。",
+          "options": [
+            { "id": "s7a", "asm": ["INR L"], "correct": true,
+              "label": "指针低位加一",
+              "explain": "INR L 把地址低位加一，下一圈 MOV A,M 取到的就是下一个字符。100H 的消息不会跨过 256 字节的页边界，加 L 就够了。" },
+            { "id": "s7b", "asm": ["DCR L"], "correct": false,
+              "label": "指针低位减一",
+              "why": "指针往回走。打完第一个 'H' 后指针退回 00FFH——消息前面是空内存，读出 0 就当到了结尾。电传上只打出一个 H 就停了。" },
+            { "id": "s7c", "asm": ["INR H"], "correct": false,
+              "label": "指针高位加一",
+              "why": "加错了字节：L 没动，H 却从 01H 加到 02H，指针指到 0200H 的空内存。电传只打出一个 H 就停机。" }
+          ]
+        },
+        {
+          "id": "s8",
+          "goal": "跳回循环开头，处理下一个字符",
+          "hint": "循环入口的标号是 NEXT，这一步是无条件的。",
+          "options": [
+            { "id": "s8a", "asm": ["JMP NEXT"], "correct": true,
+              "label": "跳回 NEXT，接着取下一个字符",
+              "explain": "JMP 无条件跳回 NEXT，取字符、测结尾、发字符、指针加一，周而复始——这就是循环。每转一圈，电传纸上多一个字母。" },
+            { "id": "s8b", "asm": ["JMP DONE"], "correct": false,
+              "label": "跳去收尾",
+              "why": "第一个 'H' 刚发出去就跳去停机了。电传纸上只有孤零零一个 H，HELLO WORLD 的后十个字符全都没了。" },
+            { "id": "s8c", "asm": ["JZ NEXT"], "correct": false,
+              "label": "零标志是 1 才跳回 NEXT",
+              "why": "用错了条件：INR L 刚把 L 从 00 加到 01，零标志是 0，JZ 不跳。程序顺着掉进下面的 TTYOUT 子程序里，把 'H' 又发了一遍，RET 还弹了空栈回到地址 0 从头再来——电传没完没了地打 H。" }
+          ]
+        }
+      ],
+      "successOutput": "HELLO WORLD"
+    }
+  ]
+}

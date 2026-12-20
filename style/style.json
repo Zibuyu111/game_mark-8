@@ -1,0 +1,841 @@
+{
+  "schemaVersion": 1,
+  "canvas": {
+    "width": 360,
+    "height": 480,
+    "exportScale": 2
+  },
+  "palette": [
+    {
+      "name": "ink",
+      "index": 0,
+      "hex": "#231C18"
+    },
+    {
+      "name": "paper",
+      "index": 1,
+      "hex": "#F3E7C9"
+    },
+    {
+      "name": "paper_sh",
+      "index": 2,
+      "hex": "#DCCB9F"
+    },
+    {
+      "name": "white",
+      "index": 3,
+      "hex": "#FCF6E8"
+    },
+    {
+      "name": "skin",
+      "index": 4,
+      "hex": "#F1C29A"
+    },
+    {
+      "name": "skin_sh",
+      "index": 5,
+      "hex": "#D08F62"
+    },
+    {
+      "name": "hair_blk",
+      "index": 6,
+      "hex": "#2E2622"
+    },
+    {
+      "name": "hair_brn",
+      "index": 7,
+      "hex": "#6A4630"
+    },
+    {
+      "name": "sky",
+      "index": 8,
+      "hex": "#A9D2E6"
+    },
+    {
+      "name": "sky_sh",
+      "index": 9,
+      "hex": "#7FB0CE"
+    },
+    {
+      "name": "shirt_y",
+      "index": 10,
+      "hex": "#E3A72E"
+    },
+    {
+      "name": "shirt_y_sh",
+      "index": 11,
+      "hex": "#B8791B"
+    },
+    {
+      "name": "shirt_gn",
+      "index": 12,
+      "hex": "#6E8C44"
+    },
+    {
+      "name": "shirt_gn_sh",
+      "index": 13,
+      "hex": "#4A662A"
+    },
+    {
+      "name": "shirt_rd",
+      "index": 14,
+      "hex": "#C0503A"
+    },
+    {
+      "name": "shirt_rd_sh",
+      "index": 15,
+      "hex": "#8C3425"
+    },
+    {
+      "name": "shirt_bl",
+      "index": 16,
+      "hex": "#4F86A6"
+    },
+    {
+      "name": "shirt_bl_sh",
+      "index": 17,
+      "hex": "#33607C"
+    },
+    {
+      "name": "denim",
+      "index": 18,
+      "hex": "#4A6382"
+    },
+    {
+      "name": "denim_sh",
+      "index": 19,
+      "hex": "#334862"
+    },
+    {
+      "name": "wood",
+      "index": 20,
+      "hex": "#A8743F"
+    },
+    {
+      "name": "wood_sh",
+      "index": 21,
+      "hex": "#77502C"
+    },
+    {
+      "name": "dusk_or",
+      "index": 22,
+      "hex": "#EE8F4C"
+    },
+    {
+      "name": "dusk_pu",
+      "index": 23,
+      "hex": "#94556E"
+    },
+    {
+      "name": "night",
+      "index": 24,
+      "hex": "#2C3450"
+    },
+    {
+      "name": "night_sh",
+      "index": 25,
+      "hex": "#1C2236"
+    },
+    {
+      "name": "metal",
+      "index": 26,
+      "hex": "#B5B2A6"
+    },
+    {
+      "name": "metal_sh",
+      "index": 27,
+      "hex": "#7D7B72"
+    },
+    {
+      "name": "gold",
+      "index": 28,
+      "hex": "#CFA64E"
+    },
+    {
+      "name": "led_red",
+      "index": 29,
+      "hex": "#F05A3C"
+    },
+    {
+      "name": "led_grn",
+      "index": 30,
+      "hex": "#86E060"
+    },
+    {
+      "name": "key",
+      "index": 31,
+      "hex": "#FF00FF"
+    }
+  ],
+  "fonts": {
+    "dialogue": {
+      "file": "C:/Windows/Fonts/simsun.ttc",
+      "index": 0,
+      "size": 12
+    },
+    "caption": {
+      "file": "C:/Windows/Fonts/simsun.ttc",
+      "index": 0,
+      "size": 12
+    },
+    "sfx": {
+      "file": "C:/Windows/Fonts/simhei.ttf",
+      "index": 0,
+      "size": 16
+    },
+    "code": {
+      "file": "C:/Windows/Fonts/simsun.ttc",
+      "index": 1,
+      "size": 12
+    }
+  },
+  "limits": {
+    "dialogueCharsPerBubble": 40,
+    "dialogueLines": 3,
+    "bubbleCharsPerLine": 16,
+    "captionChars": 30,
+    "sfxChars": 4,
+    "bubblesPerPanel": 2
+  },
+  "layouts": [
+    {
+      "id": "full",
+      "name": "整页大格",
+      "panels": [
+        {
+          "x": 8,
+          "y": 8,
+          "w": 344,
+          "h": 464
+        }
+      ]
+    },
+    {
+      "id": "row2",
+      "name": "横二格",
+      "panels": [
+        {
+          "x": 8,
+          "y": 8,
+          "w": 344,
+          "h": 229
+        },
+        {
+          "x": 8,
+          "y": 243,
+          "w": 344,
+          "h": 229
+        }
+      ]
+    },
+    {
+      "id": "row3",
+      "name": "横三格",
+      "panels": [
+        {
+          "x": 8,
+          "y": 8,
+          "w": 344,
+          "h": 150
+        },
+        {
+          "x": 8,
+          "y": 164,
+          "w": 344,
+          "h": 150
+        },
+        {
+          "x": 8,
+          "y": 320,
+          "w": 344,
+          "h": 152
+        }
+      ]
+    },
+    {
+      "id": "row4",
+      "name": "横四格",
+      "panels": [
+        {
+          "x": 8,
+          "y": 8,
+          "w": 344,
+          "h": 112
+        },
+        {
+          "x": 8,
+          "y": 126,
+          "w": 344,
+          "h": 112
+        },
+        {
+          "x": 8,
+          "y": 244,
+          "w": 344,
+          "h": 112
+        },
+        {
+          "x": 8,
+          "y": 362,
+          "w": 344,
+          "h": 110
+        }
+      ]
+    },
+    {
+      "id": "big2",
+      "name": "一大加二小",
+      "panels": [
+        {
+          "x": 8,
+          "y": 8,
+          "w": 344,
+          "h": 312
+        },
+        {
+          "x": 8,
+          "y": 326,
+          "w": 169,
+          "h": 146
+        },
+        {
+          "x": 183,
+          "y": 326,
+          "w": 169,
+          "h": 146
+        }
+      ]
+    },
+    {
+      "id": "big3",
+      "name": "一大加三小",
+      "panels": [
+        {
+          "x": 8,
+          "y": 8,
+          "w": 344,
+          "h": 318
+        },
+        {
+          "x": 8,
+          "y": 332,
+          "w": 110,
+          "h": 140
+        },
+        {
+          "x": 125,
+          "y": 332,
+          "w": 110,
+          "h": 140
+        },
+        {
+          "x": 242,
+          "y": 332,
+          "w": 110,
+          "h": 140
+        }
+      ]
+    },
+    {
+      "id": "col2",
+      "name": "竖二格",
+      "panels": [
+        {
+          "x": 8,
+          "y": 8,
+          "w": 169,
+          "h": 464
+        },
+        {
+          "x": 183,
+          "y": 8,
+          "w": 169,
+          "h": 464
+        }
+      ]
+    },
+    {
+      "id": "big22",
+      "name": "左大右二下一宽",
+      "panels": [
+        {
+          "x": 8,
+          "y": 8,
+          "w": 229,
+          "h": 306
+        },
+        {
+          "x": 243,
+          "y": 8,
+          "w": 109,
+          "h": 150
+        },
+        {
+          "x": 243,
+          "y": 164,
+          "w": 109,
+          "h": 150
+        },
+        {
+          "x": 8,
+          "y": 320,
+          "w": 344,
+          "h": 152
+        }
+      ]
+    }
+  ],
+  "shots": [
+    "wide",
+    "medium",
+    "close",
+    "up",
+    "insert"
+  ],
+  "characters": [
+    {
+      "id": "player",
+      "name": "你",
+      "sheet": "style/cast/player.png",
+      "poses": [
+        "stand",
+        "sit",
+        "point",
+        "crouch",
+        "raise",
+        "bend"
+      ],
+      "faces": [
+        "neutral",
+        "curious",
+        "focus",
+        "worry",
+        "surprise",
+        "proud",
+        "regret",
+        "tired"
+      ],
+      "facing": [
+        "front",
+        "side",
+        "back"
+      ],
+      "sheetGrid": {
+        "cellW": 72,
+        "cellH": 112,
+        "blocks": {
+          "front": [
+            0,
+            0
+          ],
+          "side": [
+            0,
+            8
+          ],
+          "back": [
+            0,
+            16
+          ]
+        }
+      },
+      "look": {
+        "hair": "short",
+        "hairColor": "hair_brn",
+        "skin": "skin",
+        "top": "shirt_y",
+        "topSh": "shirt_y_sh",
+        "bottom": "denim",
+        "glasses": "round",
+        "build": "normal",
+        "age": "young"
+      },
+      "spriteHeight": 64
+    },
+    {
+      "id": "ray",
+      "name": "雷",
+      "sheet": "style/cast/ray.png",
+      "poses": [
+        "stand",
+        "sit",
+        "point",
+        "crouch",
+        "raise",
+        "bend"
+      ],
+      "faces": [
+        "neutral",
+        "curious",
+        "focus",
+        "worry",
+        "surprise",
+        "proud",
+        "regret",
+        "tired"
+      ],
+      "facing": [
+        "front",
+        "side",
+        "back"
+      ],
+      "sheetGrid": {
+        "cellW": 72,
+        "cellH": 112,
+        "blocks": {
+          "front": [
+            0,
+            0
+          ],
+          "side": [
+            0,
+            8
+          ],
+          "back": [
+            0,
+            16
+          ]
+        }
+      },
+      "look": {
+        "hair": "bald",
+        "hairColor": "paper_sh",
+        "skin": "skin",
+        "top": "shirt_gn",
+        "topSh": "shirt_gn_sh",
+        "bottom": "denim_sh",
+        "glasses": "square",
+        "build": "normal",
+        "age": "old",
+        "beard": true
+      },
+      "spriteHeight": 64
+    },
+    {
+      "id": "sal",
+      "name": "萨尔",
+      "sheet": "style/cast/sal.png",
+      "poses": [
+        "stand",
+        "sit",
+        "point",
+        "crouch",
+        "raise",
+        "bend"
+      ],
+      "faces": [
+        "neutral",
+        "curious",
+        "focus",
+        "worry",
+        "surprise",
+        "proud",
+        "regret",
+        "tired"
+      ],
+      "facing": [
+        "front",
+        "side",
+        "back"
+      ],
+      "sheetGrid": {
+        "cellW": 72,
+        "cellH": 112,
+        "blocks": {
+          "front": [
+            0,
+            0
+          ],
+          "side": [
+            0,
+            8
+          ],
+          "back": [
+            0,
+            16
+          ]
+        }
+      },
+      "look": {
+        "hair": "bald",
+        "hairColor": "hair_blk",
+        "skin": "skin",
+        "top": "shirt_rd",
+        "topSh": "shirt_rd_sh",
+        "bottom": "denim_sh",
+        "glasses": "none",
+        "build": "stocky",
+        "age": "mid",
+        "mustache": true
+      },
+      "spriteHeight": 64
+    },
+    {
+      "id": "dana",
+      "name": "黛娜",
+      "sheet": "style/cast/dana.png",
+      "poses": [
+        "stand",
+        "sit",
+        "point",
+        "crouch",
+        "raise",
+        "bend"
+      ],
+      "faces": [
+        "neutral",
+        "curious",
+        "focus",
+        "worry",
+        "surprise",
+        "proud",
+        "regret",
+        "tired"
+      ],
+      "facing": [
+        "front",
+        "side",
+        "back"
+      ],
+      "sheetGrid": {
+        "cellW": 72,
+        "cellH": 112,
+        "blocks": {
+          "front": [
+            0,
+            0
+          ],
+          "side": [
+            0,
+            8
+          ],
+          "back": [
+            0,
+            16
+          ]
+        }
+      },
+      "look": {
+        "hair": "ponytail",
+        "hairColor": "gold",
+        "skin": "skin",
+        "top": "shirt_bl",
+        "topSh": "shirt_bl_sh",
+        "bottom": "denim",
+        "glasses": "none",
+        "build": "slim",
+        "age": "young"
+      },
+      "spriteHeight": 64
+    }
+  ],
+  "scenes": [
+    {
+      "id": "newsstand_dusk",
+      "name": "报摊·黄昏",
+      "image": "style/scenes/newsstand_dusk.png",
+      "ground": 440
+    },
+    {
+      "id": "kitchen_day",
+      "name": "厨房·白天",
+      "image": "style/scenes/kitchen_day.png",
+      "ground": 448,
+      "fgTop": 331
+    },
+    {
+      "id": "club_room",
+      "name": "无线电俱乐部",
+      "image": "style/scenes/club_room.png",
+      "ground": 450,
+      "fgTop": 387
+    },
+    {
+      "id": "bedroom_night",
+      "name": "卧室书桌·夜",
+      "image": "style/scenes/bedroom_night.png",
+      "ground": 440,
+      "fgTop": 333
+    },
+    {
+      "id": "mailbox_day",
+      "name": "街边邮筒·白天",
+      "image": "style/scenes/mailbox_day.png",
+      "ground": 440
+    },
+    {
+      "id": "surplus_shop",
+      "name": "处理品商店",
+      "image": "style/scenes/surplus_shop.png",
+      "ground": 455,
+      "fgTop": 377
+    },
+    {
+      "id": "yard_sale",
+      "name": "车库甩卖",
+      "image": "style/scenes/yard_sale.png",
+      "ground": 460,
+      "fgTop": 349
+    },
+    {
+      "id": "campus_lab",
+      "name": "大学机房",
+      "image": "style/scenes/campus_lab.png",
+      "ground": 390
+    },
+    {
+      "id": "parts_market",
+      "name": "零件市场",
+      "image": "style/scenes/parts_market.png",
+      "ground": 455,
+      "fgTop": 380
+    },
+    {
+      "id": "workbench",
+      "name": "工作台",
+      "image": "style/scenes/workbench.png",
+      "ground": 470,
+      "fgTop": 300
+    },
+    {
+      "id": "desk_wall",
+      "name": "书桌前的墙",
+      "image": "style/scenes/desk_wall.png",
+      "ground": 445,
+      "fgTop": 300
+    },
+    {
+      "id": "bedroom_dawn",
+      "name": "卧室·清晨",
+      "image": "style/scenes/bedroom_dawn.png",
+      "ground": 440,
+      "fgTop": 333
+    }
+  ],
+  "props": [
+    {
+      "id": "booklet",
+      "name": "设计手册",
+      "image": "style/props/booklet.png"
+    },
+    {
+      "id": "magazine",
+      "name": "杂志",
+      "image": "style/props/magazine.png"
+    },
+    {
+      "id": "chip8008",
+      "name": "8008 芯片",
+      "image": "style/props/chip8008.png"
+    },
+    {
+      "id": "chip1101",
+      "name": "1101 内存芯片",
+      "image": "style/props/chip1101.png"
+    },
+    {
+      "id": "pcb",
+      "name": "电路板",
+      "image": "style/props/pcb.png"
+    },
+    {
+      "id": "pcb_stack",
+      "name": "一摞电路板",
+      "image": "style/props/pcb_stack.png"
+    },
+    {
+      "id": "teletype",
+      "name": "电传打字机",
+      "image": "style/props/teletype.png"
+    },
+    {
+      "id": "front_panel",
+      "name": "前面板",
+      "image": "style/props/front_panel.png"
+    },
+    {
+      "id": "soldering_iron",
+      "name": "电烙铁",
+      "image": "style/props/soldering_iron.png"
+    },
+    {
+      "id": "solder_spool",
+      "name": "焊锡卷",
+      "image": "style/props/solder_spool.png"
+    },
+    {
+      "id": "pliers",
+      "name": "尖嘴钳",
+      "image": "style/props/pliers.png"
+    },
+    {
+      "id": "multimeter",
+      "name": "万用表",
+      "image": "style/props/multimeter.png"
+    },
+    {
+      "id": "parts_box",
+      "name": "分格零件盒",
+      "image": "style/props/parts_box.png"
+    },
+    {
+      "id": "parts_bin",
+      "name": "散件箱",
+      "image": "style/props/parts_bin.png"
+    },
+    {
+      "id": "paper_tape",
+      "name": "纸带",
+      "image": "style/props/paper_tape.png"
+    },
+    {
+      "id": "typed_sheet",
+      "name": "打好的纸",
+      "image": "style/props/typed_sheet.png"
+    },
+    {
+      "id": "pencil",
+      "name": "铅笔",
+      "image": "style/props/pencil.png"
+    },
+    {
+      "id": "graph_paper",
+      "name": "方格纸",
+      "image": "style/props/graph_paper.png"
+    },
+    {
+      "id": "envelope",
+      "name": "信封",
+      "image": "style/props/envelope.png"
+    },
+    {
+      "id": "money_jar",
+      "name": "存钱罐",
+      "image": "style/props/money_jar.png"
+    },
+    {
+      "id": "radio_old",
+      "name": "旧收音机",
+      "image": "style/props/radio_old.png"
+    },
+    {
+      "id": "telephone",
+      "name": "电话",
+      "image": "style/props/telephone.png"
+    },
+    {
+      "id": "reel_drive",
+      "name": "磁带机",
+      "image": "style/props/reel_drive.png"
+    },
+    {
+      "id": "toolbox",
+      "name": "工具箱",
+      "image": "style/props/toolbox.png"
+    },
+    {
+      "id": "chair",
+      "name": "木椅",
+      "image": "style/props/chair.png"
+    }
+  ]
+}

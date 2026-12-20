@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>验收说明：怎么打开和游玩</title><style>
+:root{--paper:#f2e6c9;--cream:#faf3e0;--sand:#d9be8c;--brown:#5b3220;--ink:#2a1a12;--orange:#d96c2a;
+--green:#2f5d3a;--red:#c8322b;--gold:#e0a83c;--gray:#6b6259}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 "Microsoft YaHei","PingFang SC","SimSun",system-ui,sans-serif}
+header{background:var(--brown);color:var(--cream);padding:22px 36px 18px}
+header h1{margin:0 0 6px;font-size:26px;letter-spacing:1px}
+header .sub{opacity:.9}
+nav{background:var(--sand);padding:8px 36px;font-size:14px}
+nav a{color:var(--brown);margin-right:18px;text-decoration:none;border-bottom:1px dotted var(--brown)}
+nav a.here{font-weight:700;border-bottom:none}
+main{max-width:1180px;margin:0 auto;padding:24px 28px 60px}
+h2{font-size:20px;margin:40px 0 14px;padding-left:10px;border-left:5px solid var(--orange)}
+h3{font-size:17px;margin:22px 0 10px}
+.card{background:var(--cream);border:1px solid var(--sand);border-radius:6px;padding:14px 18px;margin:12px 0}
+.act{border-left:6px solid var(--orange)}
+.page{display:grid;grid-template-columns:230px 1fr;gap:18px;align-items:start}
+.page.nopic{grid-template-columns:1fr}
+.page img{width:230px;image-rendering:pixelated;border:2px solid var(--brown);background:#fff}
+.thumb{width:120px;image-rendering:pixelated;border:2px solid var(--brown);vertical-align:top}
+.missing{width:230px;height:307px;display:flex;align-items:center;justify-content:center;text-align:center;
+background:repeating-linear-gradient(45deg,var(--paper),var(--paper) 8px,var(--sand) 8px,var(--sand) 16px);
+border:2px dashed var(--brown);color:var(--brown);font-weight:700;padding:10px}
+.pid{font-weight:700;font-size:17px;margin-right:8px}
+.badge{display:inline-block;padding:0 8px;border-radius:10px;font-size:12px;font-weight:700;color:#fff;vertical-align:2px;margin-right:6px}
+.b-feedback{background:var(--red)}.b-end{background:var(--brown)}.b-start{background:var(--green)}
+.b-story{background:var(--green)}.b-knowledge{background:var(--orange)}.b-code{background:var(--brown)}
+.b-史实{background:var(--green)}.b-演绎{background:var(--gray)}
+.b-verified{background:var(--green)}.b-disputed{background:var(--red)}
+.meta{color:var(--gray);font-size:13px}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.panel{border:1px solid var(--sand);border-radius:5px;padding:10px 12px;background:#fff8ea}
+.panel .ph{font-weight:700}
+.picture{color:var(--brown);margin:4px 0}
+.t{margin:4px 0;padding:4px 10px;border-radius:12px;display:inline-block}
+.t.caption{background:var(--paper);border:1px solid var(--sand);border-radius:4px}
+.t.dialogue{background:#fff;border:1px solid var(--brown)}
+.t.dialogue .who{color:var(--orange);margin-right:4px}
+.t.sfx{background:var(--ink);color:var(--gold);font-weight:700;letter-spacing:2px}
+table{border-collapse:collapse;width:100%;background:var(--cream);font-size:14px}
+th,td{border:1px solid var(--sand);padding:6px 10px;vertical-align:top;text-align:left}
+th{background:var(--sand)}
+.opt{display:block;margin:2px 0}
+.ok{color:var(--green);font-weight:700}.bad{color:var(--red);font-weight:700}
+.explain{color:var(--red)}
+.kcard{border-left:5px solid var(--green)}
+.kcard.演绎{border-left-color:var(--gray)}
+.fact{font-size:14px;margin:3px 0}
+.sources{font-size:13px;color:var(--gray);margin:2px 0 6px 18px}
+.placeholder{border:2px dashed var(--orange);background:#fff3df;padding:12px 16px;margin:10px 0}
+kbd{background:#fff;border:1px solid var(--brown);border-bottom-width:3px;border-radius:4px;padding:0 7px;font:13px/1.6 Consolas,monospace}
+.keys td:first-child{white-space:nowrap}
+.results code{overflow-wrap:anywhere}
+footer{color:var(--gray);font-size:13px;text-align:center;padding:20px}
+details summary{cursor:pointer;font-weight:700;color:var(--brown)}
+ul.ops{margin:4px 0}
+.big{width:100%;max-width:720px;image-rendering:pixelated;border:3px solid var(--brown);background:#fff;display:block}
+figure{margin:0}
+figcaption{margin-top:8px}
+</style></head><body><header><h1>验收说明：怎么打开和游玩</h1></header><nav><a href="01-script.html">剧本</a><a href="02-act1.html">第一幕·起</a><a href="03-act2.html">第二幕·承</a><a href="04-act3.html">第三幕·转</a><a href="05-act4.html">第四幕·合</a><a href="06-final.html" class="here">验收说明</a></nav><main><h2>一、怎么打开和游玩</h2><div class="card"><p>下载 <a href="../out/Mark8Comic-win64.zip">Windows 64 位发行包</a>，解压整个文件夹，再双击里面的 <code>Mark8Comic.exe</code>。</p></div><div class="card"><p>工程源码见 <a href="../out/Mark8Comic-unity.zip">Unity 源码包</a>（不含编辑器缓存）。用 Unity Hub 以 <code>2022.3.62f3c1</code> 打开工程，进入 <code>Assets/Scenes/Main.unity</code> 后点击 Play。</p><p>你是一个 1974 年爱倒腾电脑的年轻人。从一本设计手册开始，凑元件、焊接、调试，最后用 Intel 8008 汇编让电传打字机打出 <code>HELLO WORLD</code>。</p><p>Windows 版进度自动写入 <code>%USERPROFILE%/AppData/LocalLow/Mark8Comic/Mark8Comic/mark8comic/save.json</code>。再次启动会续读，也可以在菜单里重置。</p></div><h2>二、操作说明</h2><table class="keys"><tr><th>按键</th><th>作用</th></tr><tr><td><kbd>→</kbd> 或 <kbd>Enter</kbd> 或 <kbd>Space</kbd></td><td>向后翻页，进入下一步</td></tr><tr><td><kbd>←</kbd></td><td>向前翻回去</td></tr><tr><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd></td><td>出现选项时，选对应的那一项（也可以用鼠标点）</td></tr><tr><td><kbd>Esc</kbd></td><td>打开菜单，可访问章节、知识卡集等功能</td></tr><tr><td><kbd>F5</kbd></td><td>在编程面板运行程序</td></tr><tr><td><kbd>F11</kbd> 或 <kbd>Alt</kbd> + <kbd>Enter</kbd></td><td>在全屏与窗口之间切换</td></tr></table><div class="card"><p><b>选错了怎么办：</b>没有死路，也没有数值。选错会先进一小段"在故事里出了岔子"的分镜，旁白点明原因，看完回到选项重选。</p><p>第三幕搬回电传后，继续翻页会打开装机台。把 8008、1101 内存和前面板拖进对应位置，再把 Mark-8 串行输出拖到 TTY 输入。</p><p>终章在稿纸上键入 8008 汇编，可以打开指令提示或指令练习。运行后，电传逐字打印输出。打出 <code>HELLO WORLD</code> 并停机即可继续，通关后解锁自由编写。</p><p><b>知识卡：</b>翻到某些页会解锁，先看一句话版，点开看深入版；标"史实"的都有出处（见剧本审稿页的史实标注）。</p></div><h2>三、内容规模</h2><p>4 幕，30 页，57 格，9 个互动节点，9 张知识卡。终章的程序在 <code>program/program.json</code>。</p><p><a href="../out/branch-map.png">分支图</a> · <a href="../out/sources.md">史实出处清单</a></p><h2>四、测试结论</h2><p>装机与汇编交互版。Windows 成品重新构建并从发行 ZIP 解压运行。</p><table class="results"><thead><tr><th>项目</th><th>检查方式</th><th>结果</th></tr></thead><tbody><tr><th scope="row">Windows 发行包</th><td><code>tools/make_zip.py build</code></td><td>Unity 2022.3.62f3c1 构建成功，发行压缩包通过完整性检查。</td></tr><tr><th scope="row">Windows 成品自动通关</th><td><code>Mark8Comic.exe -mark8-smoke</code></td><td>解压后运行，退出码 0。用拖拽装好部件并连上 TTY，再键入并运行 8008 主程序。打印 HELLO WORLD 后进入结局，自由编写也能运行示例。抽查了 1280×720 的装机和打印截图。</td></tr><tr><th scope="row">Unity 源码包</th><td><code>tools/make_zip.py unity</code></td><td>源码包通过完整性检查，含装机台资产、剧情稿纸和新版玩法的源码。</td></tr><tr><th scope="row">Unity 运行测试</th><td><code>tools/unity_gate.ps1 -Mode playmode -Graphics</code></td><td>12 项常规运行测试通过，独立截图用例未包含在本次运行中。测试覆盖错放零件、提前接线、恢复装机进度、恢复汇编草稿和汇编错误后的重试。</td></tr><tr><th scope="row">剧本与打包素材</th><td><code>tools/check_story.py、tools/export_unity.py</code></td><td>剧本结构检查通过。导出 30 张漫画页、5 张装机台道具贴图、19 张界面贴图和 7 个音效。</td></tr></tbody></table><h2>五、目录与常用命令</h2><table><tr><th>位置</th><th>内容</th></tr><tr><td><code>docs/</code></td><td>brief.md（制作约定）、json-schemas.md（五个 JSON 的结构）</td></tr><tr><td><code>story/</code>、<code>program/</code>、<code>research/</code>、<code>style/</code></td><td>剧本、终章程序、史实、画风和素材</td></tr><tr><td><code>pages/</code></td><td>页图 act1..act4/pNN.png，生成它们的脚本在 pages/src/</td></tr><tr><td><code>sfx/</code></td><td>音效 wav 和 sfx.json</td></tr><tr><td><code>review/</code></td><td>这六页审稿页</td></tr><tr><td><code>Unity/</code></td><td>Unity 工程根；<code>core.tests/</code> 是 dotnet 测试工程</td></tr><tr><td><code>out/</code></td><td>zip、分支图、出处清单</td></tr><tr><td><code>tools/</code></td><td>画图库 pixelkit.py、各检查脚本、导出和打包脚本</td></tr></table><p class="meta">修改剧本中的画面后，运行 <code>zcode-python -B -X utf8 tools/render_pages.py p03</code>，再运行 <code>zcode-python -B -X utf8 tools/check_page.py pages/act1/p03.png --page p03</code>。全部素材导进 Unity：<code>zcode-python -B -X utf8 tools/export_unity.py</code>。</p></main><footer>由 tools/build_review.py 生成于 2026-12-20 13:15</footer></body></html>

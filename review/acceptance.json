@@ -1,0 +1,30 @@
+{
+  "summary": "装机与汇编交互版。Windows 成品重新构建并从发行 ZIP 解压运行。",
+  "checks": [
+    {
+      "title": "Windows 发行包",
+      "command": "tools/make_zip.py build",
+      "result": "Unity 2022.3.62f3c1 构建成功，发行压缩包通过完整性检查。"
+    },
+    {
+      "title": "Windows 成品自动通关",
+      "command": "Mark8Comic.exe -mark8-smoke",
+      "result": "解压后运行，退出码 0。用拖拽装好部件并连上 TTY，再键入并运行 8008 主程序。打印 HELLO WORLD 后进入结局，自由编写也能运行示例。抽查了 1280×720 的装机和打印截图。"
+    },
+    {
+      "title": "Unity 源码包",
+      "command": "tools/make_zip.py unity",
+      "result": "源码包通过完整性检查，含装机台资产、剧情稿纸和新版玩法的源码。"
+    },
+    {
+      "title": "Unity 运行测试",
+      "command": "tools/unity_gate.ps1 -Mode playmode -Graphics",
+      "result": "12 项常规运行测试通过，独立截图用例未包含在本次运行中。测试覆盖错放零件、提前接线、恢复装机进度、恢复汇编草稿和汇编错误后的重试。"
+    },
+    {
+      "title": "剧本与打包素材",
+      "command": "tools/check_story.py、tools/export_unity.py",
+      "result": "剧本结构检查通过。导出 30 张漫画页、5 张装机台道具贴图、19 张界面贴图和 7 个音效。"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1, "id": "probe2", "title": "probe2", "lang": "zh-CN", "startPage": "ps1",
+  "acts": [
+    { "id": "act1", "name": "起", "pages": ["ps1", "ps2", "ps3", "ps4", "ps5", "ps6", "ps7", "ps8", "ps9", "ps10"] }
+  ],
+  "pages": {
+    "ps1": { "act": "act1", "layout": "full", "panels": [
+      { "id": "ps1a", "shot": "medium", "scene": "bedroom_night", "cast": [{ "who": "player", "pose": "sit", "face": "focus" }],
+        "props": ["booklet", "money_jar", "graph_paper"],
+        "stage": { "cast": [{ "x": 170, "y": 470, "facing": "front", "scale": 2 }],
+          "props": [{ "x": 280, "y": 330, "scale": 1 }, { "x": 80, "y": 330, "scale": 1 }, { "x": 170, "y": 335, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "f1" }, { "kind": "caption", "text": "full medium y470默认" }] }
+    ], "next": "ps2" },
+    "ps2": { "act": "act1", "layout": "full", "panels": [
+      { "id": "ps2a", "shot": "medium", "scene": "bedroom_night", "cast": [{ "who": "player", "pose": "sit", "face": "focus" }],
+        "props": ["booklet", "money_jar", "graph_paper"],
+        "stage": { "cast": [{ "x": 170, "y": 458, "facing": "front", "scale": 2 }],
+          "props": [{ "x": 280, "y": 380, "scale": 1 }, { "x": 80, "y": 380, "scale": 1 }, { "x": 170, "y": 385, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "f2" }, { "kind": "caption", "text": "full medium y458 道具380" }] }
+    ], "next": "ps3" },
+    "ps3": { "act": "act1", "layout": "full", "panels": [
+      { "id": "ps3a", "shot": "wide", "scene": "bedroom_night", "cast": [{ "who": "player", "pose": "stand", "face": "proud" }],
+        "props": ["money_jar"],
+        "stage": { "cast": [{ "x": 170, "y": 448, "facing": "front", "scale": 1 }],
+          "props": [{ "x": 260, "y": 330, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "f3" }, { "kind": "caption", "text": "full wide y448默认" }] }
+    ], "next": "ps4" },
+    "ps4": { "act": "act1", "layout": "full", "panels": [
+      { "id": "ps4a", "shot": "medium", "scene": "workbench", "cast": [{ "who": "player", "pose": "bend", "face": "focus" }],
+        "props": ["pcb", "soldering_iron", "solder_spool"],
+        "stage": { "cast": [{ "x": 150, "y": 458, "facing": "front", "scale": 2 }],
+          "props": [{ "x": 270, "y": 400, "scale": 1 }, { "x": 310, "y": 405, "scale": 1 }, { "x": 90, "y": 405, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "f4" }, { "kind": "caption", "text": "workbench full medium y458" }] }
+    ], "next": "ps5" },
+    "ps5": { "act": "act1", "layout": "full", "panels": [
+      { "id": "ps5a", "shot": "medium", "scene": "bedroom_dawn", "cast": [{ "who": "player", "pose": "stand", "face": "proud" }],
+        "props": ["teletype", "paper_tape"],
+        "stage": { "cast": [{ "x": 130, "y": 458, "facing": "front", "scale": 2 }],
+          "props": [{ "x": 270, "y": 380, "scale": 1 }, { "x": 200, "y": 385, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "f5" }, { "kind": "caption", "text": "dawn full medium y458" }] }
+    ], "next": "ps6" },
+    "ps6": { "act": "act1", "layout": "row2", "panels": [
+      { "id": "ps6a", "shot": "medium", "scene": "bedroom_night", "cast": [{ "who": "player", "pose": "sit", "face": "focus" }],
+        "props": ["graph_paper", "pencil"],
+        "stage": { "cast": [{ "x": 170, "y": 470, "facing": "front", "scale": 2 }],
+          "props": [{ "x": 270, "y": 210, "scale": 1 }, { "x": 310, "y": 218, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "r2a" }, { "kind": "caption", "text": "row2上 bedroom y470 道具210" }] },
+      { "id": "ps6b", "shot": "medium", "scene": "kitchen_day", "cast": [{ "who": "player", "pose": "sit", "face": "curious" }],
+        "props": ["magazine"],
+        "stage": { "cast": [{ "x": 170, "y": 470, "facing": "front", "scale": 2 }],
+          "props": [{ "x": 270, "y": 450, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "r2b" }, { "kind": "caption", "text": "row2下 kitchen y470 道具450" }] }
+    ], "next": "ps7" },
+    "ps7": { "act": "act1", "layout": "row3", "panels": [
+      { "id": "ps7a", "shot": "wide", "scene": "parts_market", "cast": [{ "who": "player", "pose": "stand", "face": "curious" }, { "who": "sal", "pose": "stand", "face": "neutral" }],
+        "props": ["chip1101", "parts_bin"],
+        "stage": { "cast": [{ "x": 110, "y": 448, "facing": "front", "scale": 1 }, { "x": 250, "y": 470, "facing": "side", "flip": true, "scale": 1 }],
+          "props": [{ "x": 250, "y": 130, "scale": 1 }, { "x": 90, "y": 135, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "r3a" }, { "kind": "caption", "text": "row3上 market wide 道具130" }] },
+      { "id": "ps7b", "shot": "wide", "scene": "surplus_shop", "cast": [{ "who": "player", "pose": "stand", "face": "curious" }, { "who": "ray", "pose": "stand", "face": "neutral" }],
+        "props": ["toolbox"],
+        "stage": { "cast": [{ "x": 110, "y": 448, "facing": "front", "scale": 1 }, { "x": 260, "y": 470, "facing": "side", "flip": true, "scale": 1 }],
+          "props": [{ "x": 250, "y": 295, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "r3b" }, { "kind": "caption", "text": "row3中 shop wide 道具295" }] },
+      { "id": "ps7c", "shot": "wide", "scene": "yard_sale", "cast": [{ "who": "ray", "pose": "stand", "face": "neutral" }, { "who": "player", "pose": "stand", "face": "curious" }],
+        "props": ["teletype", "radio_old"],
+        "stage": { "cast": [{ "x": 250, "y": 470, "facing": "side", "flip": true, "scale": 1 }, { "x": 110, "y": 455, "facing": "front", "scale": 1 }],
+          "props": [{ "x": 240, "y": 450, "scale": 1 }, { "x": 130, "y": 455, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "r3c" }, { "kind": "caption", "text": "row3下 yard wide y455/470" }] }
+    ], "next": "ps8" },
+    "ps8": { "act": "act1", "layout": "row3", "panels": [
+      { "id": "ps8a", "shot": "medium", "scene": "desk_wall", "cast": [{ "who": "player", "pose": "sit", "face": "focus" }],
+        "props": ["front_panel"],
+        "stage": { "cast": [{ "x": 180, "y": 470, "facing": "front", "scale": 2 }],
+          "props": [{ "x": 270, "y": 450, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "r3d" }, { "kind": "caption", "text": "row3下 desk_wall medium" }] },
+      { "id": "ps8b", "shot": "wide", "scene": "campus_lab", "cast": [{ "who": "dana", "pose": "stand", "face": "neutral" }, { "who": "player", "pose": "stand", "face": "curious" }],
+        "props": ["teletype"],
+        "stage": { "cast": [{ "x": 240, "y": 448, "facing": "side", "flip": true, "scale": 1 }, { "x": 100, "y": 448, "facing": "front", "scale": 1 }],
+          "props": [{ "x": 300, "y": 440, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "r3e" }, { "kind": "caption", "text": "row3下 campus wide" }] },
+      { "id": "ps8c", "shot": "insert", "scene": "bedroom_night", "props": ["front_panel"],
+        "stage": { "props": [{ "x": 180, "y": 130, "scale": 2 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "r3f" }, { "kind": "caption", "text": "row3下 insert front_panel x2" }] }
+    ], "next": "ps9" },
+    "ps9": { "act": "act1", "layout": "row2", "panels": [
+      { "id": "ps9a", "shot": "close", "scene": "workbench", "cast": [{ "who": "player", "pose": "bend", "face": "focus" }],
+        "props": ["pcb"],
+        "stage": { "cast": [{ "x": 180, "y": 280, "facing": "front", "scale": 3 }],
+          "props": [{ "x": 270, "y": 200, "scale": 2 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "c1" }, { "kind": "caption", "text": "row2上 close y280" }] },
+      { "id": "ps9b", "shot": "up", "scene": "bedroom_night", "cast": [{ "who": "player", "pose": "raise", "face": "surprise" }],
+        "stage": { "cast": [{ "x": 180, "y": 470, "facing": "front", "scale": 2 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "c2" }, { "kind": "caption", "text": "row2下 up y470" }] }
+    ], "next": "ps10" },
+    "ps10": { "act": "act1", "layout": "big22", "panels": [
+      { "id": "ps10a", "shot": "medium", "scene": "bedroom_night", "cast": [{ "who": "player", "pose": "sit", "face": "proud" }],
+        "stage": { "cast": [{ "x": 120, "y": 470, "facing": "front", "scale": 2 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "b1" }, { "kind": "caption", "text": "big22左大 medium" }] },
+      { "id": "ps10b", "shot": "insert", "scene": "bedroom_night", "props": ["chip8008"],
+        "stage": { "props": [{ "x": 297, "y": 130, "scale": 3 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "b2" }] },
+      { "id": "ps10c", "shot": "insert", "scene": "bedroom_night", "props": ["chip1101"],
+        "stage": { "props": [{ "x": 297, "y": 290, "scale": 3 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "b3" }] },
+      { "id": "ps10d", "shot": "wide", "scene": "mailbox_day", "cast": [{ "who": "player", "pose": "stand", "face": "neutral" }],
+        "props": ["envelope"],
+        "stage": { "cast": [{ "x": 120, "y": 448, "facing": "front", "scale": 1 }],
+          "props": [{ "x": 280, "y": 430, "scale": 1 }] },
+        "picture": "probe", "texts": [{ "kind": "sfx", "text": "b4" }, { "kind": "caption", "text": "big22下宽 mailbox" }] }
+    ], "next": "END" }
+  },
+  "nodes": {}, "cards": {},
+  "ending": { "page": "ps10", "epilogue": { "default": "probe", "variants": [] } }
+}

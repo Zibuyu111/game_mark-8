@@ -1,0 +1,24 @@
+{
+    "name": "Mark8Comic.Tests.PlayMode",
+    "rootNamespace": "Mark8Comic.Tests.PlayMode",
+    "references": [
+        "Mark8Comic.Core",
+        "Mark8Comic.Runtime",
+        "BookPageCurl",
+        "UnityEngine.UI",
+        "UnityEngine.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

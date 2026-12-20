@@ -1,0 +1,2337 @@
+{
+  "schemaVersion": 1,
+  "id": "mark8-hello-world",
+  "title": "从一本手册到 HELLO WORLD",
+  "lang": "zh-CN",
+  "startPage": "p01",
+  "acts": [
+    {
+      "id": "act1",
+      "name": "起",
+      "pages": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p06x",
+        "p07"
+      ]
+    },
+    {
+      "id": "act2",
+      "name": "承",
+      "pages": [
+        "p08",
+        "p09",
+        "p09x",
+        "p10",
+        "p11",
+        "p12",
+        "p13",
+        "p13x",
+        "p14",
+        "p15"
+      ]
+    },
+    {
+      "id": "act3",
+      "name": "转",
+      "pages": [
+        "p16",
+        "p17",
+        "p17x",
+        "p18",
+        "p19",
+        "p19x",
+        "p20"
+      ]
+    },
+    {
+      "id": "act4",
+      "name": "合",
+      "pages": [
+        "p21",
+        "p21x",
+        "p22",
+        "p23",
+        "p24"
+      ]
+    }
+  ],
+  "pages": {
+    "p01": {
+      "act": "act1",
+      "layout": "full",
+      "panels": [
+        {
+          "id": "p01a",
+          "shot": "wide",
+          "scene": "newsstand_dusk",
+          "cast": [
+            {
+              "who": "sal",
+              "pose": "point",
+              "face": "proud"
+            },
+            {
+              "who": "player",
+              "pose": "raise",
+              "face": "surprise"
+            }
+          ],
+          "props": [
+            "magazine"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "at": "right",
+                "scale": 3
+              },
+              {
+                "at": "left",
+                "scale": 3,
+                "facing": "side"
+              }
+            ],
+            "props": [
+              {
+                "x": 150,
+                "y": 440,
+                "scale": 3
+              }
+            ]
+          },
+          "picture": "封面。黄昏的报摊前，你举着刚买来的杂志，眼睛瞪得溜圆；老板萨尔在摊子后面得意地指着杂志封面。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "从一本手册到 HELLO WORLD"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "自己装一台小电脑？就凭一本杂志？"
+            }
+          ]
+        }
+      ],
+      "next": "p02"
+    },
+    "p02": {
+      "act": "act1",
+      "layout": "row3",
+      "panels": [
+        {
+          "id": "p02a",
+          "shot": "medium",
+          "scene": "newsstand_dusk",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "magazine"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true,
+                "at": "left"
+              }
+            ],
+            "props": [
+              {
+                "x": 270,
+                "y": 150,
+                "scale": 2
+              }
+            ]
+          },
+          "picture": "你站在报摊前，低着头一页一页地翻杂志。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "1974 年 7 月，《Radio-Electronics》。"
+            }
+          ]
+        },
+        {
+          "id": "p02b",
+          "shot": "medium",
+          "scene": "newsstand_dusk",
+          "cast": [
+            {
+              "who": "sal",
+              "pose": "point",
+              "face": "proud"
+            },
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "curious"
+            }
+          ],
+          "stage": {
+            "cast": [
+              {
+                "at": "left"
+              },
+              {
+                "front": true,
+                "at": "right"
+              }
+            ]
+          },
+          "picture": "萨尔从摊子后面探出身来，指着杂志上的名字；你凑近了听。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "sal",
+              "text": "泰特斯是个学化学的研究生，他自己装出来了一台。"
+            }
+          ]
+        },
+        {
+          "id": "p02c",
+          "shot": "medium",
+          "scene": "kitchen_day",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "magazine",
+            "envelope"
+          ],
+          "picture": "你坐在自家厨房的餐桌前，杂志摊开，手按着一个信封，下定了主意。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "寄 5 美元就有全部图纸。干了！"
+            }
+          ]
+        }
+      ],
+      "next": "n01"
+    },
+    "p03": {
+      "act": "act1",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p03a",
+          "shot": "medium",
+          "scene": "kitchen_day",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "magazine",
+            "pencil",
+            "graph_paper"
+          ],
+          "picture": "你趴在餐桌上，把杂志翻到最后几页的广告，拿铅笔在方格纸上记。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "杂志后半本全是零件广告，可以邮购。"
+            }
+          ]
+        },
+        {
+          "id": "p03b",
+          "shot": "insert",
+          "scene": "kitchen_day",
+          "cast": [],
+          "props": [
+            "envelope"
+          ],
+          "picture": "信封特写：剪下来的订单折好装了进去。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "剪下订单，写好地址。"
+            }
+          ]
+        }
+      ],
+      "next": "p05"
+    },
+    "p04": {
+      "act": "act1",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p04a",
+          "shot": "medium",
+          "scene": "club_room",
+          "cast": [
+            {
+              "who": "ray",
+              "pose": "point",
+              "face": "focus"
+            },
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "curious"
+            }
+          ],
+          "stage": {
+            "cast": [
+              {
+                "at": "right"
+              },
+              {
+                "front": true,
+                "at": "left"
+              }
+            ]
+          },
+          "picture": "俱乐部的活动室里，白胡子的雷站在长条桌后面，敲着杂志的封面跟你讲。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "ray",
+              "text": "Mark-8 不是套件。图纸，加一套空板子。"
+            }
+          ]
+        },
+        {
+          "id": "p04b",
+          "shot": "medium",
+          "scene": "club_room",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "surprise"
+            }
+          ],
+          "props": [
+            "magazine"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true
+              }
+            ]
+          },
+          "picture": "你愣住了，手里的杂志差点掉下来。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "零件……全得自己凑？"
+            },
+            {
+              "kind": "caption",
+              "text": "这就是 loose kit。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k05"
+      ],
+      "next": "p05"
+    },
+    "p05": {
+      "act": "act1",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p05a",
+          "shot": "medium",
+          "scene": "mailbox_day",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "raise",
+              "face": "neutral"
+            }
+          ],
+          "props": [
+            "envelope"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "at": "center",
+                "facing": "side"
+              }
+            ],
+            "props": [
+              {
+                "x": 285,
+                "y": 440,
+                "scale": 2
+              }
+            ]
+          },
+          "picture": "街边的邮筒前，你踮着脚把信封投进去。",
+          "texts": [
+            {
+              "kind": "sfx",
+              "text": "咚",
+              "x": 290,
+              "y": 70
+            },
+            {
+              "kind": "caption",
+              "text": "5.50 美元，含邮费。"
+            }
+          ]
+        },
+        {
+          "id": "p05b",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "curious"
+            }
+          ],
+          "props": [
+            "envelope",
+            "booklet"
+          ],
+          "picture": "夜里的书桌前，台灯亮着，你拆开刚到的信封，抽出一本薄册子。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "三周后，资料包到了。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k01"
+      ],
+      "next": "p06"
+    },
+    "p06": {
+      "act": "act1",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p06a",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "booklet"
+          ],
+          "picture": "你一页一页翻着册子，眼睛越来越亮。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "52 页：制作说明，八个实验，电路板图。"
+            }
+          ]
+        },
+        {
+          "id": "p06b",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "surprise"
+            }
+          ],
+          "props": [
+            "booklet",
+            "pencil"
+          ],
+          "picture": "你翻到最后一页，眉毛挑了起来：是一张长长的零件清单。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "翻到零件清单：TTL、内存、电源……全要自己买。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k05"
+      ],
+      "next": "n02"
+    },
+    "p06x": {
+      "act": "act1",
+      "layout": "full",
+      "panels": [
+        {
+          "id": "p06xa",
+          "shot": "medium",
+          "scene": "kitchen_day",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "regret"
+            }
+          ],
+          "props": [
+            "envelope",
+            "booklet"
+          ],
+          "picture": "你把信封倒过来抖了又抖，桌上只有一本册子，一颗零件也没有。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "你等了三周，拆开信封：一本册子，一颗零件也没有。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "说好的零件呢……哦，要自己凑。"
+            }
+          ]
+        }
+      ],
+      "next": "p06"
+    },
+    "p07": {
+      "act": "act1",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p07a",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "point",
+              "face": "proud"
+            }
+          ],
+          "props": [
+            "graph_paper",
+            "pencil"
+          ],
+          "picture": "你把方格纸钉在墙上，拿铅笔一条一条往下写。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "那就自己凑！先列一张清单。"
+            }
+          ]
+        },
+        {
+          "id": "p07b",
+          "shot": "close",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "worry"
+            }
+          ],
+          "props": [],
+          "picture": "你的脸凑近镜头：算完总数，笑容僵住了。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "加起来，得三百美元上下。"
+            }
+          ]
+        }
+      ],
+      "next": "p08"
+    },
+    "p08": {
+      "act": "act2",
+      "layout": "big2",
+      "panels": [
+        {
+          "id": "p08a",
+          "shot": "medium",
+          "scene": "surplus_shop",
+          "cast": [
+            {
+              "who": "sal",
+              "pose": "stand",
+              "face": "neutral"
+            },
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "curious"
+            }
+          ],
+          "stage": {
+            "cast": [
+              {
+                "at": "right"
+              },
+              {
+                "front": true,
+                "at": "left"
+              }
+            ]
+          },
+          "picture": "处理品商店里，货架从地板顶到天花板。萨尔站在柜台后面，你攥着清单站在柜台前。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "处理品商店。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "sal",
+              "text": "凑一台 Mark-8？小子，单子拿来。"
+            }
+          ]
+        },
+        {
+          "id": "p08b",
+          "shot": "insert",
+          "scene": "surplus_shop",
+          "cast": [],
+          "props": [
+            "chip8008"
+          ],
+          "picture": "一片芯片躺在柜台上。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "Intel 8008：向 Intel 买，120 美元。"
+            }
+          ]
+        },
+        {
+          "id": "p08c",
+          "shot": "medium",
+          "scene": "surplus_shop",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "worry"
+            }
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true
+              }
+            ],
+            "zoom": 2
+          },
+          "picture": "你的脸垮了下来。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "120 美元……这是我两个月的零花钱。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k02"
+      ],
+      "next": "p09"
+    },
+    "p09": {
+      "act": "act2",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p09a",
+          "shot": "medium",
+          "scene": "surplus_shop",
+          "cast": [
+            {
+              "who": "sal",
+              "pose": "point",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "chip1101"
+          ],
+          "picture": "萨尔捏着一片小芯片，举到你眼前。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "sal",
+              "text": "内存用 1101：一片 256 字，每个字 1 位。"
+            }
+          ]
+        },
+        {
+          "id": "p09b",
+          "shot": "insert",
+          "scene": "surplus_shop",
+          "cast": [],
+          "props": [
+            "chip1101",
+            "parts_box"
+          ],
+          "picture": "分格零件盒里码着一排小芯片。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "8 片并排，才凑够 256 字节。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k04"
+      ],
+      "next": "n03"
+    },
+    "p09x": {
+      "act": "act2",
+      "layout": "full",
+      "panels": [
+        {
+          "id": "p09xa",
+          "shot": "medium",
+          "scene": "surplus_shop",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "raise",
+              "face": "proud"
+            },
+            {
+              "who": "sal",
+              "pose": "stand",
+              "face": "regret"
+            }
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true,
+                "at": "left"
+              },
+              {
+                "at": "right"
+              }
+            ],
+            "props": [
+              {
+                "x": 120,
+                "y": 300,
+                "scale": 2
+              }
+            ]
+          },
+          "picture": "你高高举着一片芯片，得意洋洋；萨尔在柜台后面扶住了额头。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "你只买了 1 片 1101。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "一片就够啦，省钱！"
+            },
+            {
+              "kind": "dialogue",
+              "who": "sal",
+              "text": "这一片只有 1 位。装上去，一个字节也凑不出来。"
+            }
+          ]
+        }
+      ],
+      "next": "p09"
+    },
+    "p10": {
+      "act": "act2",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p10a",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "worry"
+            }
+          ],
+          "props": [
+            "money_jar",
+            "graph_paper"
+          ],
+          "picture": "你把存钱罐倒空在桌上，对着清单发呆。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "板子一套 47.50 美元。芯片、电源……还差一大截。"
+            }
+          ]
+        },
+        {
+          "id": "p10b",
+          "shot": "close",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "picture": "你的眼神从发愁变成了打定主意。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "钱，得想办法。"
+            }
+          ]
+        }
+      ],
+      "next": "n04"
+    },
+    "p11": {
+      "act": "act2",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p11a",
+          "shot": "medium",
+          "scene": "yard_sale",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "raise",
+              "face": "proud"
+            }
+          ],
+          "props": [
+            "radio_old",
+            "toolbox"
+          ],
+          "picture": "车库门前摆着一张折叠桌，旧收音机和工具箱摆在上面，你站在桌后吆喝。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "祖传电子管收音机，三美元拿走！"
+            }
+          ]
+        },
+        {
+          "id": "p11b",
+          "shot": "medium",
+          "scene": "yard_sale",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "tired"
+            }
+          ],
+          "props": [],
+          "picture": "太阳偏西了，你趴在空了大半的桌子上，数手里的零钱。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "一下午：11 美元 75 美分。"
+            }
+          ]
+        }
+      ],
+      "next": "p13"
+    },
+    "p12": {
+      "act": "act2",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p12a",
+          "shot": "wide",
+          "scene": "campus_lab",
+          "cast": [
+            {
+              "who": "dana",
+              "pose": "point",
+              "face": "neutral"
+            },
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "curious"
+            }
+          ],
+          "props": [
+            "reel_drive"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "at": "left",
+                "facing": "side",
+                "flip": true
+              },
+              {
+                "at": "center",
+                "facing": "side"
+              }
+            ],
+            "props": [
+              {
+                "x": 290,
+                "y": 440,
+                "scale": 2
+              }
+            ]
+          },
+          "picture": "大学机房的走廊里，黛娜指着一台带卷盘的机柜跟你交代活儿。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "dana",
+              "text": "帮我把磁带归档。每小时 2 美元，怎么样？"
+            }
+          ]
+        },
+        {
+          "id": "p12b",
+          "shot": "medium",
+          "scene": "campus_lab",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "surprise"
+            }
+          ],
+          "props": [
+            "teletype"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "at": "left",
+                "facing": "side"
+              }
+            ],
+            "props": [
+              {
+                "x": 260,
+                "y": 440,
+                "scale": 2
+              }
+            ]
+          },
+          "picture": "角落里一台像打字机的机器正自己在纸上打字，你目瞪口呆。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "那台机器……自己在打字？"
+            },
+            {
+              "kind": "dialogue",
+              "who": "dana",
+              "text": "电传打字机。机房的老古董。"
+            }
+          ]
+        }
+      ],
+      "next": "p13"
+    },
+    "p13": {
+      "act": "act2",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p13a",
+          "shot": "medium",
+          "scene": "parts_market",
+          "cast": [
+            {
+              "who": "sal",
+              "pose": "point",
+              "face": "focus"
+            },
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "focus"
+            }
+          ],
+          "stage": {
+            "cast": [
+              {
+                "at": "right"
+              },
+              {
+                "front": true,
+                "at": "left"
+              }
+            ]
+          },
+          "picture": "零件市场里人声嘈杂，萨尔在柜台后面压低声音教你。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "sal",
+              "text": "买芯片，先翻杂志后面的邮购广告。"
+            }
+          ]
+        },
+        {
+          "id": "p13b",
+          "shot": "insert",
+          "scene": "parts_market",
+          "cast": [],
+          "props": [
+            "magazine"
+          ],
+          "picture": "杂志的广告页，一则芯片广告被铅笔圈了出来。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "爱好者通讯：8008，别处 50 美元。"
+            }
+          ]
+        }
+      ],
+      "next": "n05"
+    },
+    "p13x": {
+      "act": "act2",
+      "layout": "full",
+      "panels": [
+        {
+          "id": "p13xa",
+          "shot": "medium",
+          "scene": "parts_market",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "raise",
+              "face": "proud"
+            },
+            {
+              "who": "sal",
+              "pose": "stand",
+              "face": "regret"
+            }
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true,
+                "at": "left"
+              },
+              {
+                "at": "right"
+              }
+            ],
+            "props": [
+              {
+                "x": 120,
+                "y": 300,
+                "scale": 2
+              }
+            ]
+          },
+          "picture": "你举着芯片，一脸“我很懂”的表情；萨尔在柜台后面叹气。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "最贵的那片！贵的就是好的。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "sal",
+              "text": "一样的 8008，别处 50 美元就能买到。"
+            },
+            {
+              "kind": "caption",
+              "text": "你多花了 70 美元。"
+            }
+          ]
+        }
+      ],
+      "next": "p13"
+    },
+    "p14": {
+      "act": "act2",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p14a",
+          "shot": "medium",
+          "scene": "parts_market",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "raise",
+              "face": "proud"
+            }
+          ],
+          "props": [
+            "parts_box"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true
+              }
+            ]
+          },
+          "picture": "你抱着一只装满的分格零件盒，笑得合不拢嘴。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "八片 1101，每片不到两美元！"
+            }
+          ]
+        },
+        {
+          "id": "p14b",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "pcb_stack",
+            "parts_box"
+          ],
+          "picture": "书桌上摞着一叠电路板，旁边是零件盒。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "六块板子，一盒零件。到齐了。"
+            }
+          ]
+        }
+      ],
+      "next": "p15"
+    },
+    "p15": {
+      "act": "act2",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p15a",
+          "shot": "medium",
+          "scene": "workbench",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "toolbox",
+            "soldering_iron"
+          ],
+          "picture": "工作台前，台灯照着，你把工具箱打开，拿起电烙铁。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "资料包说：烙铁用低瓦数的，两面都要焊。"
+            }
+          ]
+        },
+        {
+          "id": "p15b",
+          "shot": "insert",
+          "scene": "workbench",
+          "cast": [],
+          "props": [
+            "pcb"
+          ],
+          "picture": "一块绿色电路板的特写，焊点闪闪发亮。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "板子和连线是焊出来的，不是绕接。"
+            }
+          ]
+        }
+      ],
+      "next": "p16"
+    },
+    "p16": {
+      "act": "act3",
+      "layout": "row3",
+      "panels": [
+        {
+          "id": "p16a",
+          "shot": "medium",
+          "scene": "workbench",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "bend",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "pcb",
+            "soldering_iron"
+          ],
+          "picture": "你弓着背，烙铁尖抵着电路板，一缕青烟升起来。",
+          "texts": [
+            {
+              "kind": "sfx",
+              "text": "滋",
+              "x": 290,
+              "y": 50
+            },
+            {
+              "kind": "caption",
+              "text": "焊了一晚上。"
+            }
+          ]
+        },
+        {
+          "id": "p16b",
+          "shot": "insert",
+          "scene": "workbench",
+          "cast": [],
+          "props": [
+            "pcb_stack"
+          ],
+          "picture": "六块焊好的板子排成一行。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "六块板，孔没有金属化，两面都要焊。"
+            }
+          ]
+        },
+        {
+          "id": "p16c",
+          "shot": "medium",
+          "scene": "workbench",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "tired"
+            }
+          ],
+          "props": [],
+          "picture": "你甩着酸痛的手腕。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "焊，不是绕。手都酸了。"
+            }
+          ]
+        }
+      ],
+      "next": "p17"
+    },
+    "p17": {
+      "act": "act3",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p17a",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "pcb",
+            "multimeter"
+          ],
+          "picture": "书桌上，电路板的芯片插座空着；你一手捏着万用表的表笔，一手翻资料包。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "先别插 8008。通电，量电压。"
+            }
+          ]
+        },
+        {
+          "id": "p17b",
+          "shot": "insert",
+          "scene": "bedroom_night",
+          "cast": [],
+          "props": [
+            "multimeter"
+          ],
+          "picture": "万用表的表针打到了刻度的最左端。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "一个脚：-9 伏。它本该是 0 到 +5 伏。"
+            }
+          ]
+        }
+      ],
+      "next": "n06"
+    },
+    "p17x": {
+      "act": "act3",
+      "layout": "full",
+      "panels": [
+        {
+          "id": "p17xa",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "regret"
+            }
+          ],
+          "props": [
+            "pcb"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true
+              }
+            ]
+          },
+          "picture": "板子上冒出一缕烟，你捂住了鼻子。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "不管它，插上 8008 通电。啪。你闻到一股糊味。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "资料包早说了：别的脚是 -9 伏，就是焊桥。"
+            }
+          ]
+        }
+      ],
+      "next": "p17"
+    },
+    "p18": {
+      "act": "act3",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p18a",
+          "shot": "close",
+          "scene": "workbench",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "bend",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "pcb"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true
+              }
+            ]
+          },
+          "picture": "你凑得极近，眯着一只眼睛盯着板子。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "放大镜下：一粒锡珠，搭在两个脚之间。"
+            }
+          ]
+        },
+        {
+          "id": "p18b",
+          "shot": "medium",
+          "scene": "workbench",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "raise",
+              "face": "proud"
+            }
+          ],
+          "props": [
+            "soldering_iron",
+            "multimeter"
+          ],
+          "picture": "你举起烙铁，像举着奖杯。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "吸掉它。再量：0 伏。"
+            }
+          ]
+        }
+      ],
+      "next": "p19"
+    },
+    "p19": {
+      "act": "act3",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p19a",
+          "shot": "medium",
+          "scene": "desk_wall",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "front_panel"
+          ],
+          "picture": "书桌上一块黑色的前面板，你插上芯片，合上电源开关，一排红灯亮了。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "插上 8008，通电。面板的灯亮了。"
+            }
+          ]
+        },
+        {
+          "id": "p19b",
+          "shot": "medium",
+          "scene": "desk_wall",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "point",
+              "face": "proud"
+            }
+          ],
+          "props": [
+            "front_panel"
+          ],
+          "picture": "你的手指拨着一排开关，面板上的灯飞快地闪成一片。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "拨进三个字节的测试程序。"
+            },
+            {
+              "kind": "caption",
+              "text": "LED 像二进制计数器一样翻滚。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k06"
+      ],
+      "next": "n07"
+    },
+    "p19x": {
+      "act": "act3",
+      "layout": "full",
+      "panels": [
+        {
+          "id": "p19xa",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "worry"
+            }
+          ],
+          "props": [
+            "teletype",
+            "pcb"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true,
+                "at": "left"
+              }
+            ],
+            "props": [
+              {
+                "x": 250,
+                "y": 330,
+                "scale": 2
+              },
+              {
+                "x": 120,
+                "y": 330
+              }
+            ]
+          },
+          "picture": "电传和电路板之间连着一把乱七八糟的线，电传一声不吭。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "八根线接上去，电传一动不动。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "输出端口是写字节用的，电传只听一根线上的电流。"
+            }
+          ]
+        }
+      ],
+      "next": "p19"
+    },
+    "p20": {
+      "activity": "assembly",
+      "act": "act3",
+      "layout": "row3",
+      "panels": [
+        {
+          "id": "p20a",
+          "shot": "medium",
+          "scene": "campus_lab",
+          "cast": [
+            {
+              "who": "dana",
+              "pose": "stand",
+              "face": "neutral"
+            },
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "curious"
+            }
+          ],
+          "stage": {
+            "cast": [
+              {
+                "at": "left",
+                "facing": "side",
+                "flip": true
+              },
+              {
+                "at": "right",
+                "facing": "side"
+              }
+            ]
+          },
+          "picture": "机房里，黛娜朝角落那台电传努了努嘴。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "dana",
+              "text": "机房要处理一台旧电传。搬走，就算你的工钱。"
+            }
+          ]
+        },
+        {
+          "id": "p20b",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "bend",
+              "face": "tired"
+            }
+          ],
+          "props": [
+            "teletype"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true
+              }
+            ]
+          },
+          "picture": "你弓着腰，把一台笨重的电传打字机拖到书桌旁。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "五十公斤的铁疙瘩，搬上三楼。"
+            }
+          ]
+        },
+        {
+          "id": "p20c",
+          "shot": "medium",
+          "scene": "workbench",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "soldering_iron"
+          ],
+          "picture": "你焊好最后一根线，把插头接上电路板。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "接到输出端口：一位一位地发。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k07"
+      ],
+      "next": "p21"
+    },
+    "p21": {
+      "act": "act4",
+      "layout": "row3",
+      "panels": [
+        {
+          "id": "p21a",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "graph_paper",
+            "pencil"
+          ],
+          "picture": "你左手压着手册里的指令表，右手在方格纸上抄代码。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "查手册：MVI A 的代码是 076（八进制）。"
+            }
+          ]
+        },
+        {
+          "id": "p21b",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "point",
+              "face": "proud"
+            }
+          ],
+          "props": [],
+          "picture": "你指着方格纸上圈出来的字母 A，像老师在讲课。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "A 是累加器：算东西、送东西，都先经过它。"
+            }
+          ]
+        },
+        {
+          "id": "p21c",
+          "shot": "medium",
+          "scene": "desk_wall",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "front_panel",
+            "paper_tape"
+          ],
+          "picture": "书桌上，前面板摊在纸带旁边，你的手已经搭上了开关。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "程序要一个字节一个字节，用开关拨进去。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k03",
+        "k08"
+      ],
+      "next": "n08"
+    },
+    "p21x": {
+      "act": "act4",
+      "layout": "full",
+      "panels": [
+        {
+          "id": "p21xa",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "surprise"
+            }
+          ],
+          "props": [
+            "teletype"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true,
+                "at": "left"
+              }
+            ],
+            "props": [
+              {
+                "x": 250,
+                "y": 330,
+                "scale": 2
+              }
+            ]
+          },
+          "picture": "电传的打印头咔哒响了一声，纸上却什么也没有；你张大了嘴。",
+          "texts": [
+            {
+              "kind": "sfx",
+              "text": "咔哒",
+              "x": 300,
+              "y": 90
+            },
+            {
+              "kind": "caption",
+              "text": "电传咔哒一声，什么也没打出来。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "TTYOUT 只看 A。可我装进的是 B。"
+            }
+          ]
+        }
+      ],
+      "next": "p21"
+    },
+    "p22": {
+      "act": "act4",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p22a",
+          "shot": "medium",
+          "scene": "desk_wall",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "front_panel"
+          ],
+          "picture": "你的手指在八个拨动开关上翻飞，每拨完一组就按一下 DEPOSIT。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "拨地址，拨数据，按 DEPOSIT。一个字节，八个开关。"
+            }
+          ]
+        },
+        {
+          "id": "p22b",
+          "shot": "medium",
+          "scene": "desk_wall",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "point",
+              "face": "focus"
+            }
+          ],
+          "props": [
+            "front_panel"
+          ],
+          "picture": "你的手悬在 RUN 开关上方，屏住呼吸。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "最后：切到 RUN。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "跑起来！"
+            }
+          ]
+        }
+      ],
+      "next": "n09"
+    },
+    "p23": {
+      "act": "act4",
+      "layout": "row2",
+      "panels": [
+        {
+          "id": "p23a",
+          "shot": "medium",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "sit",
+              "face": "surprise"
+            }
+          ],
+          "props": [
+            "teletype"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true,
+                "at": "left",
+                "facing": "side"
+              }
+            ],
+            "props": [
+              {
+                "x": 215,
+                "scale": 1,
+                "label": "HELLO\nWORLD",
+                "labelAt": [
+                  100,
+                  9
+                ],
+                "labelW": 30
+              }
+            ]
+          },
+          "picture": "电传的打印头一个字一个字地打过去，纸卷缓缓上升。",
+          "texts": [
+            {
+              "kind": "sfx",
+              "text": "咔哒",
+              "x": 318,
+              "y": 44
+            },
+            {
+              "kind": "caption",
+              "text": "咔哒。咔哒咔哒。"
+            }
+          ]
+        },
+        {
+          "id": "p23b",
+          "shot": "close",
+          "scene": "bedroom_night",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "raise",
+              "face": "proud"
+            }
+          ],
+          "props": [],
+          "picture": "你从椅子上跳了起来，拳头举过头顶。",
+          "texts": [
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "它打出来了！HELLO WORLD"
+            }
+          ]
+        }
+      ],
+      "sfx": "tty_print",
+      "next": "p24"
+    },
+    "p24": {
+      "act": "act4",
+      "layout": "full",
+      "panels": [
+        {
+          "id": "p24a",
+          "shot": "wide",
+          "scene": "bedroom_dawn",
+          "cast": [
+            {
+              "who": "player",
+              "pose": "stand",
+              "face": "proud"
+            }
+          ],
+          "props": [
+            "teletype",
+            "typed_sheet",
+            "front_panel"
+          ],
+          "stage": {
+            "cast": [
+              {
+                "front": true,
+                "at": "right",
+                "scale": 2
+              }
+            ],
+            "props": [
+              {
+                "x": 110,
+                "y": 330,
+                "scale": 2
+              },
+              {
+                "x": 200,
+                "y": 150
+              },
+              {
+                "x": 250,
+                "y": 335
+              }
+            ]
+          },
+          "picture": "清晨的卧室，阳光照进来。书桌上是 Mark-8 和电传，一张打着 HELLO WORLD 的纸钉在墙上。你站在桌旁，双手叉腰。",
+          "texts": [
+            {
+              "kind": "caption",
+              "text": "打出来的纸，钉在墙上。"
+            },
+            {
+              "kind": "dialogue",
+              "who": "player",
+              "text": "半年后，《Popular Electronics》推出了 Altair 8800。"
+            }
+          ]
+        }
+      ],
+      "unlockCards": [
+        "k09"
+      ],
+      "next": "END"
+    }
+  },
+  "nodes": {
+    "n01": {
+      "id": "n01",
+      "act": "act1",
+      "kind": "story",
+      "prompt": "钱不多，先从哪儿下手？",
+      "options": [
+        {
+          "id": "n01a",
+          "label": "翻遍杂志后面的邮购广告",
+          "leadsTo": "p03",
+          "marks": [
+            "ads"
+          ]
+        },
+        {
+          "id": "n01b",
+          "label": "带着杂志去无线电俱乐部问问",
+          "leadsTo": "p04",
+          "marks": [
+            "club"
+          ]
+        }
+      ]
+    },
+    "n02": {
+      "id": "n02",
+      "act": "act1",
+      "kind": "knowledge",
+      "prompt": "泰特斯的 5 美元资料包里，装的是什么？",
+      "options": [
+        {
+          "id": "n02a",
+          "label": "52 页的说明、实验和图纸",
+          "correct": true,
+          "leadsTo": "p07"
+        },
+        {
+          "id": "n02b",
+          "label": "一袋配齐的全部零件",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p06x"
+            ],
+            "explain": "资料包只有纸：制作说明、八个实验和电路板图。零件要自己凑，这就是 loose kit。"
+          }
+        }
+      ]
+    },
+    "n03": {
+      "id": "n03",
+      "act": "act2",
+      "kind": "knowledge",
+      "prompt": "Mark-8 的基本内存是 256 字节，它用几片 1101？",
+      "options": [
+        {
+          "id": "n03a",
+          "label": "8 片，每片 256 字 × 1 位",
+          "correct": true,
+          "leadsTo": "p10"
+        },
+        {
+          "id": "n03b",
+          "label": "1 片，里面就有 256 字节",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p09x"
+            ],
+            "explain": "1101 一片只有 256 字乘 1 位。8 片并排，每片出一位，才凑成一个字节的 8 位。"
+          }
+        }
+      ]
+    },
+    "n04": {
+      "id": "n04",
+      "act": "act2",
+      "kind": "story",
+      "prompt": "差一大截钱。怎么办？",
+      "options": [
+        {
+          "id": "n04a",
+          "label": "把旧收音机搬去车库甩卖",
+          "leadsTo": "p11",
+          "marks": [
+            "yard"
+          ]
+        },
+        {
+          "id": "n04b",
+          "label": "去大学机房帮工",
+          "leadsTo": "p12",
+          "marks": [
+            "lab"
+          ]
+        }
+      ]
+    },
+    "n05": {
+      "id": "n05",
+      "act": "act2",
+      "kind": "knowledge",
+      "prompt": "同样的 Intel 8008，怎么买？",
+      "options": [
+        {
+          "id": "n05a",
+          "label": "货比三家：看邮购广告和处理品店",
+          "correct": true,
+          "leadsTo": "p14"
+        },
+        {
+          "id": "n05b",
+          "label": "标价最高的肯定最好",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p13x"
+            ],
+            "explain": "1974 年 6 月的爱好者通讯说：Intel 卖 120 美元，别处 50 美元左右就能买到。同样的芯片，贵不等于好。"
+          }
+        }
+      ]
+    },
+    "n06": {
+      "id": "n06",
+      "act": "act3",
+      "kind": "knowledge",
+      "prompt": "一个不该是 -9 伏的脚，量出了 -9 伏。怎么回事？",
+      "options": [
+        {
+          "id": "n06a",
+          "label": "有焊桥，相邻的引脚搭住了",
+          "correct": true,
+          "leadsTo": "p18"
+        },
+        {
+          "id": "n06b",
+          "label": "万用表坏了，不管它",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p17x"
+            ],
+            "explain": "资料包说：只有 1 脚该是 -9 伏，别的脚也是 -9 伏就是有焊桥。得先把它找出来。"
+          }
+        }
+      ]
+    },
+    "n07": {
+      "id": "n07",
+      "act": "act3",
+      "kind": "knowledge",
+      "prompt": "想让电传替你打字，Mark-8 怎么把字符送给它？",
+      "options": [
+        {
+          "id": "n07a",
+          "label": "一次一位，用 20 mA 电流环，110 波特",
+          "correct": true,
+          "leadsTo": "p20"
+        },
+        {
+          "id": "n07b",
+          "label": "八位各接一根线，一次送一个字节",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p19x"
+            ],
+            "explain": "Mark-8 的电传靠软件把字符一位一位发到输出端口：起始位、8 个数据位、停止位，110 波特。"
+          }
+        }
+      ]
+    },
+    "n08": {
+      "id": "n08",
+      "act": "act4",
+      "kind": "knowledge",
+      "prompt": "要让电传打出 H，第一步是什么？",
+      "options": [
+        {
+          "id": "n08a",
+          "label": "把 H 的代码装进累加器 A：MVI A",
+          "correct": true,
+          "leadsTo": "p22"
+        },
+        {
+          "id": "n08b",
+          "label": "先把 H 的代码装进寄存器 B：MVI B",
+          "correct": false,
+          "feedback": {
+            "pages": [
+              "p21x"
+            ],
+            "explain": "输出子程序 TTYOUT 只认累加器 A。字符进了 B，电传打出来的是 A 里原来的东西。"
+          }
+        }
+      ]
+    },
+    "n09": {
+      "id": "n09",
+      "act": "act4",
+      "kind": "code",
+      "prompt": "键入 8008 汇编，让电传打出 HELLO WORLD。",
+      "typeProgram": true,
+      "programRef": "hello_world",
+      "leadsTo": "p23"
+    }
+  },
+  "cards": {
+    "k01": {
+      "title": "Mark-8 资料包",
+      "short": "5 美元一册的 52 页资料：说明、实验和电路板图。",
+      "tag": "史实",
+      "facts": [
+        "F-506",
+        "F-507",
+        "F-509"
+      ],
+      "long": [
+        "1974 年 7 月号的《Radio-Electronics》除了杂志，还单独卖一份 Mark-8 的补充资料包，定价 5 美元，邮费另计。",
+        "它一共 52 页：完整的制作说明、更多关于工作原理的讲解、八个可以做的小实验，还有全尺寸的印刷电路板图和零件布置图。",
+        "寄到美国和加拿大，第一类邮件连邮费一共 5.50 美元，收到订单后三周内寄出。"
+      ]
+    },
+    "k02": {
+      "title": "Intel 8008",
+      "short": "Mark-8 的大脑：一片 Intel 8008，48 条指令。",
+      "tag": "史实",
+      "facts": [
+        "F-516",
+        "F-517",
+        "F-301"
+      ],
+      "long": [
+        "Mark-8 的中央处理器是 Intel 8008。一台计算机最核心的那部分，被做在了一片芯片上。",
+        "它一共有 48 条指令，每条 1 到 3 个字节。程序就是一串这样的指令。",
+        "1974 年 7 月，这片芯片可以直接向 Intel 购买，每片 120 美元，是整台机器里最贵的一件。"
+      ]
+    },
+    "k03": {
+      "title": "累加器 A",
+      "short": "A 是 8008 的累加器：算出来的、要送出去的数，先放在它这里。",
+      "tag": "史实",
+      "facts": [
+        "F-333",
+        "F-334"
+      ],
+      "long": [
+        "8008 里面有一个 8 位的累加器 A，还有 B、C、D、E、H、L 六个 8 位寄存器。寄存器就是芯片里面能暂存一个字节的小格子。",
+        "算术和逻辑运算的结果都放在 A 里，它是最忙的那一个。",
+        "运算之后还会留下四个标志位：进位、零、符号、奇偶。后面的指令可以看这些标志来决定要不要跳转。"
+      ]
+    },
+    "k04": {
+      "title": "内存 1101",
+      "short": "一片 1101 存 256 字 × 1 位；8 片凑成 256 字节。",
+      "tag": "史实",
+      "facts": [
+        "F-518",
+        "F-519",
+        "F-520"
+      ],
+      "long": [
+        "Mark-8 用 1101 型内存芯片。每一片里是 256 个字，每个字只有 1 位。",
+        "一个字节有 8 位，所以最少要 8 片并排，每片负责一位，才凑出 256 字节的内存。",
+        "一块内存板最多装 32 片，共 1024 字节；最多接四块，共 4K 字节。这种内存是易失性的：关掉电源，里面的内容就没了。"
+      ]
+    },
+    "k05": {
+      "title": "loose kit",
+      "short": "Mark-8 不是套件：只给图纸和板子，零件自己凑。",
+      "tag": "史实",
+      "facts": [
+        "F-243",
+        "F-552",
+        "F-510"
+      ],
+      "long": [
+        "当时的“套件”是一盒配齐的零件，照着说明书焊起来就行。Mark-8 不是这样：它是一份“散装套件”（loose kit）。",
+        "你能买到的是图纸，和一套空白的印刷电路板。六块板一套 47.50 美元，含运费，由新泽西州的一家公司出售。",
+        "TTL 芯片、电容、内存、开关、指示灯，全部要自己从各处买齐，然后往板上焊。"
+      ]
+    },
+    "k06": {
+      "title": "开关与指示灯",
+      "short": "前面板：8 个开关往里送数据，32 个灯看结果。",
+      "tag": "史实",
+      "facts": [
+        "F-538",
+        "F-539",
+        "F-542"
+      ],
+      "long": [
+        "前面板上有 8 个开关，组成一个“开关寄存器”。往计算机里送数据，就靠一个字节一个字节地拨。",
+        "还有 32 个指示灯，分成四组各 8 个，分别显示地址的高半部、低半部、内存里的数据和 0 号输出端口。",
+        "配合 LOAD ADDRESS、DEPOSIT、EXAMINE 几个按钮，就能把程序一个个字节写进内存。这是那个年代手工输入程序的办法。"
+      ]
+    },
+    "k07": {
+      "title": "电传打字机",
+      "short": "ASR-33：110 波特、20 mA 电流环，只会打大写字母。",
+      "tag": "史实",
+      "facts": [
+        "F-208",
+        "F-353",
+        "F-354",
+        "F-355"
+      ],
+      "long": [
+        "Teletype Model 33 是一台既能当键盘、又能当打印机的机器。它用本地的 20 mA 电流环同计算机通信，这是 RS-232 普及之前的事实标准。",
+        "它每秒最多打 10 个字符，码元速率是 110 波特。每个字符要传 11 位：1 个起始位、8 个数据位、2 个停止位。",
+        "它的字轮最多能打 64 个字符，只有大写字母，没有小写。所以 HELLO WORLD 只能是大写。"
+      ]
+    },
+    "k08": {
+      "title": "指令与手工汇编",
+      "short": "1974 年没有现成的汇编器：查表把指令翻成八进制。",
+      "tag": "史实",
+      "facts": [
+        "F-332",
+        "F-363",
+        "F-364",
+        "F-365"
+      ],
+      "long": [
+        "人写的是助记符，比如 MVI A、OUT、RET。芯片只认 0 和 1。1973 年的 Intel 手册后面有一张表，列出 256 个操作码字节各对应哪条指令。",
+        "Mark-8 的文章建议直接把二进制换算成八进制来用：三个二进制位记成一个八进制数，好读也好拨。",
+        "程序要逐个字节用 DEPOSIT 开关写进内存，写完一个，地址自动加 1。想插入一条指令，后面的都得往后挪，指向这里的跳转地址也要跟着改。"
+      ]
+    },
+    "k09": {
+      "title": "Altair 8800",
+      "short": "半年后，《Popular Electronics》推出了 Altair 8800。",
+      "tag": "史实",
+      "facts": [
+        "F-268",
+        "F-269",
+        "F-273"
+      ],
+      "long": [
+        "Mark-8 登上封面六个月之后，1975 年 1 月，《Popular Electronics》推出了 Altair 8800。",
+        "它是一台装在像样机箱里的完整套件，用 Intel 8080，套件价 439 美元，装好的整机 621 美元。",
+        "它也没有屏幕，要接串行终端或者电传打字机才能输出。而你的 Mark-8，比它早了半年。"
+      ]
+    }
+  },
+  "ending": {
+    "page": "p24",
+    "epilogue": {
+      "default": "你的 Mark-8 还在桌上跑着。第一台，是你自己凑出来的。",
+      "variants": [
+        {
+          "mark": "ads",
+          "text": "那一抽屉的订单存根，你留了很多年。"
+        },
+        {
+          "mark": "club",
+          "text": "雷后来成了你的参谋：一卡住，先打给他。"
+        },
+        {
+          "mark": "yard",
+          "text": "那台旧收音机的照片，一直夹在手册里。"
+        },
+        {
+          "mark": "lab",
+          "text": "黛娜说，下次归档磁带，还找你。"
+        }
+      ]
+    }
+  }
+}

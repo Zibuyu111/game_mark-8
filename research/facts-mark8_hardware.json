@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 1,
+  "facts": [
+    {
+      "id": "F-501",
+      "claim": "Mark-8 专题登在《Radio-Electronics》第 45 卷第 7 期（1974 年 7 月号），目录里的标题是 Build the Mark 8 Minicomputer，从第 29 页开始，署名 Jon Titus。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号整期扫描（World Radio History）目录与版权栏",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "VOLUME 45 NO. 7 JULY 1974SPECIAL FEATURE 29 Build the Mark 8 Minicomputer Your personal home -built computer. Use an ASCII keyboard input or tie in a TV Typewriter. Complete with expandable semiconductor memory. by Jon Titus"
+        }
+      ],
+      "note": "Wikipedia 的参考文献把标题写成 Build the Mark 8 Computer，与原刊目录不符，以原刊为准。"
+    },
+    {
+      "id": "F-502",
+      "claim": "1974 年 7 月号《Radio-Electronics》的封面上印着 BUILD THE MARK-8 和 Your Personal Minicomputer。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号整期扫描（World Radio History）封面",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "BUILD THE MARK -8 IC's Work Your Personal Minicomputer"
+        }
+      ],
+      "note": "OCR 把两条封面标题穿插在一起，How Calculator IC's Work 是同一期另一篇文章的标题。"
+    },
+    {
+      "id": "F-503",
+      "claim": "Mark-8 专题的正文占第 29 到 33 页。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号整期扫描（World Radio History），第 33 页末尾",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "051 043 052 000 053 007 RTUN /Unconditional return to main program 33Selecting and Usingby ROBERT F. SCOTT TECHNICAL EDITOR"
+        },
+        {
+          "title": "Mark-8 – Wikipedia，参考文献 1",
+          "url": "https://en.wikipedia.org/wiki/Mark-8",
+          "quote": "Titus, Jonathan (July 1974). \"Build the Mark 8 Computer\". _Radio Electronics_. __45__ (7): 29–33."
+        }
+      ],
+      "note": "29 是起始页（见目录）。33 页末尾是 Mark-8 的示例程序，之后紧接下一篇 Selecting and Using，所以正文到 33 页为止。"
+    },
+    {
+      "id": "F-504",
+      "claim": "1974 年时泰特斯是弗吉尼亚理工（Virginia Tech）化学系的研究生，正在读化学博士。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "I was a graduate student at Virginia Polytechnic Institute and State University (Virginia Tech) in Blacksburg, VA, working toward a Ph.D. in chemistry."
+        },
+        {
+          "title": "Virginia Tech Magazine 1998《Pioneers in microprocessor technology》",
+          "url": "https://www.archive.vtmag.vt.edu/sum98/feature2.html",
+          "quote": "a Virginia Tech engineering professor and a chemistry graduate student developed a consuming passion for tinkering with early microcomputers."
+        },
+        {
+          "title": "Hackaday 2023《Forget The Altair! Remember The Mark-8!》评论区泰特斯本人的留言（2023-12-16）",
+          "url": "https://hackaday.com/2023/12/16/forget-the-altair-remember-the-mark-8/",
+          "quote": "At the time I was a grad student in Virginia Tech’s chemistry department aiming for a Ph.D."
+        }
+      ],
+      "note": "泰特斯本人还说过他不是电气工程师，学位全是化学的（回忆录：By the way, I'm not an electrical engineer. My college degrees are all in chemistry）。mark-8.com 写他是 electrical engineering 的研究生，与本人说法和校方刊物相反，不采用。"
+    },
+    {
+      "id": "F-505",
+      "claim": "1974 年 7 月号《Radio-Electronics》由 Gernsback Publications 在纽约出版，零售价每本 60 美分。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号整期扫描（World Radio History）版权栏",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Radio -Electronics, Published monthly by Gernsback Publications, Inc., 200 Park Avenue South, New York City t 0003. Second -class postage paid at New York, N.Y. and additional mailing office. One -year subscription rate: U.S.A., U.S. possessions and Canada, $7. Pan - American countries, $8. Other countries. $8.50. Single copies 60c."
+        }
+      ]
+    },
+    {
+      "id": "F-506",
+      "claim": "Radio-Electronics 为 Mark-8 出售一份 52 页的补充资料包，定价 5.00 美元，邮费另计。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 29 页 GET THE COMPLETE STORY",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "This includes complete construction details, more data on how it works, a group of eight experiments you can perform with the computer and other important information. The cost of this 52 -page package is $5.00 plus postage."
+        },
+        {
+          "title": "Computer History Museum 时间线 1974 年条目",
+          "url": "https://www.computerhistory.org/timeline/computers/",
+          "quote": "Plans for the Mark-8 cost $5 and the blank circuit boards were available for $50."
+        }
+      ]
+    },
+    {
+      "id": "F-507",
+      "claim": "5 美元资料包的内容包括完整的制作说明、更多工作原理、八个实验，以及全尺寸的印刷电路板图和零件布置图。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 33 页编者按",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "These details include full -size printed circuit patterns and parts layout overlays."
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "I also wrote some extra experiments that R -E published in a separate booklet."
+        }
+      ],
+      "note": "广告原文对内容另有描述：This includes complete construction details, more data on how it works, a group of eight experiments you can perform with the computer and other important information。当年资料包的扫描件在 https://www.8008chron.com/mark8.pdf：第 2 到 5 页是杂志文章，第 6 到 15 页是杂志上没有的制作、控制和实验，第 16 到 22 页是电路图，第 23 页起是全尺寸板图。"
+    },
+    {
+      "id": "F-508",
+      "claim": "资料包由 Radio-Electronics 杂志社自己出售，订购款寄到纽约的邮政信箱，只收美元的支票或汇票。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 29 页订购说明",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Mail your check or money order with the coupon to Radio -Electronics, Micro -Computer, P.O. Box 1307, Radio City Station, New York, N.Y. 10019. Pay- ment must be in U.S. currency."
+        }
+      ]
+    },
+    {
+      "id": "F-509",
+      "claim": "资料包寄到美国和加拿大，一类邮件价 5.50 美元，航空邮件价 5.65 美元，收到订单后三周内寄出。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 29 页订购单",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Brochure price $5.00, postage is addi- tional. - U.S., Canada First -class mail $5.50` - U.S., Canada Air -mail $5.65* - Foreign, Surface $5.90 - Foreign, Air -mail $7.30 Only these four methods of shipment can be provided."
+        },
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 29 页订购单",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Brochures will be mailed within three weeks of receipt of your order."
+        }
+      ],
+      "note": "纽约州居民另加 7% 购物税。"
+    },
+    {
+      "id": "F-510",
+      "claim": "Mark-8 的六块空电路板一套卖 47.50 美元，含美国境内运费，由新泽西州 Englewood 的 Techniques Inc. 出售。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "A complete set of circuit boards is available for the Mark -8 Minicomputer from Techniques Inc., 235 Jackson Stree, Englewood, N.J. 07631. Prices include ship- ping charges inside the United States. Complete set of six boards (1 of each) $47.50"
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "I had contracted with a circuit -board company (Techniques) in New Jersey to sell sets of circuit boards for about $50."
+        },
+        {
+          "title": "Computer History Museum 时间线 1974 年条目",
+          "url": "https://www.computerhistory.org/timeline/computers/",
+          "quote": "Plans for the Mark-8 cost $5 and the blank circuit boards were available for $50."
+        }
+      ],
+      "note": "“约 5 美元”是资料包，“约 50 美元一套”是空电路板，是两样东西，不是两种说法。"
+    },
+    {
+      "id": "F-511",
+      "claim": "六块板也可以单买：CPU 板 7.50、地址锁存板 10.50、输入多路器板 9.50、1K 内存板 8.45、LED 寄存器显示板 8.45、输出端口板 8.50 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "CPU Board 7.50 Address Latch Board 10.50 Input Multiplexer Board 9.50 1K Memory Board 8.45 LED Register Display Board 8.45 Output Ports Board 8 50"
+        }
+      ],
+      "note": "OCR 把最后的 $8.50 认成了 8 50。六块单买合计 52.90 美元。"
+    },
+    {
+      "id": "F-512",
+      "claim": "杂志上市时 Techniques 手里只有 100 套电路板现货，卖完后要等 6 到 8 周才有新板。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Techniques had 100 sets of boards in stock when this issue went on sale. When these boards are sold, there will be a 6 to 8 -week delay before additional boards become available."
+        }
+      ],
+      "note": "这是上架时的库存，不是总销量。总销量见 F-514，有争议。"
+    },
+    {
+      "id": "F-513",
+      "claim": "5 美元资料包的总销量：泰特斯回忆约 7500 本，Wikipedia 说两三千本。",
+      "topic": "mark8_hardware",
+      "status": "disputed",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer》问答部分（1999-04-05 定稿）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "It looks l ike Radio -Electronics sold about 7500 of the $5 booklets, which is far more that I would have remembered."
+        },
+        {
+          "title": "Hackaday 2023《Forget The Altair! Remember The Mark-8!》",
+          "url": "https://hackaday.com/2023/12/16/forget-the-altair-remember-the-mark-8/",
+          "quote": "[Jon Titus], the designer, estimates that 7,500 plans were sold and about 400 sets of PCBs."
+        },
+        {
+          "title": "Mark-8 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark-8",
+          "quote": "A couple of thousand booklets and some one hundred circuit board sets were eventually sold.[citation needed]"
+        }
+      ],
+      "note": "泰特斯的数字来自他查过的旧报税单上的版税收入（1999 年的回忆，原话是 It looks like），Wikipedia 的数字标着 citation needed。两者不一致，按约定记 disputed。"
+    },
+    {
+      "id": "F-514",
+      "claim": "六块一套的电路板总销量：泰特斯回忆约 400 套，Micro-8 用户组通讯说超过 2000 套，Wikipedia 说一百来套。",
+      "topic": "mark8_hardware",
+      "status": "disputed",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer》问答部分（1999-04-05 定稿）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "It looks l ike Radio -Electronics sold about 7500 of the $5 booklets, which is far more that I would have remembered. About 400 sets of boards were sold."
+        },
+        {
+          "title": "People's Computer Company 报 Vol.3 No.4（1975 年 3 月）第 4 页 micro-8 newsletter 专栏，CHM 档案扫描",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "qesponse to this article has been phenomenal. Over 2000 PC board sets have been sold."
+        },
+        {
+          "title": "Mark-8 – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark-8",
+          "quote": "A couple of thousand booklets and some one hundred circuit board sets were eventually sold.[citation needed]"
+        }
+      ],
+      "note": "Micro-8 用户组通讯登在 1975 年 3 月的报纸上，是当时的说法；泰特斯的数字来自版税记录的回忆。两者相差五倍，没有能定案的出处。文字层把句首的 R 认成了 q。"
+    },
+    {
+      "id": "F-515",
+      "claim": "泰特斯说，5 美元的资料只管电路板部分，没有机箱和前面板的图纸，机箱要制作者自己解决。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer》问答部分（1999-04-05 定稿）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "The project was just for the boards. I thought that most people would build their own cases to suit their needs."
+        }
+      ],
+      "note": "杂志的零件表里列了 Metal case 和 red plastic filter，是告诉人要买什么，不给机箱图。"
+    },
+    {
+      "id": "F-516",
+      "claim": "Mark-8 的中央处理器是 Intel 8008。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The heart of the Mark -8 Minicomputer is an Intel 8008 microprocessor IC that con- tains all of the arithmetic registers, sub- routine registers and most of the control logic necessary to interface the micro- processor with semiconductor memories as well as input and output registers."
+        }
+      ]
+    },
+    {
+      "id": "F-517",
+      "claim": "1974 年 7 月，Intel 8008 可以直接向 Intel 公司购买，每片 120.00 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The microprocessor integrated circuit is available from Intel Corporation, 3065 Bowers Avenue, Santa Clara, CA 95051 at a cost of $120.00."
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "I wrote to Intel and asked for some sample devices because the 8008 chips sold for $125 each from distributors who carried the chips. (Not many distributor s carried them, because they didn't know what sort of market there was for them.)"
+        }
+      ],
+      "note": "泰特斯说的 125 美元是他 1973 年写信托 Intel 要样品时的经销商价，很少有经销商进货。"
+    },
+    {
+      "id": "F-518",
+      "claim": "Mark-8 的内存用 1101 型 RAM，每片 256 字乘 1 位，最少 8 片组成 256 字节。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 31 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The 1101 random access memory or RAM is organized as a 256 x l -bit memory, so eight of the 1 101 type memories are used to give us 256. eight -bit words. This is the minimum configuration necessary for the operation of the Mark -8."
+        }
+      ],
+      "note": "OCR 把 1-bit 认成 l -bit，把 1101 认成 1 101。零件表写作 1101、1101A 或 1101A1 memory circuits, 256 x 1。"
+    },
+    {
+      "id": "F-519",
+      "claim": "一块 Mark-8 内存板最多装 32 片 1101，共 1024 字节；最多接四块内存板，共 4K 字节。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 31 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Each memory module can hold 32 of the1 101 memories for a total of 1024 or 1K words of storage. Up to four Memory mod- ules may be used with the Mark -8, giving us a maximum 4K of storage space."
+        }
+      ],
+      "note": "杂志正文说 8008 能直接寻址 16K（原文被 OCR 成 16,424），所以 4K 是板子的限制，不是处理器的。"
+    },
+    {
+      "id": "F-520",
+      "claim": "Mark-8 的 1101 内存是易失性的，关掉电源内容就丢。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 31 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The 1101 type memories are volatile semiconductor memories and information stored in them will be altered or lost if the power is shut off. If you want to save a program, leave the power on."
+        }
+      ]
+    },
+    {
+      "id": "F-521",
+      "claim": "除了 8008 和内存，Mark-8 用的都是标准 TTL 集成电路；输入端的两个多路器是 Signetics 的 8263 和 8267。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Standard TTL type IC's are used throughout and commonly available 1101. 110IA and1 101 A I type memories are used for the cen- tral storage."
+        },
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表，输入多路器板",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "IC1, IC2 -8263 multiplexer (Signetics) IC3 -7400 IC4, IC5 -8267 multiplexer (Signetics) 106 -7402 IC7 -7442 decoder"
+        }
+      ]
+    },
+    {
+      "id": "F-522",
+      "claim": "Signetics 的输入多路器芯片不太好买，泰特斯猜测有的制作者改了输入口电路以避开它们。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "The Signetics chips used to multiplex the input data proved a bit difficult to find, so I suspect some people who built a Mark -8 modified the input ports so they could have more of them and so they wouldn' t use the Signetics chips."
+        }
+      ]
+    },
+    {
+      "id": "F-523",
+      "claim": "Mark-8 的 CPU 板用一块 4000.000 kHz（4 MHz）的晶体，零件表标价 3.95 美元，由 International Crystal 出售。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表，CPU 板",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "XTAL 1- 4000.000 -KHz crystal type EX ($3.95 from International Crystal, 10 N. Lee Street, Oklahoma City, OK)"
+        }
+      ],
+      "note": "晶体的频率不是加到 8008 上的时钟频率。时钟见 F-544。"
+    },
+    {
+      "id": "F-524",
+      "claim": "CPU 板上的集成电路是：8008 一片，7400 八片，7476 三片，7404 五片，7474 两片，74L04 三片，7410 两片，7420 一片，7442 一片。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表，CPU 板",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "IC1, IC,4, IC6, IC7, IC9, IC13, IC17, IC19- 7400 IC2, IC,3, IC14 -7476 Dual JK flip -flop IC5, IC11, IC16, IC20, IC21 -7404 IC8, IC12 -7474 dual D flip -flop IC22, IC23, IC25 -74L04 hex inverter, low power IC10, IC18 -7410 IC 15 -7420 IC24 -8008 Intel microprocessor IC26 -7442 decoder"
+        }
+      ],
+      "note": "其余各板的清单见笔记 4.1。"
+    },
+    {
+      "id": "F-525",
+      "claim": "控制面板的零件是：一个红色 LED，一组摇臂或钮子开关，S13 到 S17 五个自动弹回的瞬时开关，以及金属机箱和红色滤光片。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表，控制面板",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "CONTROL PANEL Dl -MV -5020 or equivalent red, visible LED R1 - 220 ohms S1 thru Si l -spdt switches, rocker or toggle S13 thru S17 -spdt momentary, spring return, rocker or toggle"
+        },
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表，控制面板",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Misc -Metal case, red plastic filter, line cord, hardware, hook -up wire, solder."
+        }
+      ],
+      "note": "普通开关的数目 OCR 作 S1 thru Si l，11 还是 12 分不清。Terry Ritter 回忆他买了 16 个开关（见 F-552 的引文）。"
+    },
+    {
+      "id": "F-526",
+      "claim": "Mark-8 需要 +5 伏 3 安和 -9 伏 1.5 安两路电源，杂志建议购买现成的，二手市场上有很多可用的。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 33 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The power supply requirements of the Mark -8 are +5 Vdc at 3 amps and -9 Vdc at 1.5 amps. Since regulation at these high cur- rent levels is critical we suggest that the power supply or supplies are purchased. There are many good power supplies on the surplus market that may be used with the Mark -8."
+        }
+      ]
+    },
+    {
+      "id": "F-527",
+      "claim": "泰特斯的样机用的是从 Precision Systems 买来的二手计算机电源，35.00 美元包邮。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The power supply used with the prototype was a surplus computer power supply available from Precision Systems, P.O. Box 6, Murray Hill, N.J. 07974, for $35.00 postpaid."
+        }
+      ],
+      "note": "扫描件是图像，没有文字层，引文是我按第 6 页右栏的印刷原文抄的。同页说这只电源 +5 V 8.5 A、+12 V 2.5 A、-12 V 2 A，-12 V 一路可以调到 -9 V。"
+    },
+    {
+      "id": "F-528",
+      "claim": "也可以用 Wortek 的 PRS-1 和 PRS-3 两个电源代替，每个 25.00 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 33 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "A substi- tute, available from Wortek, 5971 Reseda Blvd., Tarzana, Calif. 91356 will work as well. Order part numbers PRS -1 and PRS -3, each $25.00"
+        }
+      ]
+    },
+    {
+      "id": "F-529",
+      "claim": "泰特斯回忆，1974 年爱好者装出一台 Mark-8 的花费大约是 350 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999），Early Reactions 一节",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "Here comes one that they can build for about $350."
+        }
+      ],
+      "note": "设计者本人的估计。另一位制作者 1975 年的账单是 278 美元（F-530）。两个数出自不同的人、不同的机器，不是对同一个量的矛盾说法。台词里报“三百多美元”最稳。"
+    },
+    {
+      "id": "F-530",
+      "claim": "1975 年 3 月一位读者给《People's Computer Company》的信里列出，带 1K 内存的 Mark-8 花了他 278.00 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "People's Computer Company 报 Vol.3 No.4（1975 年 3 月）第 8 页读者来信，CHM 档案扫描",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "Total Cost TV Typewriter 133.00 ASCII Keyboard 39.00 UART 35.00 Mark-8 with 1K words 278.00 Cassette tape recorder free Television display free $485.00"
+        }
+      ],
+      "note": "引文按第 8 页左下的印刷原文抄录，各项目在原件里各占一行。文字层的 OCR 很差，278.00 被认成 27&00。合计对得上：133 + 39 + 35 + 278 = 485。写信人是加州 Lemoore 的 Gary T. Post，他的电视机和录音机标的是 free。"
+    },
+    {
+      "id": "F-531",
+      "claim": "到 1975 年春，加州 Sunnyvale 的一家邮购商已按 145 美元出售 Mark-8 的整套芯片：8008、全部电阻和电容、全部 74 系列集成电路和 8 片 2102 内存（1K）。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "People's Computer Company 报 Vol.3 No.4（1975 年 3 月）第 8 页读者来信，CHM 档案扫描",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "The Maxi-kit with 1K memory (1-8008, all resistors, all .1 disc capacitors, and all 7400's, plus 8-2102's) for $145 is sold by"
+        }
+      ],
+      "note": "这是 1975 年的情况，内存是 2102 而不是 1101。引文按第 8 页右栏的印刷原文抄录，止于公司名之前，因为公司名的小字我看图读不准。文字层的 OCR 很差。"
+    },
+    {
+      "id": "F-532",
+      "claim": "1975 年 2 月号《Radio-Electronics》第 98 页 Bill Godbout Electronics 的广告里，8008 卖 50.00 美元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "People's Computer Company 报 Vol.3 No.4（1975 年 3 月）第 8 页读者来信，CHM 档案扫描",
+          "url": "https://archive.computerhistory.org/resources/access/text/2017/09/102661095/102661095-05-v3-n4-acc.pdf",
+          "quote": "Bill Godbout Electronics, Box 2673, Oakland Airport, Ca. 94614, Advertising, in Feb. '75 issue, page 98 lists 8008's for $50.00"
+        }
+      ],
+      "note": "出自读者来信的转述，我没有打开 1975 年 2 月号核对广告本身。引文按第 8 页右栏的印刷原文抄录。"
+    },
+    {
+      "id": "F-533",
+      "claim": "同一期杂志上，Southwest Technical Products 的广告卖一种 48 键、带 ASCII 编码器的键盘套件 KDB-1，39.95 美元包邮。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 74 页广告",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "KDB -1 Kit $39.95 ppd S WT Southwest Technical Products Corporation DEPT. RE 219 W. Rhapsody San Antonio, Texas 78216"
+        },
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 74 页广告",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "* 48 Keys * ASC -II Encoder * For: Computers Terminals TV Typewriters Calculators RTTY Displays CATV and more"
+        }
+      ],
+      "note": "广告说这种键盘适用于 Radio-Electronics 的 TV Typewriter 和电传式显示器，需要 +5 伏 100 毫安。"
+    },
+    {
+      "id": "F-534",
+      "claim": "Mark-8 由六个模块组成：CPU、内存地址与手工控制、输入多路器、内存、输出、读出。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The basic Minicomputer consists of six modules: I. Main CPU module. 2. Memory Address /Manual Control module. 3. Input Multiplexer module. 4. Memory module. 5. Output module. 6. Readout module."
+        }
+      ],
+      "note": "各模块管什么见笔记 5.1。"
+    },
+    {
+      "id": "F-535",
+      "claim": "六块电路板都是双面板，孔没有金属化，元件和线的两面都要焊。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页图注",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "PRINTED -CIRCUIT BOARD ASSEMBLY is a stack of six 2 -sided boards. Molex connectors and cables are used to interconnect the boards and to connect the boards to the front -panel controls."
+        },
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Construction 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The printed circuits are double sided, but the holes have not been plated through to keep the cost down. It will be necessary to be sure that both sides of the components are soldered to the board."
+        }
+      ],
+      "note": "扫描件是图像，引文按第 6 页左栏的印刷原文抄录。"
+    },
+    {
+      "id": "F-536",
+      "claim": "六块板之间不用专门的接插件，而是用最多 41 根线沿着板的底部穿连起来。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "All six circuit boards are connected by a series of up to 41 wires which are laced through the bottoms of the boards. All but a few are parallel connections."
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999），Plans For Improvement 一节",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "The original boards got connected by wires threaded from board to board along one edge. Soldering in the boards made it difficult to make modifications."
+        }
+      ],
+      "note": "资料包的理由：这样能把板子像扇子一样打开来测试，也省掉昂贵和专用的接插件。"
+    },
+    {
+      "id": "F-537",
+      "claim": "基本配置有两个 8 位输入口和四个 8 位输出口。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Two 8 -hit input ports are provided for get- ting data into the computer and four 8 -bit output ports are provided to output data to external devices."
+        }
+      ],
+      "note": "OCR 把第一个 8-bit 认成了 8-hit。杂志第 31 页说可以再加一块输出板，多用三个锁存器。"
+    },
+    {
+      "id": "F-538",
+      "claim": "前面板上有 32 个 LED，分四组各 8 个，显示 HI 地址、LO 地址、内存数据和输出端口 0。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 33 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The LED Register Display module pro- vides you with a visual indication of the con- tents of the HI and LO address latches and the memory data in the selected memory lo- cation indicated by that address. Output port 0 is also located on the Readout module and it may be used in programming to give a visual output of a byte of data. Each of the output registers is represented by eight LED indicators, 1 = ON, 0 = OFF."
+        },
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，My Mark-8 Computer 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "the top bank of 8 LED's held the high-order 6 bits of the address (H), and the next bank was the lower 8 bits of the address (L). The next lower bank was the 8-bit memory data at the above address (M), and the bottom bank was just a visible output port."
+        }
+      ],
+      "note": "零件表：D1 thru D32 - MV-50, MV-5020 or equivalent Red, visible LED's，各串 220 欧电阻。"
+    },
+    {
+      "id": "F-539",
+      "claim": "前面板上有 8 个开关组成开关寄存器（Switch Register），是手工往计算机里送数据的办法。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Controls 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "Since we are working with an 8-bit computer, eight switches are provided on the Interrupt Instruction Port. This is called the Switch Register or SR and it is one way to get data into the computer under manual control."
+        }
+      ],
+      "note": "扫描件是图像，引文按第 6 页右栏的印刷原文抄录。"
+    },
+    {
+      "id": "F-540",
+      "claim": "前面板上有一个 INTERRUPT/JAM 开关，拨到 JAM 时把开关寄存器的数据压到 I/O 总线上；开动计算机之前必须拨回 INTERRUPT 位。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Controls 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "This Jam mode is useful only when the computer is not operating, but before we start the computer the INTERRUPT/JAM control switch must be in the normal INTERRUPT position."
+        }
+      ],
+      "note": "同页：When the Jam is at ground, this forces the SL0 signal to also go to ground. When this happens, the 8267 multiplexers are held in the state which allows the data present at the Interrupt Instruction Port to be placed on the I/O bus。"
+    },
+    {
+      "id": "F-541",
+      "claim": "前面板上的 RUN/SINGLE STEP 开关决定计算机是全速运行还是一步一步走；全速是每秒 50,000 步。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Controls 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The Mark-8 has a RUN/SINGLE STEP switch which allows us to either run the program at the normal computer speed of 50,000 steps per second, or a step at a time."
+        }
+      ],
+      "note": "单步模式下每按一次 SINGLE STEP 开关走一个完整的计算机周期。"
+    },
+    {
+      "id": "F-542",
+      "claim": "往内存里装数据靠四个瞬时开关 LOAD ADDRESS-HI、LOAD ADDRESS-LO、DEPOSIT 和 EXAMINE；用它们时 INTERRUPT/JAM 必须在 JAM 位，RUN/SINGLE STEP 必须在 SINGLE STEP 位。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 7 页，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "When using any one of these next four controls, the INTERRUPT/JAM switch must be in the JAM position and the RUN/SINGLE STEP switch must be in the SINGLE STEP position."
+        },
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 7 页，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The LOAD ADDRESS-HI or LAH switch allows us to load the HI address latch with the number currently set on the switches in the switch register."
+        }
+      ],
+      "note": "同页：按一下 DEPOSIT 后地址自动加一（The memory address is automatically incremented when we actuate the DEPOSIT switch）；操作台上没有 START 按钮，启动办法见 F-543。"
+    },
+    {
+      "id": "F-543",
+      "claim": "Mark-8 没有 START 按钮。启动程序的办法是：在开关寄存器上拨出 104（无条件跳转），按 INTERRUPT，再按 SINGLE STEP，然后分两次送入起始地址的低字节和高字节，最后切到 RUN。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 7 页右栏，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "we return to the INTERRUPT mode and we enter 104 on the switches in the switch register. We then depress the INTERRUPT switch and then the SINGLE STEP switch. We then enter the low address of the start of the program on the switches and actuate SINGLE STEP, followed by the high address and the actuation of SINGLE STEP. We have now entered a multiple byte instruction. If we now switch to the RUN mode, the program will run."
+        }
+      ],
+      "note": "104 是八进制的无条件跳转指令。同页原话：You may have wondered, since there is no START pushbutton on the operators console。停机的办法是开关寄存器拨 377 后按 INTERRUPT。"
+    },
+    {
+      "id": "F-544",
+      "claim": "Mark-8 用晶体振荡器产生两相时钟，不需要调整。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The computer is controlled by a 2-phase clock supplied by a crystal oscillator which controls the pulse widths and frequency."
+        },
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页 Check-out and start-up 第 3 步，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "Since the Mark-8 uses a crystal clock, no clock adjustments are necessary."
+        }
+      ],
+      "note": "CPU 时钟频率的赫兹数我没有直接出处。由 20 µs 一个机器周期推出两相时钟各 500 kHz 是我的推算，不在本条里；请用 Intel 手册核实。泰特斯说 Intel 原电路用的是四个单稳态，他改成晶体振荡器（回忆录：I used a crystal oscillator）。"
+    },
+    {
+      "id": "F-545",
+      "claim": "Mark-8 执行指令的每个字节要 20 微秒，一条基本指令 20 到 60 微秒。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 30 页",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "The computer takes 20 ps to execute each byte of these instructions, so the time to execute any of the basic instructions may vary from 20 to Ell ps. The time that the computer takes to execute one byte of the instruction is called the computer's cycle time."
+        }
+      ],
+      "note": "OCR 把 µs 认成 ps，把 60 认成 Ell；资料包扫描件第 2 页的图像是 20 µs 到 60 µs。杂志接着说多数小型机的周期比 Mark-8 快十倍左右。"
+    },
+    {
+      "id": "F-546",
+      "claim": "资料包嘱咐用低瓦数的烙铁，把元件两面的引脚都焊到板上；没有元件的孔要穿一小段线，两面焊通。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Construction 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "Short pieces of wire are inserted into these holes and soldered on both sides of the board to give a continuous current path. Use a low-wattage soldering iron and be sure that pins and components are soldered to both sides of the board."
+        }
+      ]
+    },
+    {
+      "id": "F-547",
+      "claim": "资料包要求给 8008 用 Molex 型 IC 插座，而且在说明叫你插上之前先别把 8008 插进电路。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 6 页 Construction 一节，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "It is best to use Molex-type IC connectors for the 8008 microprocessor integrated circuit since some tests will be performed before it is placed in its circuit. Do not put the circuit in its socket before the instructions tell you to do so."
+        }
+      ]
+    },
+    {
+      "id": "F-548",
+      "claim": "通电检查时先不插 8008：插座各脚对地应在 0 到 +5 伏之间，只有 1 脚是 -9 伏；别的脚也是 -9 伏就说明有焊桥。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页 Check-out and start-up 第 3 步，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "Voltages should read between ground and +5 volts. Only one pin, pin 1, should be at -9 volts. If others are at -9 volts, check for solder bridges. Turn the power OFF and insert the 8008 IC."
+        }
+      ]
+    },
+    {
+      "id": "F-549",
+      "claim": "插上 8008 再通电，面板上的 5 伏和 9 伏指示灯应该亮；不亮说明接线接触不良或短路。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页 Check-out and start-up 第 4 步，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The 5-volt and 9-volt LED indicators should light. If they do not this could indicate either a poor connection or a short in the wiring."
+        }
+      ],
+      "note": "零件表的控制面板部分只列了一个 LED，和这里的两个指示灯对不上，是面板上两个还是电源上两个没查清。"
+    },
+    {
+      "id": "F-550",
+      "claim": "资料包的第一段测试程序只有三个字节（104 000 000），用来检验微处理器能不能工作，跑完后跳回 0 号单元。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页右栏，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "Load LO = 000 Load HI = 000 Deposit = 104 Deposit = 000 Deposit = 000 This short program is used to test the operation of the microprocessor."
+        },
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页右栏，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "If the program does not run turn off the power and check the connections to the CPU module and be sure that all components and wires are soldered through the board on both sides."
+        }
+      ],
+      "note": "引文里的装入步骤在原件里各占一行。同页原话：Now as you actuate the SINGLE STEP switch, the program should run through and then jump back to the start at location 00 000。"
+    },
+    {
+      "id": "F-551",
+      "claim": "资料包的第二段测试程序把一个寄存器不断加一，送到输出端口 0，LED 看起来像二进制计数器。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mark-8 补充资料包（Radio-Electronics，1974）扫描件第 8 页右栏，8008chron.com",
+          "url": "https://www.8008chron.com/mark8.pdf",
+          "quote": "The next program will test the computer in a more dynamic mode. It will increment the contents of a register and will then display it on the LED output for output port 0."
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer》问答部分（1999-04-05 定稿）",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "Then I recall running a simple test that incremented a register in the 8008 and put out the binary bit pattern to an output port."
+        }
+      ],
+      "note": "清单在扫描件第 9 页，标题 REGISTER INCREMENT TEST PROGRAM，共 19 个字节，全在 0 页。同页原话：The computer should now be counting or incrementing the output port 0, making it look like a binary counter。与 docs/brief.md 第 3 节说的泰特斯第一个程序一致。"
+    },
+    {
+      "id": "F-552",
+      "claim": "1974 年装过一台的 Terry Ritter 回忆：Mark-8 不是套件，能买到的只有图纸和一套电路板，TTL 芯片、电容、32 片 1101 内存、16 个开关、32 个 LED 都要自己买齐，然后才能往板上焊元件、连线。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，The Way It Was 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "The Mark-8 was not a kit. One could get schematics and a set of circuit boards. Then I had to order the right TTL digital logic chips, many disc capacitors, 32 \"1101\" 256-bit memory chips (a full 1K bytes!), 16 switches, 32 light-emitting diodes (LED's), and so on. Only then could I solder parts to the boards, and wire things up."
+        }
+      ],
+      "note": "Ritter 1974 年秋是得克萨斯大学奥斯汀分校工程系三年级学生，自己装的是 1K 内存。"
+    },
+    {
+      "id": "F-553",
+      "claim": "Ritter 的机器第一次通电时不能工作，他排查出多处错误，多数是 IC 引脚之间搭接短路，又换了几件坏元件，到 1974 年 10 月才正常。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，The Way It Was 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "When first built and powered, naturally the computer did not work. I had to trace down various errors (often, shorted connections between IC pins), and replace a few bad parts. But by October 1974 the computer _did_ work."
+        }
+      ],
+      "note": "网页渲染时 did 是斜体，webReader 会显示成 _did_。"
+    },
+    {
+      "id": "F-554",
+      "claim": "Ritter 的 Mark-8 板子没有金属化孔，IC 引脚要靠焊锡把两面连通，所以他除了 8008 之外不用插座。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，The Way It Was 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "The original double-sided PC-boards did not have plated through holes, and often expected the IC or socket pins to connect between runs on the top and bottom. Using sockets would have been tricky, because they had to be soldered both on the top and the bottom of the board, and then the top joint could not be inspected easily. So I did not use sockets, except for the 8008 itself."
+        }
+      ],
+      "note": "因此换一颗坏芯片要先把引脚剪掉，再逐个焊开、通孔（同页：To remove an old chip I would chop off the pins with diagonal cutters, then unsolder each pin and clear each hole, one at a time）。"
+    },
+    {
+      "id": "F-555",
+      "claim": "Ritter 自己做了 +5 伏和 -9 伏两台线性电源，用 723 稳压芯片，发热很大；键盘和电传的接口也是他自己做的。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，Computer and Power Supplies 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "To the right we see the two power supplies, one each for +5 volts and -9 volts. These were linear supplies based on 723 regulator chips, and they got hot."
+        },
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，The Way It Was 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "Of course I also had to design and build the power supplies and interface a keyboard and, very soon, a teletype."
+        }
+      ]
+    },
+    {
+      "id": "F-556",
+      "claim": "Ritter 的面板开关触点脏，出了很多问题。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，Computer and Power Supplies 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "I had a lot of switch dirty contact problems."
+        }
+      ],
+      "note": "他的开关是装在剪下的芯片包装条上的塑料拨动开关。"
+    },
+    {
+      "id": "F-557",
+      "claim": "Ritter 的 Mark-8 没有机箱，也没有框架；板与板之间不用底板，直接用镀锡总线焊连。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，My Mark-8 Computer 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "Note the lack of a case, or even a frame to hold the cards."
+        },
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，My Mark-8 Computer 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "Instead of using a backplane, I just wired the boards together with tinned bus wire."
+        }
+      ]
+    },
+    {
+      "id": "F-558",
+      "claim": "Mark-8 的板子和连线是焊出来的，不是绕接：零件表每块板的杂项都是 24 号线和焊锡。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Radio-Electronics 1974 年 7 月号第 32 页零件表",
+          "url": "https://www.worldradiohistory.com/Archive-Radio-Electronics/70s/1974/Radio-Electronics-1974-07.pdf",
+          "quote": "Misc -PC board, No. 24 wire, solder"
+        },
+        {
+          "title": "Terry Ritter《A Mark-8 Experience》，The Way It Was 一节",
+          "url": "https://ciphersbyritter.com/MARK8/MARK8.HTM",
+          "quote": "Later I did use Molex socket-pins on an add-in 2102 memory board, which gave me a full 4K of main memory!"
+        }
+      ],
+      "note": "Ritter 只在后来加的 2102 内存板上用了绕接插座引脚，Mark-8 的六块主板是焊的。原刊和资料包都没有提绕接。"
+    },
+    {
+      "id": "F-559",
+      "claim": "泰特斯的样机是用 Veroboard 点对点焊出来的；第一次插上电源就能工作，只出过一根 IC 引脚弯了碰到邻脚造成短路的问题。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999），Prototype 一节",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "My prototype of the entire computer was wired point to point using Veroboard."
+        },
+        {
+          "title": "Jon Titus《The Mark-8 Minicomputer, Part 1: The Beginning》回忆录（1999），Prototype 一节",
+          "url": "https://bytecollector.com/archive/mark_8/Misc/JonTitusStory.PDF",
+          "quote": "I did have one bent pin on an IC that causes a problem, but I quickly found the pin, which was rubbing against an adjacent pin and causing a short."
+        }
+      ],
+      "note": "这是泰特斯 1973 年的样机，不是别人照资料包装的机器。同节原话：I plugged in the power supply and the computer worked the first time。"
+    },
+    {
+      "id": "F-560",
+      "claim": "泰特斯 2023 年说，资料包的电路图里有错，责任在他校对时漏掉了几处连线。",
+      "topic": "mark8_hardware",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Hackaday 2023《Forget The Altair! Remember The Mark-8!》评论区泰特斯本人的留言（2023-12-16）",
+          "url": "https://hackaday.com/2023/12/16/forget-the-altair-remember-the-mark-8/",
+          "quote": "I apologize for any errors in the schematic diagrams in the Radio-Electronics booklet. It was my job to proofread them and obviously I must have missed a few connections."
+        }
+      ],
+      "note": "泰特斯 1999 年又说过他从没收到过 Mark-8 跑不起来的投诉（回忆录：I never received one complaint that the Mark-8 wouldn't run）。哪张图错在哪没查到。"
+    }
+  ]
+}

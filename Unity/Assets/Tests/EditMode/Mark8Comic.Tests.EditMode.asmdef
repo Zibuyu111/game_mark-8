@@ -1,0 +1,26 @@
+{
+    "name": "Mark8Comic.Tests.EditMode",
+    "rootNamespace": "Mark8Comic.Tests.EditMode",
+    "references": [
+        "Mark8Comic.Core",
+        "Mark8Comic.Runtime",
+        "UnityEngine.UI",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
