@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="8" height="4" tilewidth="64" tileheight="64" infinite="0" nextlayerid="7" nextobjectid="100">
+  <properties>
+    <property name="title" value="旧货店" />
+    <property name="outdoor" value="false" type="bool" />
+  </properties>
+  <tileset firstgid="1" source="atlases/surplus_shop.tsx" />
+  <layer id="1" name="Ground" width="8" height="4">
+    <data encoding="csv">
+1,2,3,4,5,6,7,8,
+9,10,11,12,13,14,15,16,
+17,18,19,20,21,22,23,24,
+25,26,27,28,29,30,31,32
+</data>
+  </layer>
+  <layer id="2" name="Furniture" width="8" height="4">
+    <data encoding="csv">
+33,34,35,36,37,38,39,40,
+41,42,43,44,45,46,47,48,
+49,50,51,52,53,54,55,56,
+57,58,59,60,61,62,63,64
+</data>
+  </layer>
+  <layer id="3" name="Foreground" width="8" height="4">
+    <data encoding="csv">
+65,66,67,68,69,70,71,72,
+73,74,75,76,77,78,79,80,
+81,82,83,84,85,86,87,88,
+89,90,91,92,93,94,95,96
+</data>
+  </layer>
+  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
+    <object id="1" type="walk" x="11" y="169">
+      <polygon points="0,0 35,-22 67,-15 91,8 158,32 208,26 236,0 284,6 293,31 330,19 360,37 365,62 0,62" />
+    </object>
+    <object id="2" type="walk" x="23" y="193">
+      <polyline points="0,0 61,6 151,29 218,21 250,-10" />
+    </object>
+    <object id="3" type="walk" x="84" y="199">
+      <polyline points="0,0 -22,-38" />
+    </object>
+    <object id="4" type="walk" x="241" y="214">
+      <polyline points="0,0 86,8 110,-7" />
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Interactions" color="#ffe088">
+    <object id="20" name="Player Entry" type="spawn" x="23" y="193">
+      <point />
+    </object>
+    <object id="21" name="出店去邮筒" type="door" x="23" y="193">
+      <point />
+      <properties>
+        <property name="target" value="mailbox_day" />
+      </properties>
+    </object>
+    <object id="22" name="1101 零件柜" type="inspect" x="62" y="161">
+      <point />
+      <properties>
+        <property name="note" value="这一排共 8 片 1101。每片提供一位，八位才能拼成一个字节。" />
+        <property name="prop" value="chip1101" />
+        <property name="activity" value="n03" />
+      </properties>
+    </object>
+    <object id="23" name="柜台上的芯片" type="talk" x="273" y="183">
+      <point />
+      <properties>
+        <property name="note" value="你在找 8008？先核对芯片上的型号，别只看卖家开价。" />
+        <property name="prop" value="chip8008" />
+        <property name="actor" value="sal" />
+        <property name="actorX" value="287" type="int" />
+        <property name="actorY" value="162" type="int" />
+        <property name="speaker" value="报社老板" />
+      </properties>
+    </object>
+    <object id="24" name="去零件市场" type="door" x="351" y="207">
+      <point />
+      <properties>
+        <property name="target" value="parts_market" />
+      </properties>
+    </object>
+  </objectgroup>
+</map>

@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="8" height="4" tilewidth="64" tileheight="64" infinite="0" nextlayerid="7" nextobjectid="100">
+  <properties>
+    <property name="title" value="车库旧货摊" />
+    <property name="outdoor" value="true" type="bool" />
+  </properties>
+  <tileset firstgid="1" source="atlases/yard_sale.tsx" />
+  <layer id="1" name="Ground" width="8" height="4">
+    <data encoding="csv">
+1,2,3,4,5,6,7,8,
+9,10,11,12,13,14,15,16,
+17,18,19,20,21,22,23,24,
+25,26,27,28,29,30,31,32
+</data>
+  </layer>
+  <layer id="2" name="Furniture" width="8" height="4">
+    <data encoding="csv">
+33,34,35,36,37,38,39,40,
+41,42,43,44,45,46,47,48,
+49,50,51,52,53,54,55,56,
+57,58,59,60,61,62,63,64
+</data>
+  </layer>
+  <layer id="3" name="Foreground" width="8" height="4">
+    <data encoding="csv">
+65,66,67,68,69,70,71,72,
+73,74,75,76,77,78,79,80,
+81,82,83,84,85,86,87,88,
+89,90,91,92,93,94,95,96
+</data>
+  </layer>
+  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
+    <object id="1" type="walk" x="10" y="184">
+      <polygon points="0,0 101,-3 133,-31 130,-52 149,-67 163,-48 161,-26 184,-3 224,-3 253,6 304,-8 327,-35 350,-18 339,7 271,44 1,47" />
+    </object>
+    <object id="2" type="walk" x="33" y="211">
+      <polyline points="0,0 92,4 146,-22 186,-22 221,-6 278,-20 312,-45" />
+    </object>
+    <object id="3" type="walk" x="179" y="189">
+      <polyline points="0,0 -16,-43 -29,-56" />
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Interactions" color="#ffe088">
+    <object id="20" name="Player Entry" type="spawn" x="33" y="211">
+      <point />
+    </object>
+    <object id="21" name="回街角邮筒" type="door" x="33" y="211">
+      <point />
+      <properties>
+        <property name="target" value="mailbox_day" />
+      </properties>
+    </object>
+    <object id="22" name="旧收音机" type="inspect" x="150" y="133">
+      <point />
+      <properties>
+        <property name="note" value="收音机天线还能伸缩，木壳边角已经有些磨损。" />
+        <property name="prop" value="radio_old" />
+      </properties>
+    </object>
+    <object id="23" name="去大学机房" type="door" x="345" y="166">
+      <point />
+      <properties>
+        <property name="target" value="campus_lab" />
+      </properties>
+    </object>
+    <object id="24" name="去零件市场" type="door" x="254" y="205">
+      <point />
+      <properties>
+        <property name="target" value="parts_market" />
+      </properties>
+    </object>
+  </objectgroup>
+</map>

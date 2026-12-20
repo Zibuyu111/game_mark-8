@@ -32,7 +32,8 @@ namespace Mark8Comic.Editor
 
         private void OnPreprocessTexture()
         {
-            if (assetPath.Replace('\\', '/').StartsWith("Assets/Resources/StoryMaps/"))
+            var path = assetPath.Replace('\\', '/');
+            if (path.StartsWith("Assets/Resources/StoryMaps/") || path.StartsWith("Assets/Resources/MapActors/"))
             {
                 var atlas = (TextureImporter)assetImporter;
                 atlas.textureType = TextureImporterType.Default;
@@ -71,7 +72,7 @@ namespace Mark8Comic.Editor
             AssetDatabase.Refresh();
             foreach (var dir in new[] { "Assets/Resources/Pages", "Assets/Resources/UI", "Assets/Resources/Workshop",
                          "Assets/Resources/StoryActors", "Assets/Resources/StorySets", "Assets/Resources/StoryProps",
-                         "Assets/Resources/StoryTiles", "Assets/Resources/StoryMaps" })
+                         "Assets/Resources/StoryTiles", "Assets/Resources/StoryMaps", "Assets/Resources/MapActors" })
             {
                 if (!AssetDatabase.IsValidFolder(dir)) continue;
                 foreach (var guid in AssetDatabase.FindAssets("t:Texture2D", new[] { dir }))

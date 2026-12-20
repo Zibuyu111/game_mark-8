@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="8" height="4" tilewidth="64" tileheight="64" infinite="0" nextlayerid="7" nextobjectid="100">
+  <properties>
+    <property name="title" value="无线电俱乐部" />
+    <property name="outdoor" value="false" type="bool" />
+  </properties>
+  <tileset firstgid="1" source="atlases/club_room.tsx" />
+  <layer id="1" name="Ground" width="8" height="4">
+    <data encoding="csv">
+1,2,3,4,5,6,7,8,
+9,10,11,12,13,14,15,16,
+17,18,19,20,21,22,23,24,
+25,26,27,28,29,30,31,32
+</data>
+  </layer>
+  <layer id="2" name="Furniture" width="8" height="4">
+    <data encoding="csv">
+33,34,35,36,37,38,39,40,
+41,42,43,44,45,46,47,48,
+49,50,51,52,53,54,55,56,
+57,58,59,60,61,62,63,64
+</data>
+  </layer>
+  <layer id="3" name="Foreground" width="8" height="4">
+    <data encoding="csv">
+65,66,67,68,69,70,71,72,
+73,74,75,76,77,78,79,80,
+81,82,83,84,85,86,87,88,
+89,90,91,92,93,94,95,96
+</data>
+  </layer>
+  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
+    <object id="1" type="walk" x="8" y="125">
+      <polygon points="0,0 31,-2 36,29 61,65 123,79 170,90 302,87 327,58 319,33 345,18 373,31 363,68 340,106 0,106" />
+    </object>
+    <object id="2" type="walk" x="22" y="214">
+      <polyline points="0,0 66,-1 123,5 293,8 336,-23 317,-54" />
+    </object>
+    <object id="3" type="walk" x="22" y="214">
+      <polyline points="0,0 0,-59 7,-91 3,-110" />
+    </object>
+    <object id="4" type="walk" x="29" y="123">
+      <polyline points="0,0 2,18" />
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Interactions" color="#ffe088">
+    <object id="20" name="Player Entry" type="spawn" x="22" y="214">
+      <point />
+    </object>
+    <object id="21" name="出门到街角" type="door" x="26" y="116">
+      <point />
+      <properties>
+        <property name="target" value="newsstand_dusk" />
+      </properties>
+    </object>
+    <object id="22" name="杂志架" type="inspect" x="35" y="165">
+      <point />
+      <properties>
+        <property name="note" value="旧期刊夹着一页邮购广告。纸上还留着上次抄地址的铅笔印。" />
+        <property name="prop" value="magazine" />
+        <property name="activity" value="n01a" />
+        <property name="followup" value="邮购地址抄好了。" />
+        <property name="confirm" value="去寄订单" />
+      </properties>
+    </object>
+    <object id="23" name="和雷说话" type="talk" x="341" y="169">
+      <point />
+      <properties>
+        <property name="note" value="图纸和空板有了。内存和 CPU 得咱们自己跑一趟。" />
+        <property name="prop" value="booklet" />
+        <property name="activity" value="n01b" />
+        <property name="actor" value="ray" />
+        <property name="actorX" value="352" type="int" />
+        <property name="actorY" value="139" type="int" />
+        <property name="speaker" value="雷" />
+        <property name="followup" value="要一起看看图纸吗？" />
+        <property name="confirm" value="请教雷" />
+      </properties>
+    </object>
+    <object id="60" name="无线电台" type="switch" x="332" y="184">
+      <point />
+      <properties>
+        <property name="effect" value="radio" />
+        <property name="note" value="收音机调到台站，指示灯亮起。" />
+        <property name="offNote" value="关掉无线电，房间安静下来。" />
+      </properties>
+    </object>
+  </objectgroup>
+</map>

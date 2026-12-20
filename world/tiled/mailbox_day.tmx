@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="8" height="4" tilewidth="64" tileheight="64" infinite="0" nextlayerid="7" nextobjectid="100">
+  <properties>
+    <property name="title" value="街角邮筒" />
+    <property name="outdoor" value="true" type="bool" />
+  </properties>
+  <tileset firstgid="1" source="atlases/mailbox_day.tsx" />
+  <layer id="1" name="Ground" width="8" height="4">
+    <data encoding="csv">
+1,2,3,4,5,6,7,8,
+9,10,11,12,13,14,15,16,
+17,18,19,20,21,22,23,24,
+25,26,27,28,29,30,31,32
+</data>
+  </layer>
+  <layer id="2" name="Furniture" width="8" height="4">
+    <data encoding="csv">
+33,34,35,36,37,38,39,40,
+41,42,43,44,45,46,47,48,
+49,50,51,52,53,54,55,56,
+57,58,59,60,61,62,63,64
+</data>
+  </layer>
+  <layer id="3" name="Foreground" width="8" height="4">
+    <data encoding="csv">
+65,66,67,68,69,70,71,72,
+73,74,75,76,77,78,79,80,
+81,82,83,84,85,86,87,88,
+89,90,91,92,93,94,95,96
+</data>
+  </layer>
+  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
+    <object id="1" type="walk" x="75" y="143">
+      <polygon points="0,0 24,-24 87,-4 128,0 158,-21 181,-17 221,7 250,-21 276,0 256,26 179,72 139,53" />
+    </object>
+    <object id="2" type="walk" x="94" y="145">
+      <polyline points="0,0 45,7 120,34 158,51 222,20 240,0" />
+    </object>
+    <object id="3" type="walk" x="214" y="179">
+      <polyline points="0,0 15,-32 34,-40" />
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Interactions" color="#ffe088">
+    <object id="20" name="Player Entry" type="spawn" x="94" y="145">
+      <point />
+    </object>
+    <object id="21" name="回到报摊" type="door" x="94" y="145">
+      <point />
+      <properties>
+        <property name="target" value="newsstand_dusk" />
+      </properties>
+    </object>
+    <object id="22" name="邮筒投信口" type="inspect" x="248" y="139">
+      <point />
+      <properties>
+        <property name="note" value="投信口下方写着收信时间。寄出的订单还要等几天才有回音。" />
+        <property name="prop" value="envelope" />
+      </properties>
+    </object>
+    <object id="23" name="去旧货店" type="door" x="334" y="145">
+      <point />
+      <properties>
+        <property name="target" value="surplus_shop" />
+      </properties>
+    </object>
+    <object id="24" name="去车库旧货摊" type="door" x="252" y="196">
+      <point />
+      <properties>
+        <property name="target" value="yard_sale" />
+      </properties>
+    </object>
+  </objectgroup>
+</map>

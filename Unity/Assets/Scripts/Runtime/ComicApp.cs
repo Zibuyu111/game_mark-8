@@ -159,6 +159,7 @@ namespace Mark8Comic.Runtime
             {
                 NodeData node;
                 if (Manager.TryGetNode(nodeId, out node) && node.kind == NodeKinds.Code) return; // 终章交给 ICodePanel
+                if (OpenNodeMap(nodeId)) return;
                 if (storyActivity.TryShow(nodeId)) return;
                 choicePanel.Show(node);
             };
@@ -323,7 +324,8 @@ namespace Mark8Comic.Runtime
                 || mapExplorer.IsVisible
                 || codePanel.IsVisible || chapterSelect.gameObject.activeSelf || collection.gameObject.activeSelf
                 || Manager.Ended) return false;
-            return (!Manager.HasPendingChoice && Stage.Advance()) || Manager.TryAdvance();
+            return (!Manager.HasPendingChoice && Stage.Advance()) ||
+                (Manager.HasPendingChoice && OpenNodeMap(Manager.CurrentPendingNodeId)) || Manager.TryAdvance();
         }
 
         public bool Previous()
@@ -342,6 +344,7 @@ namespace Mark8Comic.Runtime
             Saves.Reset();
             CloseAllPanels();
             codePanel.ResetStory();
+            mapExplorer.ResetWorld();
             Stage.ResetScene();
             Manager.Restart();
             SetFreeModeAvailable(false);
@@ -426,6 +429,20 @@ namespace Mark8Comic.Runtime
             mapExplorer.Hide();
         }
 
+        private bool OpenNodeMap(string node)
+        {
+            switch (node)
+            {
+                case "n01": return mapExplorer.Show("club_room");
+                case "n03": return mapExplorer.Show("surplus_shop");
+                case "n05": return mapExplorer.Show("parts_market");
+                case "n06": return mapExplorer.Show("workbench");
+                case "n07":
+                case "n08": return mapExplorer.Show("desk_wall");
+                default: return false;
+            }
+        }
+
         private bool CanUseMapActivity(string activity)
         {
             if (activity == "assembly") return Manager.AssemblyPending && !Stage.HasNext;
@@ -437,7 +454,11 @@ namespace Mark8Comic.Runtime
         {
             if (!CanUseMapActivity(activity)) return false;
             CloseMap();
-            if (activity == "assembly") return Manager.TryAdvance();
+            if (activity == "assembly")
+            {
+                assemblyBench.Show();
+                return true;
+            }
             if (activity == "n01a" || activity == "n01b") Manager.ChooseOption(activity);
             else storyActivity.TryShow(activity);
             return true;

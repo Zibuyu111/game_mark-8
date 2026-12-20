@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="8" height="4" tilewidth="64" tileheight="64" infinite="0" nextlayerid="7" nextobjectid="100">
+  <properties>
+    <property name="title" value="工作台" />
+    <property name="outdoor" value="false" type="bool" />
+  </properties>
+  <tileset firstgid="1" source="atlases/workbench.tsx" />
+  <layer id="1" name="Ground" width="8" height="4">
+    <data encoding="csv">
+1,2,3,4,5,6,7,8,
+9,10,11,12,13,14,15,16,
+17,18,19,20,21,22,23,24,
+25,26,27,28,29,30,31,32
+</data>
+  </layer>
+  <layer id="2" name="Furniture" width="8" height="4">
+    <data encoding="csv">
+33,34,35,36,37,38,39,40,
+41,42,43,44,45,46,47,48,
+49,50,51,52,53,54,55,56,
+57,58,59,60,61,62,63,64
+</data>
+  </layer>
+  <layer id="3" name="Foreground" width="8" height="4">
+    <data encoding="csv">
+65,66,67,68,69,70,71,72,
+73,74,75,76,77,78,79,80,
+81,82,83,84,85,86,87,88,
+89,90,91,92,93,94,95,96
+</data>
+  </layer>
+  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
+    <object id="1" type="walk" x="108" y="200">
+      <polygon points="0,0 23,-20 45,-26 65,-9 101,-4 118,-23 118,-41 144,-44 157,-28 146,-10 165,-6 196,-25 218,-8 201,24 181,31 1,31" />
+    </object>
+    <object id="2" type="walk" x="126" y="204">
+      <polyline points="0,0 31,2 88,13 150,12 180,-10" />
+    </object>
+    <object id="3" type="walk" x="214" y="217">
+      <polyline points="0,0 27,-32 28,-46" />
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Interactions" color="#ffe088">
+    <object id="20" name="Player Entry" type="spawn" x="126" y="204">
+      <point />
+    </object>
+    <object id="21" name="回到卧室" type="door" x="126" y="204">
+      <point />
+      <properties>
+        <property name="target" value="bedroom_night" />
+      </properties>
+    </object>
+    <object id="22" name="检修主板" type="inspect" x="242" y="171">
+      <point />
+      <properties>
+        <property name="note" value="1 脚的对地电压应是 −9 V。在其他引脚读到相同值时，检查焊桥。" />
+        <property name="prop" value="multimeter" />
+        <property name="activity" value="n06" />
+      </properties>
+    </object>
+    <object id="23" name="装机和接线" type="inspect" x="306" y="194">
+      <point />
+      <properties>
+        <property name="note" value="装好 CPU、内存和前面板，再连接电传机。装机台里有分步手册。" />
+        <property name="prop" value="pcb" />
+        <property name="activity" value="assembly" />
+      </properties>
+    </object>
+    <object id="24" name="到书桌前" type="door" x="276" y="216">
+      <point />
+      <properties>
+        <property name="target" value="desk_wall" />
+      </properties>
+    </object>
+    <object id="60" name="台灯" type="switch" x="163" y="198">
+      <point />
+      <properties>
+        <property name="effect" value="lamp" />
+        <property name="note" value="台灯亮了，工作台上的焊点清楚多了。" />
+        <property name="offNote" value="台灯熄灭了。" />
+      </properties>
+    </object>
+  </objectgroup>
+</map>

@@ -283,6 +283,14 @@ namespace Mark8Comic.Runtime
                 }
                 var option = node.options.Find(o => node.kind == NodeKinds.Story || o.correct);
                 Require(option != null, "节点没有可走的选项：" + nodeId);
+                if (nodeId == "n03" || nodeId == "n05" || nodeId == "n06" || nodeId == "n07" || nodeId == "n08")
+                {
+                    var explorer = app.GetComponentInChildren<MapExplorer>();
+                    Require(explorer != null && explorer.IsVisible, "剧情没有进入地图：" + nodeId);
+                    WalkTo(explorer, nodeId);
+                    explorer.Interact();
+                    Require(!explorer.IsVisible, "地图物件没有打开实操：" + nodeId);
+                }
                 if (nodeId == "n07")
                 {
                     yield return null;
@@ -358,15 +366,19 @@ namespace Mark8Comic.Runtime
                 }
                 else if (nodeId == "n01")
                 {
-                    yield return null;
-                    var controls = ActivityControls(app, out var next);
-                    ClickControl(controls, "ClubRoom/Rack");
-                    Require(next.interactable, "翻阅杂志后没有邮购路线");
-                    ClickControl(controls, "ClubRoom/RoomDoor");
-                    Require(next.GetComponentInChildren<Text>().text == "进去找雷", "换到门口后路线没有更新");
+                    var explorer = app.GetComponentInChildren<MapExplorer>();
+                    Require(explorer != null && explorer.LocationId == "club_room", "俱乐部地图没有打开");
+                    explorer.Interact();
+                    Require(!explorer.InDialogue, "从远处触发了对话");
+                    WalkTo(explorer, "n01a");
+                    explorer.Interact();
+                    Require(explorer.InDialogue, "杂志架没有反应");
+                    WalkTo(explorer, "n01b");
+                    explorer.Interact();
+                    Require(explorer.InDialogue, "靠近雷后无法对话");
                     yield return new ShotRequest("12-club");
-                    next.onClick.Invoke();
-                    Require(manager.CurrentPageId == "p04", "活动室的门没有通向雷的剧情");
+                    explorer.Interact();
+                    Require(manager.CurrentPageId == "p04", "雷的对话没有通向剧情");
                     yield return new ShotRequest("19-ray", 1.05f);
                 }
                 else if (nodeId == "n04")
@@ -414,20 +426,25 @@ namespace Mark8Comic.Runtime
             var map = app.GetComponentInChildren<MapExplorer>();
             Require(map != null && map.IsVisible, "地图探索没有打开");
             var view = map.transform.Find("MapWindow");
-            Require(view.Find("Scene/Player") != null, "地图没有玩家位置");
+            var player = view.Find("Scene/Actors/Player/Sprite").GetComponent<Image>();
+            Require(player.sprite != null && player.sprite.rect.size == new Vector2(36,48), "全身行走精灵没有加载");
             map.Show("newsstand_dusk");
             yield return null;
-            var stops = view.Find("Scene/Hotspots");
-            ClickControl(stops, "今日杂志");
-            var title = view.Find("Footer/ObjectName").GetComponent<Text>();
-            float deadline = Time.realtimeSinceStartup + 8f;
-            while (title.text != "今日杂志" && Time.realtimeSinceStartup < deadline) yield return null;
-            Require(title.text == "今日杂志", "玩家无法到达报摊并查看杂志");
+            WalkTo(map, "今日杂志");
+            map.Interact();
+            Require(map.InDialogue, "玩家无法在报摊查看杂志");
             yield return new ShotRequest("21-street-map");
-            ClickControl(stops, "去无线电俱乐部");
-            deadline = Time.realtimeSinceStartup + 8f;
-            while (map.LocationId != "club_room" && Time.realtimeSinceStartup < deadline) yield return null;
+            WalkTo(map, "去无线电俱乐部");
+            map.Interact();
             Require(map.LocationId == "club_room", "无法从室外走进俱乐部");
+            WalkTo(map, "无线电台");
+            map.Interact();
+            var radio = view.Find("Scene/Device 无线电台").GetComponent<Image>();
+            Require(radio.enabled, "无线电台指示灯没有亮");
+            map.Interact();
+            map.Interact();
+            Require(!radio.enabled, "无线电台无法关闭");
+            map.Interact();
             yield return new ShotRequest("22-club-map");
             map.transform.Find("MapWindow/Close").GetComponent<Button>().onClick.Invoke();
             Require(!map.IsVisible && !app.MenuOpen && manager.Ended, "返回地图后改变了剧情进度");
@@ -438,6 +455,49 @@ namespace Mark8Comic.Runtime
 
             summary("pages=" + pageIds.Count + " nodes=" + nodes + " cards=" + manager.GetUnlockedCards().Count
                 + " entrance=1 sounds=" + sounds.Count + " workshop=1 typed=1 freeMode=1");
+        }
+
+        private static void WalkTo(MapExplorer map, string target)
+        {
+            Vector2? spot = map.Locate(target);
+            Require(spot.HasValue, "地图没有目标：" + target);
+            Vector2Int entry = Vector2Int.FloorToInt(map.Position / 4);
+            var queue = new Queue<Vector2Int>();
+            var previous = new Dictionary<Vector2Int, Vector2Int> { { entry, entry } };
+            queue.Enqueue(entry);
+            Vector2Int best = entry;
+            Vector2 Feet(Vector2Int cell) => new Vector2(cell.x * 4 + 2, cell.y * 4 + 2);
+            var offsets = new[] { Vector2Int.left, Vector2Int.right, Vector2Int.up, Vector2Int.down };
+            while (queue.Count > 0)
+            {
+                var current = queue.Dequeue();
+                if ((Feet(current) - spot.Value).sqrMagnitude < (Feet(best) - spot.Value).sqrMagnitude) best = current;
+                foreach (var offset in offsets)
+                {
+                    var next = current + offset;
+                    if (previous.ContainsKey(next) || !map.CanStand(Feet(next))) continue;
+                    previous.Add(next,current);
+                    queue.Enqueue(next);
+                }
+            }
+            var path = new Stack<Vector2Int>();
+            for (var current = best; current != entry; current = previous[current]) path.Push(current);
+            if (path.Count == 0 && map.InDialogue) map.Interact();
+            else
+            {
+                Move(Feet(entry));
+                while (path.Count > 0) Move(Feet(path.Pop()));
+            }
+            var nearest = map.Nearby();
+            Require(nearest != null && (nearest.label == target || nearest.activity == target),
+                "键盘移动没有走到目标：" + target);
+
+            void Move(Vector2 destination)
+            {
+                Vector2 delta = destination - map.Position;
+                if (delta.sqrMagnitude < .01f) return;
+                map.Walk(delta.normalized, delta.magnitude / 92);
+            }
         }
 
         private static Transform ActivityControls(ComicApp app, out Button next)

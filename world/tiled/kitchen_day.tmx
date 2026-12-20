@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="8" height="4" tilewidth="64" tileheight="64" infinite="0" nextlayerid="7" nextobjectid="100">
+  <properties>
+    <property name="title" value="家中厨房" />
+    <property name="outdoor" value="false" type="bool" />
+  </properties>
+  <tileset firstgid="1" source="atlases/kitchen_day.tsx" />
+  <layer id="1" name="Ground" width="8" height="4">
+    <data encoding="csv">
+1,2,3,4,5,6,7,8,
+9,10,11,12,13,14,15,16,
+17,18,19,20,21,22,23,24,
+25,26,27,28,29,30,31,32
+</data>
+  </layer>
+  <layer id="2" name="Furniture" width="8" height="4">
+    <data encoding="csv">
+33,34,35,36,37,38,39,40,
+41,42,43,44,45,46,47,48,
+49,50,51,52,53,54,55,56,
+57,58,59,60,61,62,63,64
+</data>
+  </layer>
+  <layer id="3" name="Foreground" width="8" height="4">
+    <data encoding="csv">
+65,66,67,68,69,70,71,72,
+73,74,75,76,77,78,79,80,
+81,82,83,84,85,86,87,88,
+89,90,91,92,93,94,95,96
+</data>
+  </layer>
+  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
+    <object id="1" type="walk" x="12" y="166">
+      <polygon points="0,0 84,-11 106,-36 133,-31 136,-1 185,14 282,3 316,-10 331,11 308,38 288,65 1,65" />
+    </object>
+    <object id="2" type="walk" x="30" y="204">
+      <polyline points="0,0 82,-16 132,-3 238,13 288,-18" />
+    </object>
+    <object id="3" type="walk" x="112" y="188">
+      <polyline points="0,0 13,-28 21,-56" />
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Interactions" color="#ffe088">
+    <object id="20" name="Player Entry" type="spawn" x="30" y="204">
+      <point />
+    </object>
+    <object id="21" name="出门去报摊" type="door" x="30" y="204">
+      <point />
+      <properties>
+        <property name="target" value="newsstand_dusk" />
+      </properties>
+    </object>
+    <object id="22" name="桌上的信封" type="inspect" x="133" y="132">
+      <point />
+      <properties>
+        <property name="note" value="把剪下的邮购单和五美元装进信封，收件地址写在封面。" />
+        <property name="prop" value="envelope" />
+      </properties>
+    </object>
+    <object id="23" name="去卧室" type="door" x="318" y="186">
+      <point />
+      <properties>
+        <property name="target" value="bedroom_night" />
+      </properties>
+    </object>
+  </objectgroup>
+</map>

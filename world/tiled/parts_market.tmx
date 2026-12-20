@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="8" height="4" tilewidth="64" tileheight="64" infinite="0" nextlayerid="7" nextobjectid="100">
+  <properties>
+    <property name="title" value="零件市场" />
+    <property name="outdoor" value="true" type="bool" />
+  </properties>
+  <tileset firstgid="1" source="atlases/parts_market.tsx" />
+  <layer id="1" name="Ground" width="8" height="4">
+    <data encoding="csv">
+1,2,3,4,5,6,7,8,
+9,10,11,12,13,14,15,16,
+17,18,19,20,21,22,23,24,
+25,26,27,28,29,30,31,32
+</data>
+  </layer>
+  <layer id="2" name="Furniture" width="8" height="4">
+    <data encoding="csv">
+33,34,35,36,37,38,39,40,
+41,42,43,44,45,46,47,48,
+49,50,51,52,53,54,55,56,
+57,58,59,60,61,62,63,64
+</data>
+  </layer>
+  <layer id="3" name="Foreground" width="8" height="4">
+    <data encoding="csv">
+65,66,67,68,69,70,71,72,
+73,74,75,76,77,78,79,80,
+81,82,83,84,85,86,87,88,
+89,90,91,92,93,94,95,96
+</data>
+  </layer>
+  <objectgroup id="4" name="Walkable" visible="0" color="#43a97d">
+    <object id="1" type="walk" x="10" y="186">
+      <polygon points="0,0 84,-5 111,-28 141,-53 182,-60 202,-45 182,-25 172,-4 218,20 286,21 316,1 328,-33 355,-30 355,4 312,44 0,45" />
+    </object>
+    <object id="2" type="walk" x="27" y="202">
+      <polyline points="0,0 66,2 122,-21 149,-48 165,-56" />
+    </object>
+    <object id="3" type="walk" x="149" y="181">
+      <polyline points="0,0 61,26 96,40 153,40 194,11 202,-14" />
+    </object>
+  </objectgroup>
+  <objectgroup id="5" name="Interactions" color="#ffe088">
+    <object id="20" name="Player Entry" type="spawn" x="27" y="202">
+      <point />
+    </object>
+    <object id="21" name="回旧货店" type="door" x="27" y="202">
+      <point />
+      <properties>
+        <property name="target" value="surplus_shop" />
+      </properties>
+    </object>
+    <object id="22" name="比较 8008 的标签" type="inspect" x="192" y="146">
+      <point />
+      <properties>
+        <property name="note" value="两颗都是 Intel 8008。原厂标价 120 美元，处理品店约 50 美元。" />
+        <property name="prop" value="chip8008" />
+        <property name="activity" value="n05" />
+      </properties>
+    </object>
+    <object id="23" name="去车库旧货摊" type="door" x="343" y="192">
+      <point />
+      <properties>
+        <property name="target" value="yard_sale" />
+      </properties>
+    </object>
+  </objectgroup>
+</map>
