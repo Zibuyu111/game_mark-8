@@ -72,7 +72,7 @@ namespace Mark8Comic.Runtime.Widgets
             option = null;
             nodeId = id;
             next.interactable = false;
-            next.GetComponentInChildren<Text>().text = "继续";
+            next.GetComponentInChildren<Text>().text = id == "n01" ? "先选择目标" : "继续";
             build();
             gameObject.SetActive(true);
             FitWindow();

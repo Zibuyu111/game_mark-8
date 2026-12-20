@@ -38,6 +38,12 @@ namespace Mark8Comic.Runtime.Widgets
         private RectTransform ttyPort;
         private Text status;
         private Button next;
+        private GameObject manual;
+        private Text manualPage;
+        private Text manualTitle;
+        private Text manualBody;
+        private Image manualIllustration;
+        private int manualIndex;
         private WorkshopPart? drag;
 
         public bool IsVisible => gameObject.activeSelf;
@@ -75,6 +81,7 @@ namespace Mark8Comic.Runtime.Widgets
                 TopLeft, TopLeft, new Vector2(286, 75), new Vector2(1199, -738), 27);
             UiKit.InstrumentKey(back);
             UiKit.InstrumentKey(next, true);
+            BuildManual();
             FitWindow();
             Hide();
         }
@@ -89,7 +96,96 @@ namespace Mark8Comic.Runtime.Widgets
         public void Hide()
         {
             drag = null;
+            if (manual != null) manual.SetActive(false);
             gameObject.SetActive(false);
+        }
+
+        private void BuildManual()
+        {
+            var open = UiKit.Button(window, "Manual", "查看装机手册", "assembly_manual", () =>
+            {
+                manualIndex = 0;
+                UpdateManual();
+                manual.SetActive(true);
+                manual.transform.SetAsLastSibling();
+            }, TopLeft, TopLeft, new Vector2(250, 75), new Vector2(295, -738), 24);
+            UiKit.InstrumentKey(open);
+
+            manual = new GameObject("ManualOverlay", typeof(RectTransform));
+            manual.transform.SetParent(window, false);
+            var root = manual.GetComponent<RectTransform>();
+            root.anchorMin = root.anchorMax = TopLeft;
+            root.pivot = TopLeft;
+            root.sizeDelta = new Vector2(1390, 720);
+            root.anchoredPosition = new Vector2(65, -66);
+            UiKit.Box(root, new Color32(239, 224, 184, 255), new Color32(64, 50, 48, 255));
+            var bar = PlaceIn(root, "ManualBar", 0, 0, 1390, 78);
+            UiKit.Background(bar, new Color32(32, 51, 59, 255));
+            manualTitle = TextIn(root, "Title", "", 34, 28, 700, 48, 31, Paper);
+            manualPage = TextIn(root, "Page", "", 1150, 28, 190, 48, 22, Gold, TextAnchor.MiddleRight);
+            manualBody = TextIn(root, "Body", "", 72, 150, 690, 425, 29, UiKit.InkColor);
+            manualIllustration = PlaceIn(root, "Illustration", 830, 155, 460, 360).gameObject.AddComponent<Image>();
+            manualIllustration.preserveAspect = true;
+            manualIllustration.raycastTarget = false;
+            var previous = UiKit.Button(root, "Previous", "上一页", "assembly_manual_previous", () =>
+            {
+                if (manualIndex > 0) { manualIndex--; UpdateManual(); }
+            }, TopLeft, TopLeft, new Vector2(210, 68), new Vector2(72, -625), 24);
+            var close = UiKit.Button(root, "Close", "回到装机台", "assembly_manual_close", () => manual.SetActive(false),
+                TopLeft, TopLeft, new Vector2(250, 68), new Vector2(570, -625), 24);
+            var following = UiKit.Button(root, "Next", "下一页", "assembly_manual_next", () =>
+            {
+                if (manualIndex < 5) { manualIndex++; UpdateManual(); }
+            }, TopLeft, TopLeft, new Vector2(210, 68), new Vector2(1090, -625), 24, new Color32(161, 77, 46, 255));
+            UiKit.InstrumentKey(previous);
+            UiKit.InstrumentKey(close, true);
+            UiKit.InstrumentKey(following, true);
+            manual.SetActive(false);
+        }
+
+        private void UpdateManual()
+        {
+            string[] titles =
+            {
+                "装机手册 · 1  /  顺序",
+                "装机手册 · 2  /  8008",
+                "装机手册 · 3  /  1101 内存",
+                "装机手册 · 4  /  前面板",
+                "装机手册 · 5  /  TTY 接线",
+                "装机手册 · 6  /  通电检查"
+            };
+            string[] bodies =
+            {
+                "先断电。\n\n1  插入 Intel 8008\n2  插入 8 片 1101\n3  接上 Mark-8 前面板\n4  最后连接电传机。",
+                "8008 放进 CPU 插槽。\n\n芯片缺口对准插槽左侧的标记，所有引脚都要落在插槽里。不要把它装进内存插槽。",
+                "8 片 1101 并排组成 8 位字节。\n\n每片提供一位数据，D0 到 D7 合起来才是一个字节。芯片方向保持一致。",
+                "前面板插入主板的长插槽。\n\n拨码开关用于输入测试字节，红色 LED 显示当前数据。边缘触点要完全压入。",
+                "接线单写着 OUTPUT 3:0 → TTY。\n\n把串行输出插头接到 TTY 输入。Mark-8 以 20 mA 电流环、110 波特逐位发送。",
+                "装错插槽或接错端口不会损坏机器，可以拿回来重试。\n\n确认三个部件都亮起绿色，再连接 TTY。接通后按“继续剧情”。"
+            };
+            string[] pictures = { "Workshop/pcb", "Workshop/chip8008", "Workshop/chip1101",
+                "Workshop/front_panel", "Workshop/teletype", "StoryProps/multimeter" };
+            manualTitle.text = titles[manualIndex];
+            manualBody.text = bodies[manualIndex];
+            manualPage.text = (manualIndex + 1) + " / 6";
+            manualIllustration.sprite = Resources.Load<Sprite>(pictures[manualIndex]);
+        }
+
+        private static RectTransform PlaceIn(Transform parent, string name, float x, float y, float width, float height)
+        {
+            return UiKit.Anchored(parent, name, TopLeft, TopLeft, new Vector2(width, height), new Vector2(x, -y));
+        }
+
+        private static Text TextIn(Transform parent, string name, string value, float x, float y,
+            float width, float height, int size, Color color, TextAnchor align = TextAnchor.UpperLeft)
+        {
+            var label = UiKit.LabelAnchored(parent, name, value, size, align, TopLeft, TopLeft,
+                new Vector2(width, height), new Vector2(x, -y), color);
+            label.raycastTarget = false;
+            label.resizeTextForBestFit = true;
+            label.resizeTextMinSize = 18;
+            label.resizeTextMaxSize = size;
+            return label;
         }
 
         private void Continue()

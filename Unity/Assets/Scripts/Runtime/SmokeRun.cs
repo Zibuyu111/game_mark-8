@@ -212,6 +212,15 @@ namespace Mark8Comic.Runtime
                     Require(manager.TryAdvance(), "装机台没有打开");
                     yield return null;
                     yield return new ShotRequest("10-workshop");
+                    var assemblyRoot = app.GetComponentInChildren<AssemblyBench>().transform.Find("Bench");
+                    var handbookButton = assemblyRoot.Find("Manual").GetComponent<Button>();
+                    handbookButton.onClick.Invoke();
+                    Require(assemblyRoot.Find("ManualOverlay").gameObject.activeSelf, "装机手册没有打开");
+                    assemblyRoot.Find("ManualOverlay/Next").GetComponent<Button>().onClick.Invoke();
+                    assemblyRoot.Find("ManualOverlay/Next").GetComponent<Button>().onClick.Invoke();
+                    yield return new ShotRequest("15-manual");
+                    assemblyRoot.Find("ManualOverlay/Close").GetComponent<Button>().onClick.Invoke();
+                    Require(!assemblyRoot.Find("ManualOverlay").gameObject.activeSelf, "装机手册没有关闭");
                     DragWorkshop(app, "SerialPlug", "TtyInput");
                     Require(!manager.TtyConnected, "零件没装齐却接通了 TTY");
                     DragWorkshop(app, "PieceCpu", "SocketMemory");
