@@ -314,6 +314,25 @@ namespace Mark8Comic.Runtime
                     yield return new ShotRequest("13-memory");
                     next.onClick.Invoke();
                 }
+                else if (nodeId == "n05")
+                {
+                    yield return null;
+                    var controls = ActivityControls(app, out var next);
+                    ClickControl(controls, "Box2");
+                    ClickControl(controls, "Buy");
+                    Require(!next.interactable, "1101 被当成 8008 买下了");
+                    ClickControl(controls, "Box1");
+                    ClickControl(controls, "Buy");
+                    Require(!next.interactable, "只看了一家报价就能购买");
+                    ClickControl(controls, "Box0");
+                    ClickControl(controls, "Buy");
+                    Require(!next.interactable, "选择最高价也能继续");
+                    ClickControl(controls, "Box1");
+                    ClickControl(controls, "Buy");
+                    Require(next.interactable, "比价后无法购买 8008");
+                    yield return new ShotRequest("14-market");
+                    next.onClick.Invoke();
+                }
                 else manager.ChooseOption(option.id);
                 yield return Settle(app);
                 if (cardArrived && !cardShotTaken)

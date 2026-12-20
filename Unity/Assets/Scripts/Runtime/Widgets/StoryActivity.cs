@@ -56,6 +56,7 @@ namespace Mark8Comic.Runtime.Widgets
                 case "n07": build = BuildSerial; break;
                 case "n06": build = BuildMeter; break;
                 case "n03": build = BuildMemory; break;
+                case "n05": build = BuildMarket; break;
                 default: return false;
             }
             if (IsVisible && nodeId == id) return true;
