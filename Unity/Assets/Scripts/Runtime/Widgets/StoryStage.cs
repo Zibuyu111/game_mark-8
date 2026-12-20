@@ -67,6 +67,8 @@ namespace Mark8Comic.Runtime.Widgets
             propRoot = UiKit.Stretch(view, "Props");
             AddActor("player", -.85f);
             AddActor("sal", .85f);
+            AddActor("ray", .85f);
+            AddActor("dana", .85f, true);
 
             var textBox = UiKit.Stretch(transform, "DialogueBox");
             UiKit.Take(textBox, new Vector2(0, 0), new Vector2(1, .21f), Vector2.zero, Vector2.zero);
@@ -87,7 +89,7 @@ namespace Mark8Comic.Runtime.Widgets
             dialogueGroup = dialogue.gameObject.AddComponent<CanvasGroup>();
         }
 
-        private void AddActor(string id, float side)
+        private void AddActor(string id, float side, bool faceLeft = false)
         {
             var frames = new Sprite[8];
             for (int i = 0; i < frames.Length; i++)
@@ -98,6 +100,7 @@ namespace Mark8Comic.Runtime.Widgets
             var image = root.gameObject.AddComponent<Image>();
             image.sprite = frames[0];
             image.raycastTarget = false;
+            if (faceLeft) root.localScale = new Vector3(-1, 1, 1);
             actors.Add(id, new Actor { image = image, pivot = root, frames = frames, side = side });
             root.gameObject.SetActive(false);
         }
