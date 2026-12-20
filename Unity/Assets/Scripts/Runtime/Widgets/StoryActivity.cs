@@ -58,6 +58,7 @@ namespace Mark8Comic.Runtime.Widgets
                 case "n03": build = BuildMemory; break;
                 case "n05": build = BuildMarket; break;
                 case "n08": build = BuildFrontPanel; break;
+                case "n01": build = BuildClub; break;
                 default: return false;
             }
             if (IsVisible && nodeId == id) return true;
@@ -71,6 +72,7 @@ namespace Mark8Comic.Runtime.Widgets
             option = null;
             nodeId = id;
             next.interactable = false;
+            next.GetComponentInChildren<Text>().text = "继续";
             build();
             gameObject.SetActive(true);
             FitWindow();

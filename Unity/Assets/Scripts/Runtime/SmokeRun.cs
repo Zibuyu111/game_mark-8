@@ -347,6 +347,25 @@ namespace Mark8Comic.Runtime
                     yield return new ShotRequest("18-switches");
                     next.onClick.Invoke();
                 }
+                else if (nodeId == "n01")
+                {
+                    yield return null;
+                    var controls = ActivityControls(app, out var next);
+                    ClickControl(controls, "ClubRoom/Rack");
+                    Require(next.interactable, "翻阅杂志后没有邮购路线");
+                    ClickControl(controls, "ClubRoom/RoomDoor");
+                    Require(next.GetComponentInChildren<Text>().text == "进去找雷", "换到门口后路线没有更新");
+                    yield return new ShotRequest("12-club");
+                    next.onClick.Invoke();
+                    Require(manager.CurrentPageId == "p04", "活动室的门没有通向雷的剧情");
+                    yield return new ShotRequest("19-ray", 1.05f);
+                }
+                else if (nodeId == "n04")
+                {
+                    manager.ChooseOption("n04b");
+                    Require(manager.CurrentPageId == "p12", "机房分支没有进入黛娜的剧情");
+                    yield return new ShotRequest("20-dana", 1.05f);
+                }
                 else manager.ChooseOption(option.id);
                 yield return Settle(app);
                 if (cardArrived && !cardShotTaken)
