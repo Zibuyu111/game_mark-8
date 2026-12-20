@@ -42,6 +42,7 @@ namespace Mark8Comic.Runtime
         private TitlePanel titlePanel;
         private CodePanel codePanel;
         private AssemblyBench assemblyBench;
+        private StoryActivity storyActivity;
         private bool reviewing;
         private NavBar navBar;
         private InputController input;
@@ -69,10 +70,11 @@ namespace Mark8Comic.Runtime
             cardPopup = CreateWidget<KnowledgeCardPopup>(canvas.transform, 3);
             codePanel = CreateWidget<CodePanel>(canvas.transform, 4);
             assemblyBench = CreateWidget<AssemblyBench>(canvas.transform, 5);
-            chapterSelect = CreateWidget<ChapterSelect>(canvas.transform, 6);
-            collection = CreateWidget<KnowledgeCollection>(canvas.transform, 7);
-            menuPanel = CreateWidget<MenuPanel>(canvas.transform, 8);
-            titlePanel = CreateWidget<TitlePanel>(canvas.transform, 9);
+            storyActivity = CreateWidget<StoryActivity>(canvas.transform, 6);
+            chapterSelect = CreateWidget<ChapterSelect>(canvas.transform, 7);
+            collection = CreateWidget<KnowledgeCollection>(canvas.transform, 8);
+            menuPanel = CreateWidget<MenuPanel>(canvas.transform, 9);
+            titlePanel = CreateWidget<TitlePanel>(canvas.transform, 10);
 
             WireWidgets();
 
@@ -129,6 +131,8 @@ namespace Mark8Comic.Runtime
             Manager.RegisterCodePanel(codePanel);
             assemblyBench.Bind(Manager);
             Manager.AssemblyRequested += assemblyBench.Show;
+            storyActivity.Completed += Manager.ChooseOption;
+            storyActivity.MenuRequested += ToggleMenu;
             codePanel.KeyboardActive = () => !menuOpen && !chapterSelect.gameObject.activeSelf
                 && !collection.gameObject.activeSelf && !cardPopup.gameObject.activeSelf;
             choicePanel.KeyboardActive = codePanel.KeyboardActive;
@@ -139,6 +143,7 @@ namespace Mark8Comic.Runtime
             {
                 cardPopup.Hide();
                 choicePanel.Hide();
+                storyActivity.Hide();
                 Stage.Show(page, !titleOpen && !reviewing);
                 reviewing = false;
             };
@@ -148,9 +153,14 @@ namespace Mark8Comic.Runtime
             {
                 NodeData node;
                 if (Manager.TryGetNode(nodeId, out node) && node.kind == NodeKinds.Code) return; // 终章交给 ICodePanel
+                if (storyActivity.TryShow(nodeId)) return;
                 choicePanel.Show(node);
             };
-            Manager.OptionChosen += (nodeId, optionId, correct) => choicePanel.Hide();
+            Manager.OptionChosen += (nodeId, optionId, correct) =>
+            {
+                choicePanel.Hide();
+                storyActivity.Hide();
+            };
             Manager.FeedbackShown += (nodeId, optionId) => choicePanel.Hide();
             Manager.PageTurnStarted += (from, to) =>
             {
@@ -206,7 +216,7 @@ namespace Mark8Comic.Runtime
 
             input = gameObject.AddComponent<InputController>();
             input.gate = () => !titleOpen && !menuOpen && !chapterSelect.gameObject.activeSelf
-                && !collection.gameObject.activeSelf && !assemblyBench.IsVisible && !codePanel.IsVisible;
+                && !collection.gameObject.activeSelf && !assemblyBench.IsVisible && !codePanel.IsVisible && !storyActivity.IsVisible;
             input.PreviousRequested += () => Previous();
             input.NextRequested += () => Advance();
             input.AdvanceRequested += () => Advance();
@@ -301,7 +311,7 @@ namespace Mark8Comic.Runtime
 
         public bool Advance()
         {
-            if (titleOpen || menuOpen || cardPopup.gameObject.activeSelf || assemblyBench.IsVisible
+            if (titleOpen || menuOpen || cardPopup.gameObject.activeSelf || assemblyBench.IsVisible || storyActivity.IsVisible
                 || codePanel.IsVisible || chapterSelect.gameObject.activeSelf || collection.gameObject.activeSelf
                 || Manager.Ended) return false;
             return (!Manager.HasPendingChoice && Stage.Advance()) || Manager.TryAdvance();
@@ -404,6 +414,7 @@ namespace Mark8Comic.Runtime
                 choicePanel.Hide();
                 codePanel.Hide();
                 assemblyBench.Hide();
+                storyActivity.Hide();
                 endingPanel.Hide();
             }
             finally
@@ -419,7 +430,7 @@ namespace Mark8Comic.Runtime
                 return titleOpen || menuOpen || chapterSelect.gameObject.activeSelf
                     || collection.gameObject.activeSelf || cardPopup.gameObject.activeSelf
                     || endingPanel.gameObject.activeSelf || titlePanel.gameObject.activeSelf
-                    || codePanel.gameObject.activeSelf || assemblyBench.IsVisible;
+                    || codePanel.gameObject.activeSelf || assemblyBench.IsVisible || storyActivity.IsVisible;
             }
         }
     }

@@ -274,7 +274,21 @@ namespace Mark8Comic.Runtime
                 }
                 var option = node.options.Find(o => node.kind == NodeKinds.Story || o.correct);
                 Require(option != null, "节点没有可走的选项：" + nodeId);
-                manager.ChooseOption(option.id);
+                if (nodeId == "n07")
+                {
+                    yield return null;
+                    var station = app.GetComponentInChildren<StoryActivity>();
+                    Require(station != null, "串行接线工作区未打开");
+                    var controls = station.transform.Find("Station/Activity");
+                    var next = station.transform.Find("Station/Continue").GetComponent<Button>();
+                    DragControl(app, controls, "Plug", "Port1");
+                    Require(!next.interactable, "接到错误端口也能继续");
+                    DragControl(app, controls, "Plug", "Port3");
+                    Require(next.interactable, "接到 3 号端口后无法继续");
+                    yield return new ShotRequest("16-serial");
+                    next.onClick.Invoke();
+                }
+                else manager.ChooseOption(option.id);
                 yield return Settle(app);
                 if (cardArrived && !cardShotTaken)
                 {
@@ -319,9 +333,14 @@ namespace Mark8Comic.Runtime
         {
             var bench = app.GetComponentInChildren<AssemblyBench>();
             Require(bench != null && bench.IsVisible, "找不到装机台");
-            var source = bench.transform.Find("Bench/" + piece) as RectTransform;
-            var destination = bench.transform.Find("Bench/" + target) as RectTransform;
-            Require(source != null && destination != null, "找不到装机台拖拽控件");
+            DragControl(app, bench.transform.Find("Bench"), piece, target);
+        }
+
+        private static void DragControl(ComicApp app, Transform parent, string piece, string target)
+        {
+            var source = parent.Find(piece) as RectTransform;
+            var destination = parent.Find(target) as RectTransform;
+            Require(source != null && destination != null, "找不到拖拽控件：" + piece + " → " + target);
             Canvas.ForceUpdateCanvases();
             var data = new PointerEventData(EventSystem.current)
             {
@@ -330,7 +349,8 @@ namespace Mark8Comic.Runtime
             };
             var hits = new List<RaycastResult>();
             EventSystem.current.RaycastAll(data, hits);
-            Require(hits.Count > 0 && hits[0].gameObject == source.gameObject, "拖拽控件被盖住：" + piece);
+            Require(hits.Count > 0 && hits[0].gameObject == source.gameObject,
+                "拖拽控件未命中：" + piece + "，命中 " + (hits.Count > 0 ? hits[0].gameObject.name : "空白"));
             data.pointerPressRaycast = hits[0];
             data.pressPosition = data.position;
             ExecuteEvents.Execute(source.gameObject, data, ExecuteEvents.beginDragHandler);

@@ -64,7 +64,7 @@ namespace Mark8Comic.Runtime.Widgets
 
             cable = UiKit.Background(Place("Cable", 0, 0, 1, 12), Gold);
             cable.raycastTarget = false;
-            plug = Port("SerialPlug", "串行输出", 843, 607, Board);
+            plug = Port("SerialPlug", "输出 3:0", 843, 607, Board);
             ttyPort = Port("TtyInput", "TTY 输入", 1109, 607, Slot);
             AttachDrag(plug, WorkshopPart.None);
             ghost = Picture("DragPreview", 0, 0, 1, 1);
@@ -234,7 +234,7 @@ namespace Mark8Comic.Runtime.Widgets
             if (manager.TtyConnected) DrawCable(Center(plug), Center(ttyPort), Wired);
             next.interactable = manager.TtyConnected;
             status.text = manager.TtyConnected ? "TTY 已接通"
-                : count == parts.Count ? "把「串行输出」拖到「TTY 输入」"
+                : count == parts.Count ? "把「输出 3:0」拖到「TTY 输入」"
                 : "已安装 " + count + " / " + parts.Count + " · 拖动零件到插槽";
         }
 

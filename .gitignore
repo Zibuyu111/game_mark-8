@@ -10,6 +10,8 @@
 /Unity/Temp/
 /Unity/UserSettings/
 /Unity/MemoryCaptures/
+/Unity/Assets/InitTestScene*.unity
+/Unity/Assets/InitTestScene*.unity.meta
 **/bin/
 **/obj/
 **/__pycache__/
