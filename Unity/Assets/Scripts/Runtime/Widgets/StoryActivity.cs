@@ -55,6 +55,7 @@ namespace Mark8Comic.Runtime.Widgets
             switch (id)
             {
                 case "n07": build = BuildSerial; break;
+                case "n06": build = BuildMeter; break;
                 default: return false;
             }
             if (IsVisible && nodeId == id) return true;

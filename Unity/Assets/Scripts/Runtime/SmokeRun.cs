@@ -288,6 +288,20 @@ namespace Mark8Comic.Runtime
                     yield return new ShotRequest("16-serial");
                     next.onClick.Invoke();
                 }
+                else if (nodeId == "n06")
+                {
+                    yield return null;
+                    var controls = ActivityControls(app, out var next);
+                    DragControl(app, controls, "Probe", "Pin3");
+                    DragControl(app, controls, "Probe", "Pin1");
+                    Require(!controls.Find("Bridge").gameObject.activeSelf && !next.interactable,
+                        "只检查正常引脚就可以继续");
+                    DragControl(app, controls, "Probe", "Pin2");
+                    ClickControl(controls, "Bridge");
+                    Require(next.interactable, "找出焊桥后无法继续");
+                    yield return new ShotRequest("17-meter");
+                    next.onClick.Invoke();
+                }
                 else manager.ChooseOption(option.id);
                 yield return Settle(app);
                 if (cardArrived && !cardShotTaken)
@@ -327,6 +341,21 @@ namespace Mark8Comic.Runtime
 
             summary("pages=" + pageIds.Count + " nodes=" + nodes + " cards=" + manager.GetUnlockedCards().Count
                 + " entrance=1 sounds=" + sounds.Count + " workshop=1 typed=1 freeMode=1");
+        }
+
+        private static Transform ActivityControls(ComicApp app, out Button next)
+        {
+            var station = app.GetComponentInChildren<StoryActivity>();
+            Require(station != null, "实操面板未打开");
+            next = station.transform.Find("Station/Continue").GetComponent<Button>();
+            return station.transform.Find("Station/Activity");
+        }
+
+        private static void ClickControl(Transform parent, string name)
+        {
+            var button = parent.Find(name)?.GetComponent<Button>();
+            Require(button != null && button.isActiveAndEnabled && button.interactable, "控件无法点击：" + name);
+            button.onClick.Invoke();
         }
 
         private static void DragWorkshop(ComicApp app, string piece, string target)
